@@ -1,0 +1,230 @@
+paper_id,transistor_label,metric,value,unit,qualifier,condition
+paper_001,IGZO_TFT,mobility,114.31,cm²/V·s,=,100 W plasma power
+paper_001,IGZO_TFT,threshold voltage,-0.44,V,=,100 W plasma power
+paper_001,IGZO_TFT,subthreshold swing,89.79,mV/decade,=,100 W plasma power
+paper_001,SnO_TFT,mobility,1.86,cm²/V·s,=,DFM approach
+paper_001,SnO_TFT,threshold voltage,1.5,V,=,DFM approach
+paper_001,SnO_TFT,subthreshold swing,110,mV/decade,=,DFM approach
+paper_002,Te-TeOx p-FET,mobility,28,cm2 V−1 s−1,=,77 K
+paper_002,Te-TeOx p-FET,subthreshold swing,150,mV/decade,=,77 K
+paper_002,Te-TeOx p-FET,on/off ratio,1e6,,~,cryogenic temperatures
+paper_002,ITO n-FET,mobility,42,cm2 V−1 s−1,=,77 K
+paper_002,ITO n-FET,subthreshold swing,125,mV/decade,=,77 K
+paper_002,ITO n-FET,mobility,54,cm2 V−1 s−1,=,room temperature
+paper_003,Te0.8Se0.2 p-FET,mobility,24,cm2/Vs,=,
+paper_003,Te0.8Se0.2 p-FET,on/off ratio,1e4,,>,
+paper_003,Te0.8Se0.2 p-FET,subthreshold swing,300,mV/Dec,~,
+paper_003,IGZO n-FET,subthreshold swing,80,mV/Dec,=,
+paper_004,n-MoS2_transistor,on/off ratio,7e7,,=,MoO3 thickness of 9.31 nm
+paper_004,n-MoS2_transistor,subthreshold swing,78,mV/dec,=,MoO3 thickness of 9.31 nm
+paper_005,p-type copper tin halide TFT,mobility,22.28,cm2/V s,=,VDS = -3 V
+paper_005,p-type copper tin halide TFT,threshold voltage,1.11,V,=,VDS = -3 V
+paper_005,p-type copper tin halide TFT,subthreshold swing,270.8,mV/dec,=,VDS = -3 V
+paper_005,p-type copper tin halide TFT,on/off ratio,1e3,,>,
+paper_005,n-type IGZO TFT,mobility,50,cm2 V s-1,~,
+paper_006,IGZO n-type transistor,threshold voltage,0.04,V,=,Lch=100 nm
+paper_006,IGZO n-type transistor,on/off ratio,1e10,,=,Lch=100 nm
+paper_006,IGZO n-type transistor,subthreshold swing,60,mV/dec,~,Lch=0.5 to 1 um
+paper_006,TeOx/Te p-type transistor,on/off ratio,1e3,,~,across the wafer
+paper_006,TeOx/Te p-type transistor,on/off ratio,1e6-1e7,,range,at cryogenic temperatures
+paper_008,n-type MoS2 transistor,on/off ratio,1e8,,>,VDS = 1V
+paper_008,n-type MoS2 transistor,subthreshold swing,88,mV/dec,=,VDS = 1V
+paper_008,p-type WSe2 transistor,on/off ratio,1e8,,>,VDS = -1 V
+paper_008,p-type WSe2 transistor,subthreshold swing,119,mV/dec,=,VDS = -1 V
+paper_009,a-IWO N-TFT,mobility,24,cm2 V−1 s−1,=,channel thickness 2.5 nm
+paper_009,a-IWO N-TFT,subthreshold swing,63,mV dec−1,=,channel thickness 2.5 nm
+paper_009,a-IWO N-TFT,on/off ratio,1e9,,>,"VDS = 1 V, channel thickness 2.5 nm"
+paper_010,MoS2_nFET,mobility,33,cm2 V−1 s−1,=,
+paper_010,SOI_pFET,mobility,85,cm2 V−1 s−1,=,
+paper_010,MoS2_nFET,on/off ratio,3.43e6,,=,
+paper_010,SOI_pFET,on/off ratio,7.04e5,,=,
+paper_010,MoS2_nFET,subthreshold swing,160.4,mV dec−1,=,
+paper_010,SOI_pFET,subthreshold swing,147.8,mV dec−1,=,
+paper_011,n-type IGTO TFT,mobility,32.9,cm2/Vs,=,
+paper_011,n-type IGTO TFT,threshold voltage,0.070,V/dec,=,
+paper_011,n-type IGTO TFT,on/off ratio,1e8,,>,PDA at 450 ◦C
+paper_011,p-type Si FET,mobility,82.3,cm2/Vs,=,
+paper_013,n-MoS2 FET,mobility,10.7,cm2V−1s−1,=,
+paper_013,n-MoS2 FET,on/off ratio,1.3e6,,=,
+paper_013,p-MoTe2 FET,mobility,6.7,cm2V−1s−1,=,
+paper_013,p-MoTe2 FET,on/off ratio,3.9e3,,~,
+paper_014,MoS2 NMOS,on/off ratio,4e6,,=,VDS = 1 V
+paper_014,MoS2 NMOS,subthreshold swing,314,mV dec-1,=,VDS = 1 V
+paper_014,MoS2 NMOS,mobility,6.45,cm2V-1 s-1,=,W/L = 1 um/3 um
+paper_014,WSe2 PMOS,on/off ratio,1e6,,>,VDS = 1 V
+paper_014,WSe2 PMOS,threshold voltage,-3.52,V,=,
+paper_014,WSe2 PMOS,subthreshold swing,325,mV dec-1,~,
+paper_014,WSe2 PMOS,mobility,1.3,cm2 V-1 s-1,~,
+paper_016,MoS2_NMOS,mobility,37,cm2/Vs,=,
+paper_016,MoS2_NMOS,threshold voltage,0.56,V,=,
+paper_016,MoS2_NMOS,on/off ratio,1e6,,>,
+paper_016,WSe2_PMOS,mobility,236,cm2/Vs,=,
+paper_016,WSe2_PMOS,threshold voltage,1.48,V,=,
+paper_016,WSe2_PMOS,on/off ratio,1e7,,=,
+paper_019,a-IZO N-TFT,mobility,84,cm2/V-s,=,Wch=0.17 um
+paper_019,a-IZO N-TFT,threshold voltage,0.22,V,=,tch=2 nm
+paper_019,a-IZO N-TFT,subthreshold swing,72,mV/dec,=,Wch=0.17 um
+paper_019,LTPS P-TFT,mobility,48,cm2/V-s,=,W/L=2
+paper_021,n-Bi2S3_FET,on/off ratio,1e5,,=,
+paper_021,p-Te_FET,on/off ratio,1e3,,=,room temperature
+paper_024,MoS2_NMOS_bottom,mobility,38,cm2 V–1 s–1,=,
+paper_024,WSe2_PMOS_top,mobility,238,cm2 V–1 s–1,=,
+paper_024,MoS2_NMOS_bottom,on/off ratio,1e7,,>,
+paper_024,WSe2_PMOS_top,on/off ratio,1e7,,>,
+paper_025,LTPS p-FET,mobility,96.9,cm2/V·s,=,
+paper_025,ALD In2O3 n-FET,mobility,23.8,cm2/V·s,=,in the n-FET of the M3D CMOS inverter
+paper_032,IGZO n-FET,mobility,30.1,cm2/Vs,=,
+paper_032,SnOx p-FET,mobility,2.2,cm2/Vs,=,
+paper_032,IGZO n-FET,threshold voltage,0.5,V,~,
+paper_032,SnOx p-FET,threshold voltage,0.5,V,~,
+paper_033,SnO p-TFT,mobility,1.97,cm2/V·s,=,PMA at 275°C
+paper_033,SnO p-TFT,on/off ratio,5e4,,=,TCH = 8 nm
+paper_033,SnO p-TFT,subthreshold swing,230,mV/dec,=,TCH = 8 nm
+paper_033,SnO p-TFT,threshold voltage,0.18,V,=,LCH = 100 nm
+paper_033,SnO p-TFT,threshold voltage,0.3,V/dec,~,LCH = 100 nm
+paper_037,PFET,mobility,0.048,cm2 V−1 s−1,=,saturation region
+paper_037,PFET,threshold voltage,-0.2,V,=,
+paper_037,PFET,on/off ratio,1e4,,~,
+paper_037,NFET,mobility,0.084,cm2 V−1 s−1,=,saturation
+paper_037,NFET,threshold voltage,7.2,V,=,
+paper_037,NFET,on/off ratio,1e5,,~,
+paper_039,P-3NS Ge FET,subthreshold swing,115,mV/dec,=,LG = 200 nm
+paper_039,P-3NS Ge FET,on/off ratio,4.23e4,,~,LG = 200 nm
+paper_039,P-3NS Ge FET,threshold voltage,-0.19,V,=,LG = 200 nm
+paper_039,N-3NS Ge FET,subthreshold swing,134,mV/dec,=,LG = 200 nm
+paper_039,N-3NS Ge FET,on/off ratio,1.58e3,,~,LG = 200 nm
+paper_039,N-3NS Ge FET,threshold voltage,0.28,V,=,LG = 200 nm; VD = 0.05 V; ID = 1 x 10-8 A/um
+paper_041,layer_1_n_cnt_tft,mobility,67.40,cm2 V−1 s−1,=,
+paper_041,layer_2_p_cnt_tft,mobility,53.34,cm2 V−1 s−1,=,
+paper_041,layer_3_n_cnt_tft,mobility,31.91,cm2 V−1 s−1,=,
+paper_041,layer_4_p_cnt_tft,mobility,39.96,cm2 V−1 s−1,=,
+paper_041,layer_1_n_cnt_tft,on/off ratio,5.8e4,,=,
+paper_041,layer_2_p_cnt_tft,on/off ratio,6.56e4,,=,
+paper_041,layer_3_n_cnt_tft,on/off ratio,2.06e4,,=,
+paper_041,layer_4_p_cnt_tft,on/off ratio,8.68e3,,=,
+paper_044,F8T2_TFT,threshold voltage,-16,V,=,
+paper_044,a-IGZO_TFT,threshold voltage,18,V,=,
+paper_044,F8T2_TFT,subthreshold swing,1.1,V dec-1,=,
+paper_044,a-IGZO_TFT,subthreshold swing,0.9,V dec-1,=,
+paper_044,F8T2_TFT,mobility,1.7e-3,cm2 V-1 s-1,=,saturation region
+paper_044,a-IGZO_TFT,mobility,3.2,cm2 V-1 s-1,=,saturation region
+paper_044,F8T2_TFT,on/off ratio,1e7,,=,
+paper_044,a-IGZO_TFT,on/off ratio,1e7,,=,
+paper_053,WSe2 PMOS,threshold voltage,-0.4,V,=,mean value
+paper_058,Tier 1 Rtr,threshold voltage,0.2,V,=,OHAD + O plasma
+paper_058,Tier 1 Rtr,on/off ratio,1e-19,A/µm,<,single OHAD
+paper_065,ZnO_FET,mobility,36.3,cm2 V−1 s−1,=,
+paper_065,ZnO_FET,on/off ratio,1e8,,>,
+paper_065,Te_FET,mobility,10.1,cm2 V−1 s−1,=,gate length = 5 μm
+paper_065,Te_FET,on/off ratio,1e5,,>,
+paper_065,Te_FET,threshold voltage,50,mV,=,
+paper_065,Te_FET,subthreshold swing,600,mV dec−1,=,
+paper_072,CNT-FET,on/off ratio,1e5,,~,W/L=10 µm/2 µm
+paper_072,IGZO-FET,on/off ratio,1e8,,>,W/L=10 µm/2 µm
+paper_083,IWO_DG_FET,subthreshold swing,73,mV/dec,=,"LG=50nm, VDS 1V"
+paper_083,IWO_DG_FET,subthreshold swing,68,mV/dec,=,"LG=100nm, VDS 1V"
+paper_083,IWO_DG_FET,on/off ratio,1e12,,>,
+paper_083,IWO_DG_FET,subthreshold swing,81,mV/dec,=,LG=20nm
+paper_095,bottom_nFET,on/off ratio,500,,>,Vds=1 V
+paper_095,bottom_nFET,subthreshold swing,130-150,mV/dec,~,
+paper_095,bottom_pFET,on/off ratio,500,,>,Vds=1 V
+paper_095,bottom_pFET,subthreshold swing,130-150,mV/dec,~,
+paper_096,SWNT_FET,threshold voltage,0.26,V/dec,=,TG (SOG/HfO2)
+paper_096,SWNT_FET,on/off ratio,5.6e7,,=,TG (SOG/HfO2)
+paper_096,SWNT_FET,mobility,0.12,cm2 · V−1 · s−1,=,TG (SOG/HfO2)
+paper_096,SWNT_FET,threshold voltage,0.96,V,=,TG (SOG/HfO2)
+paper_096,Si_NMOSFET,mobility,134,cm2 · V−1·s−1,=,
+paper_096,SWNT_FET,mobility,22.45,cm2 · V−1·s−1,=,
+paper_097,p-channel Si FinFET,on/off ratio,1e6,,=,
+paper_097,p-channel Si FinFET,mobility,2.51,cm2 V−1 s−1,=,
+paper_097,p-channel Si FinFET,subthreshold swing,80,mV/dec,=,VDS = 1 V
+paper_097,n-channel MoS2 FET,on/off ratio,1e6,,=,
+paper_097,n-channel MoS2 FET,mobility,0.2,cm2 V−1 s−1,=,
+paper_097,n-channel MoS2 FET,subthreshold swing,130,mV/dec,=,
+paper_097,n-channel MoS2 FET,threshold voltage,-1.3,V,=,
+paper_098,top_nMOS,mobility,600,cm2/V s,=,VDS=0.2 V
+paper_098,top_pMOS,mobility,200,cm2/V s,=,VDS=0.2 V
+paper_098,bottom_nMOS,mobility,400,cm2/V s,=,VDS=0.2 V
+paper_098,bottom_pMOS,mobility,150,cm2/V s,=,VDS=0.2 V
+paper_098,top_nMOS,threshold voltage,0.5,V,=,
+paper_098,top_pMOS,threshold voltage,-1.7,V,=,
+paper_098,bottom_nMOS,threshold voltage,-0.5,V,=,
+paper_098,bottom_pMOS,threshold voltage,-1.0,V,=,
+paper_098,top_nMOS,subthreshold swing,180,mV/decade,=,
+paper_098,top_pMOS,subthreshold swing,190,mV/decade,=,
+paper_098,bottom_nMOS,subthreshold swing,250,mV/decade,=,
+paper_098,bottom_pMOS,subthreshold swing,240,mV/decade,=,
+paper_099,GZTO_TFT,mobility,1.2,cm2 V-1 s-1,=,top-gate TFT
+paper_099,pentacene_TFT,mobility,0.4,cm2 V-1 s-1,=,
+paper_099,GZTO_TFT,threshold voltage,-0.4,V,=,
+paper_099,pentacene_TFT,threshold voltage,-0.4,V,=,
+paper_100,n-channel IGZO TFT,mobility,7.61,cm2/V·s,=,
+paper_100,n-channel IGZO TFT,on/off ratio,4.30e8,,=,
+paper_100,n-channel IGZO TFT,threshold voltage,0.03,V,=,
+paper_100,n-channel IGZO TFT,threshold voltage,0.29,V/dec,=,
+paper_100,p-channel SnO TFT,mobility,1.34,cm2/V·s,=,
+paper_100,p-channel SnO TFT,on/off ratio,5.75e3,,=,
+paper_100,p-channel SnO TFT,threshold voltage,3.15,V,=,
+paper_100,p-channel SnO TFT,threshold voltage,3.62,V/dec,=,
+paper_101,n-type UTB MOSFET,subthreshold swing,88,mV/dec.,=,
+paper_101,p-type UTB MOSFET,subthreshold swing,121,mV/dec.,=,
+paper_101,n-type UTB MOSFET,threshold voltage,0.7,V,=,
+paper_101,p-type UTB MOSFET,threshold voltage,0.3,V,=,
+paper_101,n-type JL device,subthreshold swing,190,mV/dec.,=,Vd=Vb=1V
+paper_101,n-type JL device,on/off ratio,1e5,,>,Vd=Vb=1V
+paper_102,bottom_n_utb_mosfet,on/off ratio,75,μA/μm,=,|Vd|=1.5V and |Vg|=1.5V
+paper_102,bottom_n_utb_mosfet,subthreshold swing,150,mV/dec,=,
+paper_102,top_n_utb_mosfet,on/off ratio,70,μA/μm,=,|Vd|=1.5V and |Vg|=1.5V
+paper_102,top_n_utb_mosfet,subthreshold swing,150,mV/dec,=,
+paper_103,n-type CNT-TFT,on/off ratio,1e4,,>,
+paper_103,p-type CNT-TFT,on/off ratio,1e5,,>,
+paper_103,n-type CNT-TFT,subthreshold swing,250,mV/dec,~,
+paper_103,p-type CNT-TFT,subthreshold swing,170,mV/dec,~,
+paper_103,n-type CNT-TFT,mobility,9,cm2/(V·s),~,
+paper_103,p-type CNT-TFT,mobility,15,cm2/(V·s),>,
+paper_104,DG_In2O3_TFT,mobility,15,cm2 V−1 s−1,=,
+paper_104,DG_In2O3_TFT,threshold voltage,0.4,V dec−1,=,
+paper_104,DG_In2O3_TFT,on/off ratio,1e8,,=,
+paper_104,BG_In2O3_TFT,mobility,1.05-2.65,cm2 V−1 s−1,range,
+paper_104,BG_In2O3_TFT,on/off ratio,1e6,,~,
+paper_104,TG_In2O3_TFT,mobility,0.5-1.13,cm2 V−1 s−1,range,
+paper_105,n-type dual-gate transistor,subthreshold swing,110,mV dec-1,~,
+paper_105,p-type dual-gate transistor,subthreshold swing,80,mV dec-1,~,
+paper_105,n-type dual-gate transistor,threshold voltage,0.27,V,=,
+paper_105,p-type dual-gate transistor,threshold voltage,-0.30,V,=,
+paper_106,WSe2 pFET,on/off ratio,1e7,,~,Vd=-50 mV
+paper_106,WSe2 pFET,subthreshold swing,140,mV/dec,=,"Vd=-50 mV, SSmin"
+paper_106,WSe2 pFET,subthreshold swing,240,mV/dec,=,"Vd=-50 mV, SSave"
+paper_108,p-type MoS2-CrOCl VIP-FET,mobility,425,cm2 V-1 s-1,~,room temperature
+paper_108,p-type MoS2-CrOCl VIP-FET,on/off ratio,1e6,,=,room temperature
+paper_109,p-channel pentacene TFT,mobility,0.3,cm2/Vs,=,
+paper_109,n-channel a-IGZO TFT,mobility,5.3,cm2/Vs,=,
+paper_109,p-channel pentacene TFT,threshold voltage,-2.0,V,=,
+paper_109,n-channel a-IGZO TFT,threshold voltage,2.1,V,=,
+paper_111,planar SnOx TFT,mobility,38.7,cm2/V·s,=,VDS = -0.1 V
+paper_111,planar SnOx TFT,on/off ratio,2.5e3,,=,
+paper_111,planar SnOx TFT,subthreshold swing,240.9,mV/dec,=,
+paper_112,n-Bi2S3 FET,on/off ratio,2.01e5,,=,
+paper_112,n-Bi2S3 FET,subthreshold swing,0.515,V dec-1,=,
+paper_112,p-Te FET,on/off ratio,1.82e4,,=,
+paper_112,p-Te FET,subthreshold swing,0.750,V dec-1,=,
+paper_112,p-Te FET,mobility,1000,cm2/V·s,<=,
+paper_113,ZnO n-FET,mobility,14.2,cm2/V s,=,405 nm light
+paper_114,WSe2 pMOS,mobility,51.1,cm2 V–1 s–1,=,average
+paper_114,WSe2 pMOS,threshold voltage,-0.19,V,=,average
+paper_114,MoS2 nMOS,mobility,56.18,cm2 V–1 s–1,=,average
+paper_114,MoS2 nMOS,threshold voltage,0.17,V,=,average
+paper_115,bottom_A-CNT_FET,on/off ratio,1e3,,~,
+paper_115,bottom_A-CNT_FET,subthreshold swing,200,mV dec-1,=,"Lg = 370 nm, Vds = 1 V"
+paper_115,upper_A-CNT_FET,mobility,420,cm2 V-1 s-1,=,Lg = 210 nm
+paper_115,upper_A-CNT_FET,mobility,650,cm2 V-1 s-1,=,Lg = 370 nm
+paper_115,upper_A-CNT_FET,on/off ratio,1e3,,~,
+paper_115,upper_A-CNT_FET,subthreshold swing,200,mV dec-1,=,"Lg = 370 nm, Vds = 0.7 V"
+paper_116,first-layer a-IGZO transistor,threshold voltage,-0.5,V,=,before second-layer integration
+paper_116,first-layer a-IGZO transistor,threshold voltage,-0.6,V,=,after second-layer integration
+paper_116,first-layer a-IGZO transistor,on/off ratio,8.21e7,,=,"before second-layer integration, VDS = 0.1 V"
+paper_116,first-layer a-IGZO transistor,on/off ratio,1.09e8,,=,"after second-layer integration, VDS = 0.1 V"
+paper_116,first-layer a-IGZO transistor,subthreshold swing,121,mV/dec,=,before second-layer integration
+paper_116,first-layer a-IGZO transistor,subthreshold swing,73,mV/dec,=,after second-layer integration
+paper_116,second-layer a-IGZO transistor,on/off ratio,4.2e8,,=,VDS = 1 V
+paper_116,second-layer a-IGZO transistor,subthreshold swing,75.7,mV/dec,=,dual gate stacks of 30-nm Al2O3/5-nm SiO2

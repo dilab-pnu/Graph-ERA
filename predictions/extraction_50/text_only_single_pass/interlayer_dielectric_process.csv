@@ -1,0 +1,43 @@
+paper_id,ild_label,process_step_order,process_raw_text,method,process_temperature,process_time,process_ambient
+paper_001,Al2O3_interlayer_dielectric,1,thermal ALD with ozone as a reactant was employed for the Al2O3 interlayer dielectric,thermal ALD,,,O3
+paper_008,SU-8_interlayer_dielectric,1,an SU-8 photoresist layer was spincoated as the interlayer dielectric,spin coating,,,
+paper_008,SU-8_interlayer_dielectric,2,crosslinked via ultraviolet exposure,ultraviolet exposure,,,
+paper_008,Al2O3_buffering_layer,1,followed by the ALD of anadditionalAl2O3 buffering layer,ALD,,,
+paper_014,SiO2_ILD,1,deposited a 300 nm-thick SiO2 layer by PECVD at the temperature of 250 °C,PECVD,250 °C,,
+paper_016,ZrO2_interlayer_dielectric,1,20nm of ZrO2 was deposited at 110 C using ALD,ALD,110 C,,
+paper_020,PTFE_Al2O3_separator,1,A 120 nm-thick PTFE film was spin-coated at 3000 rpm for 60 s onto the first lamination,spin-coated,,60 s,
+paper_020,PTFE_Al2O3_separator,2,heated at 150 °C for 60 min to solidify the encapsulation,heating,150 °C,60 min,
+paper_020,PTFE_Al2O3_separator_oxide,1,deposition of a 60 nm-thick Al2O3 layer on it by ALD,ALD,150 °C,,trimethylaluminum and H2O
+paper_024,analog_interlayer_dielectric,1,thick layer of SiO x (10 nm) and ZrO2 (40 nm) was deposited using electron-beam evaporation and ALD,electron-beam evaporation,,,
+paper_024,analog_interlayer_dielectric,2,thick layer of SiO x (10 nm) and ZrO2 (40 nm) was deposited using electron-beam evaporation and ALD,ALD,,,
+paper_025,SiO2/SiNx_ILD,1,an interlayer dielectric (ILD) of SiO2/SiNx stack was deposited,deposition,,,
+paper_032,HfO2_interlayer_dielectric,1,10 nm HfO2 isolation layer was deposited by ALD at 200 ◦C,ALD,200 ◦C,,
+paper_039,bonding_oxide,1,ALD oxide was deposited on the surface of the wafers as a bonding oxide layer,ALD,,,
+paper_039,bonding_oxide,2,post bonding anneal at 300 ◦C for 2 hours,anneal,300 ◦C,2 hours,
+paper_039,SiO2_interlayer_dielectric,1,"SiO2 was deposited by PECVD, serving as an inter-layer dielectric",PECVD,,,
+paper_041,Al2O3_interlayer_1,1,a 30 nm Al2O3 layer was deposited on layer 1 via an ALD process,ALD,,,
+paper_041,Al2O3_interlayer_2,1,another 40 nm Al2O3 layer was deposited via ALD,ALD,,,
+paper_041,Y2O3_interlayer,1,a 15 nm yttrium oxide (Y2O3) film was formed by thermal oxidation on layer 2,thermal oxidation,,,
+paper_041,Al2O3_interlayer_3,1,a 35 nm Al2O3 layer was deposited on layer 3,deposition,,,
+paper_044,parylene_interlayer_dielectric,1,1- m-thick parylene layer... was deposited by vacuum evaporation,vacuum evaporation,,,
+paper_058,LTPECVD_interlayer_dielectric,1,"During the deposition of the interlayer dielectric, we used low-temperature plasma-enhanced chemical vapor deposition (LTPECVD) techniques",LTPECVD,200 ◦C,9 min,SiH4/N2O
+paper_058,LTPECVD_interlayer_dielectric,2,Chemical mechanical planarization (CMP) is used to achieve a smooth and uniform interlayer dielectric,CMP,,,
+paper_072,SiO2_interlayer_dielectric,1,interlayer dielectric of 1 µm SiO2 was deposited by PECVD at 300 ±C,PECVD,300 ±C,,
+paper_095,SiO2_interlayer_dielectric,1,SiO2 (200 nm) was deposited on the sample by plasma-enhanced chemical vapor deposition (PECVD),PECVD,80 °C,,SiH4:N2O:N2
+paper_096,SiO2_interlayer_dielectric,1,A SiO2 interlayer dielectric (ILD) is deposited by PECVD,PECVD,,,
+paper_097,intermediate_SiO2_layer,1,a 750 nm tetraethyl orthosilicate (TEOS) layer was deposited on Si FinFET to serve as the precursor for synthesizing SiO2 via a plasmaenhanced chemical vapor deposition (PECVD) process,PECVD,,,
+paper_097,intermediate_SiO2_layer,2,The intermediate SiO2 layer was then thinned down to 250 nm using CMP,CMP,,,
+paper_098,SiO2_interlayer_dielectric,1,1.2 lm thick SiO2 was deposited,deposition,,,
+paper_099,P(VDF/TrFE)_separator,1,200 nm-thick ﬁlms of P(VDF/TrFE) 75/25 mol% copolymer were coated on the GZTO-TFT by spin casting 6 wt% cyclohexanone solutions,spin casting,,,cyclohexanone solutions
+paper_099,P(VDF/TrFE)_separator,2,The P(VDF/TrFE) polymer ﬁlms were cured at 160 °C for 2 h in a vacuum oven,curing,160 °C,2 h,vacuum
+paper_103,Al2O3_separation_layer,1,A 30 nm alumina thin film was fabricated as the dielectric layer and also the separation layer of the two-layer device using ALD,ALD,120 °C,,trimethylaluminum and water
+paper_104,parylene_C_interstack_buffer,1,interstack buffers (parylene C) to realize the 10-S DG device,CVD,RT,,
+paper_107,PI_Al2O3_interlayer_dielectric,1,hybrid dielectric layer... was deposited by atom layer deposition at 165 °C,ALD,165 °C,,
+paper_107,PI_Al2O3_interlayer_dielectric,2,dielectric was patterned by phosphoric acid etching at 70 °C for 2 min,phosphoric acid etching,70 °C,2 min,phosphoric acid
+paper_112,Al2O3_interlayer_dielectric,1,dielectric layers consist of Al2O3 deposited at 150 °C using ALD,ALD,150 °C,,
+paper_114,a-HfO2_encapsulation,1,The first pMOS arrays were isolated by an a-HfO2 encapsulation,deposition,,,
+paper_115,SOG_ILD,1,SOG solution (DesertSilicon NDG2000) was spin-coated with 4000 rpm onto the bottom layer,spin coating,,,
+paper_115,SOG_ILD,2,followed by baking at 220 C for 20 min in order to evaporate off the solvent completely,baking,220 C,20 min,
+paper_115,SOG_ILD,3,SOG covered sample was immersed into acetone to remove residual soluble ingredients,immersion,,,acetone
+paper_116,SiO2_interlayer_isolation_layer,1,100-nm SiO2 deposited by PECVD at 200 ◦C is used as the interlayer isolation layer (IL),PECVD,200 ◦C,,
+paper_116,SiO2_interlayer_isolation_layer,2,etched by buffered oxide etch (BOE),wet etching,,,buffered oxide etch (BOE)

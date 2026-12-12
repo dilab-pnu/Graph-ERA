@@ -1,0 +1,444 @@
+paper_id,transistor_label,layer_label,tier_order,polarity,device_structure,layer_type,layer_material,layer_thickness
+paper_001,SnO_TFT,sno_tft_channel,1,p-type,planar,channel,SnO,
+paper_001,IGZO_TFT,igzo_tft_channel,2,n-type,planar,channel,IGZO,
+paper_002,Te-TeOx p-FET,te_teox_channel,1,p-type,planar,channel,Te-TeOx,10 nm
+paper_002,Te-TeOx p-FET,p_gate_dielectric,1,p-type,planar,gate_dielectric,HfO2,10 nm
+paper_002,Te-TeOx p-FET,p_gate_electrode,1,p-type,planar,gate_electrode,W,45 nm
+paper_002,ITO n-FET,ito_channel,1,n-type,planar,channel,ITO,2 nm
+paper_002,ITO n-FET,n_gate_dielectric,1,n-type,planar,gate_dielectric,HfO2,10 nm
+paper_002,ITO n-FET,n_gate_electrode,1,n-type,planar,gate_electrode,W,45 nm
+paper_003,IGZO n-FET,igzo_nfet_channel,1,n-type,planar,channel,IGZO,5 nm
+paper_003,IGZO n-FET,igzo_nfet_sd,1,n-type,planar,source_drain,Ni/Pd,20/10 nm
+paper_003,IGZO n-FET,igzo_nfet_gd,1,n-type,planar,gate_dielectric,HfO2,10 nm
+paper_003,IGZO n-FET,igzo_nfet_ge,1,n-type,planar,gate_electrode,Ni/Pd,20/10 nm
+paper_003,Te0.8Se0.2 p-FET,tese_pfet_channel,2,p-type,planar,channel,Te0.8Se0.2,7 nm
+paper_003,Te0.8Se0.2 p-FET,tese_pfet_sd,2,p-type,planar,source_drain,Ni/Pd,20/10 nm
+paper_003,Te0.8Se0.2 p-FET,tese_pfet_gd,2,p-type,planar,gate_dielectric,HfO2,10 nm
+paper_003,Te0.8Se0.2 p-FET,tese_pfet_ge,2,p-type,planar,gate_electrode,W,30 nm
+paper_004,n-MoS2_transistor,mos2_channel,1,n-type,planar,channel,MoS2,
+paper_004,n-MoS2_transistor,mos2_sd,1,n-type,planar,source_drain,Cr/Au,10/40 nm
+paper_004,n-MoS2_transistor,mos2_gd,1,n-type,planar,gate_dielectric,MoO3,9.31 nm
+paper_004,n-MoS2_transistor,mos2_ge,1,n-type,planar,gate_electrode,Au,50 nm
+paper_004,p-WSe2_transistor,wse2_channel,2,p-type,planar,channel,WSe2,
+paper_004,p-WSe2_transistor,wse2_gd,2,p-type,planar,gate_dielectric,MoO3,9.31 nm
+paper_004,p-WSe2_transistor,wse2_ge,2,p-type,planar,gate_electrode,Au,50 nm
+paper_005,n-type IGZO TFT,igzo_tft_channel,1,n-type,planar,channel,IGZO,
+paper_005,n-type IGZO TFT,igzo_tft_gate_dielectric,1,n-type,planar,gate_dielectric,HfO2,50 nm
+paper_005,n-type IGZO TFT,igzo_tft_gate_electrode,1,n-type,planar,gate_electrode,ITO,40 nm
+paper_005,n-type IGZO TFT,igzo_tft_source_drain,1,n-type,planar,source_drain,ITO,40 nm
+paper_005,p-type copper tin halide TFT,p_tft_channel,2,p-type,planar,channel,Cu3SnCl2I3,
+paper_005,p-type copper tin halide TFT,p_tft_gate_dielectric,2,p-type,planar,gate_dielectric,HfO2,50 nm
+paper_005,p-type copper tin halide TFT,p_tft_gate_electrode,2,p-type,planar,gate_electrode,ITO,40 nm
+paper_005,p-type copper tin halide TFT,p_tft_source_drain,2,p-type,planar,source_drain,ITO/Pt/Au,
+paper_006,IGZO n-type transistor,igzo_channel,1,n-type,planar,channel,IGZO,2 nm
+paper_006,IGZO n-type transistor,igzo_sd,1,n-type,planar,source_drain,Ni/Pd,30 nm/20 nm
+paper_006,IGZO n-type transistor,igzo_gd,1,n-type,planar,gate_dielectric,HfO2,8 nm
+paper_006,IGZO n-type transistor,igzo_ge,1,n-type,planar,gate_electrode,Ni/Pd,20 nm/20 nm
+paper_006,TeOx/Te p-type transistor,te_channel,2,p-type,planar,channel,TeOx/Te,14 nm
+paper_006,TeOx/Te p-type transistor,te_sd,2,p-type,planar,source_drain,Ni,40 nm
+paper_006,TeOx/Te p-type transistor,te_gd,2,p-type,planar,gate_dielectric,HfO2,8 nm
+paper_006,TeOx/Te p-type transistor,te_ge,2,p-type,planar,gate_electrode,Ni/Pd,20 nm/20 nm
+paper_008,n-type MoS2 transistor,mos2_channel,1,n-type,planar,channel,MoS2,5 nm
+paper_008,n-type MoS2 transistor,mos2_gate_dielectric,1,n-type,planar,gate_dielectric,Al2O3,60 nm
+paper_008,n-type MoS2 transistor,mos2_gate_electrode,1,n-type,planar,gate_electrode,Ni,
+paper_008,n-type MoS2 transistor,mos2_source_drain,1,n-type,planar,source_drain,Ni,40 nm
+paper_008,p-type WSe2 transistor,wse2_channel,2,p-type,planar,channel,WSe2,5 nm
+paper_008,p-type WSe2 transistor,wse2_gate_dielectric,2,p-type,planar,gate_dielectric,Al2O3,60 nm
+paper_008,p-type WSe2 transistor,wse2_gate_electrode,2,p-type,planar,gate_electrode,Ni,
+paper_008,p-type WSe2 transistor,wse2_source_drain,2,p-type,planar,source_drain,Ni,40 nm
+paper_009,poly-Si P-TFT,poly-Si_channel,1,p-type,planar,channel,poly-Si,50 nm
+paper_009,poly-Si P-TFT,poly-Si_gate_dielectric,1,p-type,planar,gate_dielectric,HfO2,15 nm
+paper_009,poly-Si P-TFT,poly-Si_gate_electrode,1,p-type,planar,gate_electrode,Mo,
+paper_009,poly-Si P-TFT,poly-Si_source_drain,1,p-type,planar,source_drain,BF2,
+paper_009,a-IWO N-TFT,a-IWO_channel,2,n-type,planar,channel,a-IWO,2.5 nm
+paper_009,a-IWO N-TFT,a-IWO_gate_dielectric,2,n-type,planar,gate_dielectric,HfO2,10 nm
+paper_009,a-IWO N-TFT,a-IWO_gate_electrode,2,n-type,planar,gate_electrode,Mo,
+paper_009,a-IWO N-TFT,a-IWO_source_drain,2,n-type,planar,source_drain,Mo,
+paper_010,SOI_pFET,pFET_channel,1,p-type,planar,channel,p-Si,100 nm
+paper_010,SOI_pFET,pFET_source_drain,1,p-type,planar,source_drain,Ti/Au,20 nm/80 nm
+paper_010,SOI_pFET,pFET_gate_dielectric,1,p-type,planar,gate_dielectric,HfO2,20 nm
+paper_010,SOI_pFET,pFET_gate_electrode,1,p-type,planar,gate_electrode,Au,60 nm
+paper_010,MoS2_nFET,nFET_channel,2,n-type,planar,channel,MoS2,
+paper_010,MoS2_nFET,nFET_gate_dielectric,2,n-type,planar,gate_dielectric,HfO2,20 nm
+paper_010,MoS2_nFET,nFET_gate_electrode,2,n-type,planar,gate_electrode,Au,40 nm
+paper_011,p-type Si FET,si_fet_channel,1,p-type,planar,channel,Si,
+paper_011,n-type IGTO TFT,igto_tft_channel,2,n-type,planar,channel,IGTO,10-nm
+paper_011,n-type IGTO TFT,igto_tft_gate_dielectric,2,n-type,planar,gate_dielectric,HfO2,10-nm
+paper_011,n-type IGTO TFT,igto_tft_gate_electrode,2,n-type,planar,gate_electrode,W,100-nm
+paper_011,n-type IGTO TFT,igto_tft_source_drain,2,n-type,planar,source_drain,ITO,100-nm
+paper_013,n-MoS2 FET,n_mos2_channel,1,n-type,planar,channel,MoS2,0.8 nm
+paper_013,n-MoS2 FET,n_mos2_sd,1,n-type,planar,source_drain,Ti/Au,10/50 nm
+paper_013,n-MoS2 FET,n_mos2_gd,1,n-type,planar,gate_dielectric,HfO2,20 nm
+paper_013,n-MoS2 FET,n_mos2_ge,1,n-type,planar,gate_electrode,In/Au,10/20 nm
+paper_013,p-MoTe2 FET,p_mote2_channel,2,p-type,planar,channel,MoTe2,5.6 nm
+paper_013,p-MoTe2 FET,p_mote2_sd,2,p-type,planar,source_drain,In/Au,10/40 nm
+paper_013,p-MoTe2 FET,p_mote2_gd,2,p-type,planar,gate_dielectric,HfO2,30 nm
+paper_013,p-MoTe2 FET,p_mote2_ge,2,p-type,planar,gate_electrode,In/Au,10/20 nm
+paper_014,MoS2 NMOS,mos2_nmos_channel,1,n-type,planar,channel,MoS2,monolayer
+paper_014,MoS2 NMOS,mos2_nmos_gate_dielectric,1,n-type,planar,gate_dielectric,HfO2,10 nm
+paper_014,MoS2 NMOS,mos2_nmos_gate_electrode,1,n-type,planar,gate_electrode,Al/Ti,30/5 nm
+paper_014,MoS2 NMOS,mos2_nmos_source_drain,1,n-type,planar,source_drain,Ti/Al/Ti,5/30/5 nm
+paper_014,WSe2 PMOS,wse2_pmos_channel,2,p-type,planar,channel,WSe2,monolayer
+paper_014,WSe2 PMOS,wse2_pmos_source_drain,2,p-type,planar,source_drain,Ti/Al/Ti,5/30/5 nm
+paper_016,MoS2_NMOS,mos2_nmos_channel,1,n-type,planar,channel,MoS2,3.5nm
+paper_016,MoS2_NMOS,mos2_nmos_sd,1,n-type,planar,source_drain,Ni,40nm
+paper_016,MoS2_NMOS,mos2_nmos_gd,1,n-type,planar,gate_dielectric,ZrO2,20nm
+paper_016,MoS2_NMOS,mos2_nmos_ge,1,n-type,planar,gate_electrode,Ni,40nm
+paper_016,WSe2_PMOS,wse2_pmos_channel,2,p-type,planar,channel,WSe2,2.8nm
+paper_016,WSe2_PMOS,wse2_pmos_sd,2,p-type,planar,source_drain,Pt/Au,10nm/30nm
+paper_016,WSe2_PMOS,wse2_pmos_gd,2,p-type,planar,gate_dielectric,ZrO2,20nm
+paper_016,WSe2_PMOS,wse2_pmos_ge,2,p-type,planar,gate_electrode,Ni,40nm
+paper_019,a-IZO N-TFT,a_izo_n_tft_channel,1,n-type,planar,channel,a-IZO,2 nm
+paper_019,a-IZO N-TFT,a_izo_n_tft_gate_dielectric,1,n-type,planar,gate_dielectric,HfO2,6 nm
+paper_019,a-IZO N-TFT,a_izo_n_tft_gate_electrode,1,n-type,planar,gate_electrode,Mo,25 nm
+paper_019,a-IZO N-TFT,a_izo_n_tft_source_drain,1,n-type,planar,source_drain,Mo,
+paper_019,LTPS P-TFT,ltps_p_tft_channel,1,p-type,planar,channel,poly-Si,
+paper_020,CNT_driver_TFT,cnt_driver_channel,1,p-type,planar,channel,CNT,
+paper_020,CNT_driver_TFT,cnt_driver_gd,1,p-type,planar,gate_dielectric,Al2O3,40 nm
+paper_020,CNT_driver_TFT,cnt_driver_ge,1,p-type,planar,gate_electrode,Ti/Au,5/50 nm
+paper_020,CNT_driver_TFT,cnt_driver_sd,1,p-type,planar,source_drain,Ti/Au,5/50 nm
+paper_020,CNT_load_TFT,cnt_load_channel,2,p-type,planar,channel,CNT,
+paper_020,CNT_load_TFT,cnt_load_gd,2,p-type,planar,gate_dielectric,Al2O3,40 nm
+paper_020,CNT_load_TFT,cnt_load_ge,2,p-type,planar,gate_electrode,Ti/Au,5/50 nm
+paper_020,CNT_load_TFT,cnt_load_sd,2,p-type,planar,source_drain,Ti/Au,5/50 nm
+paper_021,n-Bi2S3_FET,n_Bi2S3_channel,1,n-type,planar,channel,Bi2S3,
+paper_021,n-Bi2S3_FET,n_Bi2S3_gate_dielectric,1,n-type,planar,gate_dielectric,Al2O3,20 nm
+paper_021,n-Bi2S3_FET,n_Bi2S3_gate_electrode,1,n-type,planar,gate_electrode,In/Au,5/15 nm
+paper_021,n-Bi2S3_FET,n_Bi2S3_source_drain,1,n-type,planar,source_drain,Ti/Au,10/15 nm
+paper_021,p-Te_FET,p_Te_channel,2,p-type,planar,channel,Te,
+paper_021,p-Te_FET,p_Te_gate_dielectric,2,p-type,planar,gate_dielectric,Al2O3,20 nm
+paper_021,p-Te_FET,p_Te_gate_electrode,2,p-type,planar,gate_electrode,In/Au,5/15 nm
+paper_021,p-Te_FET,p_Te_source_drain,2,p-type,planar,source_drain,Pd/Au,5/30 nm
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_channel,1,n-type,planar,channel,MoS2,3-7 nm
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_sd,1,n-type,planar,source_drain,Ni,40 nm
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_gd,1,n-type,planar,gate_dielectric,SiO x/ZrO2,1 nm/20 nm
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_ge,1,n-type,planar,gate_electrode,Ni,40 nm
+paper_024,WSe2_PMOS_top,wse2_pmos_top_channel,2,p-type,planar,channel,WSe2,3-7 nm
+paper_024,WSe2_PMOS_top,wse2_pmos_top_sd,2,p-type,planar,source_drain,Pt/Au,10 nm/30 nm
+paper_024,WSe2_PMOS_top,wse2_pmos_top_gd,2,p-type,planar,gate_dielectric,SiO x/ZrO2,1 nm/20 nm
+paper_024,WSe2_PMOS_top,wse2_pmos_top_ge,2,p-type,planar,gate_electrode,Ni,40 nm
+paper_024,MoS2_NMOS_top,mos2_nmos_top_channel,2,n-type,planar,channel,MoS2,3-7 nm
+paper_024,MoS2_NMOS_top,mos2_nmos_top_sd,2,n-type,planar,source_drain,Ni,40 nm
+paper_024,MoS2_NMOS_top,mos2_nmos_top_gd,2,n-type,planar,gate_dielectric,SiO x/ZrO2,1 nm/20 nm
+paper_024,MoS2_NMOS_top,mos2_nmos_top_ge,2,n-type,planar,gate_electrode,Ni,40 nm
+paper_025,LTPS p-FET,ltps_pfet_channel,1,p-type,planar,channel,poly-Si,47.5 nm
+paper_025,LTPS p-FET,ltps_pfet_gate_dielectric,1,p-type,planar,gate_dielectric,SiNx/SiO2,140 nm
+paper_025,LTPS p-FET,ltps_pfet_gate_electrode,1,p-type,planar,gate_electrode,Mo,300 nm
+paper_025,LTPS p-FET,ltps_pfet_sd,1,p-type,planar,source_drain,Ti/Al/Ti,
+paper_025,ALD In2O3 n-FET,ald_in2o3_nfet_channel,2,n-type,planar,channel,In2O3,
+paper_025,ALD In2O3 n-FET,ald_in2o3_nfet_gate_dielectric,2,n-type,planar,gate_dielectric,Al2O3,12 nm
+paper_025,ALD In2O3 n-FET,ald_in2o3_nfet_gate_electrode,2,n-type,planar,gate_electrode,ITO,50 nm
+paper_025,ALD In2O3 n-FET,ald_in2o3_nfet_sd,2,n-type,planar,source_drain,Ni,
+paper_032,SnOx p-FET,snox_p_channel,1,p-type,planar,channel,SnOx,
+paper_032,SnOx p-FET,snox_p_gate_dielectric,1,p-type,planar,gate_dielectric,HfO2,10 nm
+paper_032,SnOx p-FET,snox_p_gate_electrode,1,p-type,planar,gate_electrode,Ti/Pt,
+paper_032,SnOx p-FET,snox_p_source_drain,1,p-type,planar,source_drain,Ti/Au,
+paper_032,IGZO n-FET,igzo_n_channel,2,n-type,planar,channel,IGZO,
+paper_032,IGZO n-FET,igzo_n_gate_dielectric,2,n-type,planar,gate_dielectric,HfO2,
+paper_032,IGZO n-FET,igzo_n_gate_electrode,2,n-type,planar,gate_electrode,Ti/Au,
+paper_032,IGZO n-FET,igzo_n_source_drain,2,n-type,planar,source_drain,Ti/Au,
+paper_033,SnO p-TFT,sno_p_channel,1,p-type,planar,channel,SnO,8 nm
+paper_033,SnO p-TFT,sno_p_gate_dielectric,1,p-type,planar,gate_dielectric,HfO2,10 nm
+paper_033,SnO p-TFT,sno_p_gate_electrode,1,p-type,planar,gate_electrode,Mo,25 nm
+paper_033,SnO p-TFT,sno_p_sd,1,p-type,planar,source_drain,,
+paper_033,ITO n-TFT,ito_n_channel,2,n-type,planar,channel,ITO,
+paper_033,ITO n-TFT,ito_n_gate_dielectric,2,n-type,planar,gate_dielectric,,
+paper_033,ITO n-TFT,ito_n_gate_electrode,2,n-type,planar,gate_electrode,,
+paper_033,ITO n-TFT,ito_n_sd,2,n-type,planar,source_drain,,
+paper_037,NFET,nfet_channel,1,n-type,planar,channel,P(NDI2OD-T2),
+paper_037,NFET,nfet_gate_dielectric,1,n-type,planar,gate_dielectric,Cytop/PVP:PMF,
+paper_037,NFET,nfet_gate_electrode,1,n-type,planar,gate_electrode,Al,50 nm
+paper_037,NFET,nfet_source_drain,1,n-type,planar,source_drain,Au/Ti,
+paper_037,PFET,pfet_channel,2,p-type,planar,channel,TIPS-pentacene,
+paper_037,PFET,pfet_gate_dielectric,2,p-type,planar,gate_dielectric,PVP:PMF,
+paper_037,PFET,pfet_gate_electrode,2,p-type,planar,gate_electrode,Al,50 nm
+paper_037,PFET,pfet_source_drain,2,p-type,planar,source_drain,Au,40 nm
+paper_039,P-3NS Ge FET,p3ns_ge_channel,2,p-type,GAA,channel,Ge,40 nm
+paper_039,P-3NS Ge FET,p3ns_ge_gate_dielectric,2,p-type,GAA,gate_dielectric,Al2O3,5 nm
+paper_039,P-3NS Ge FET,p3ns_ge_gate_electrode,2,p-type,GAA,gate_electrode,TiN,20 nm
+paper_039,N-3NS Ge FET,n3ns_ge_channel,1,n-type,GAA,channel,Ge,40 nm
+paper_039,N-3NS Ge FET,n3ns_ge_gate_dielectric,1,n-type,GAA,gate_dielectric,Al2O3,5 nm
+paper_039,N-3NS Ge FET,n3ns_ge_gate_electrode,1,n-type,GAA,gate_electrode,TiN,20 nm
+paper_041,layer_1_n_cnt_tft,l1_n_channel,1,n-type,planar,channel,CNT,
+paper_041,layer_1_n_cnt_tft,l1_n_gd,1,n-type,planar,gate_dielectric,SiNx,50 nm
+paper_041,layer_1_n_cnt_tft,l1_n_ge,1,n-type,planar,gate_electrode,Ti/Au,5 nm/50 nm
+paper_041,layer_1_n_cnt_tft,l1_n_sd,1,n-type,planar,source_drain,Ti/Au,5 nm/50 nm
+paper_041,layer_2_p_cnt_tft,l2_p_channel,2,p-type,planar,channel,CNT,
+paper_041,layer_2_p_cnt_tft,l2_p_gd,2,p-type,planar,gate_dielectric,Al2O3,30 nm
+paper_041,layer_2_p_cnt_tft,l2_p_ge,2,p-type,planar,gate_electrode,Ti/Au,5 nm/50 nm
+paper_041,layer_2_p_cnt_tft,l2_p_sd,2,p-type,planar,source_drain,Ti/Pd,0.5 nm/50 nm
+paper_041,layer_3_n_cnt_tft,l3_n_channel,3,n-type,planar,channel,CNT,
+paper_041,layer_3_n_cnt_tft,l3_n_gd,3,n-type,planar,gate_dielectric,SiNx,50 nm
+paper_041,layer_3_n_cnt_tft,l3_n_ge,3,n-type,planar,gate_electrode,Ti/Au,5 nm/50 nm
+paper_041,layer_3_n_cnt_tft,l3_n_sd,3,n-type,planar,source_drain,Ti/Au,5 nm/50 nm
+paper_041,layer_4_p_cnt_tft,l4_p_channel,4,p-type,planar,channel,CNT,
+paper_041,layer_4_p_cnt_tft,l4_p_gd,4,p-type,planar,gate_dielectric,Al2O3,30 nm
+paper_041,layer_4_p_cnt_tft,l4_p_ge,4,p-type,planar,gate_electrode,Ti/Au,5 nm/50 nm
+paper_041,layer_4_p_cnt_tft,l4_p_sd,4,p-type,planar,source_drain,Ti/Pd,0.5 nm/50 nm
+paper_044,F8T2_TFT,F8T2_channel,1,p-type,planar,channel,F8T2,50 nm
+paper_044,F8T2_TFT,F8T2_gate_dielectric,1,p-type,planar,gate_dielectric,polymer,700 nm
+paper_044,F8T2_TFT,F8T2_gate_electrode,1,p-type,planar,gate_electrode,Au,
+paper_044,F8T2_TFT,F8T2_source_drain,1,p-type,planar,source_drain,Au/Cr,
+paper_044,a-IGZO_TFT,a-IGZO_channel,2,n-type,planar,channel,a-IGZO,
+paper_044,a-IGZO_TFT,a-IGZO_gate_dielectric,2,n-type,planar,gate_dielectric,parylene,1 μm
+paper_044,a-IGZO_TFT,a-IGZO_gate_electrode,2,n-type,planar,gate_electrode,Au,
+paper_044,a-IGZO_TFT,a-IGZO_source_drain,2,n-type,planar,source_drain,Au/Ti,
+paper_053,MoS2 NMOS,mos2_nmos_channel,1,n-type,planar,channel,MoS2,
+paper_053,WSe2 PMOS,wse2_pmos_channel,2,p-type,planar,channel,WSe2,
+paper_058,Tier 1 Rtr,tier1_rtr_channel,1,n-type,planar,channel,a-IGZO,20 nm
+paper_058,Tier 1 Rtr,tier1_rtr_gate_dielectric,1,n-type,planar,gate_dielectric,HfO2,15 nm
+paper_058,Tier 1 Rtr,tier1_rtr_gate_electrode,1,n-type,planar,gate_electrode,Mo,60 nm
+paper_058,Tier 1 Rtr,tier1_rtr_source_drain,1,n-type,planar,source_drain,Mo,60 nm
+paper_058,Tier 2 Wtr,tier2_wtr_channel,2,n-type,planar,channel,a-IGZO,20 nm
+paper_058,Tier 2 Wtr,tier2_wtr_gate_dielectric,2,n-type,planar,gate_dielectric,HfO2,15 nm
+paper_058,Tier 2 Wtr,tier2_wtr_gate_electrode,2,n-type,planar,gate_electrode,Mo,60 nm
+paper_058,Tier 2 Wtr,tier2_wtr_source_drain,2,n-type,planar,source_drain,Mo,60 nm
+paper_065,Te_FET,te_channel,1,p-type,planar,channel,Te,4.4 nm
+paper_065,Te_FET,te_sd,1,p-type,planar,source_drain,Ni,60 nm
+paper_065,Te_FET,te_gd,1,p-type,planar,gate_dielectric,Al2O3,11 nm
+paper_065,Te_FET,te_ge,1,p-type,planar,gate_electrode,Al,60 nm
+paper_065,ZnO_FET,zno_channel,2,n-type,planar,channel,ZnO,12.6 nm
+paper_065,ZnO_FET,zno_sd,2,n-type,planar,source_drain,Al,60 nm
+paper_065,ZnO_FET,zno_gd,2,n-type,planar,gate_dielectric,Al2O3,11 nm
+paper_065,ZnO_FET,zno_ge,2,n-type,planar,gate_electrode,Al,60 nm
+paper_072,Si-MOSFET,si_mosfet_channel,1,,planar,channel,Si,
+paper_072,CNT-FET,cnt_fet_channel,3,p-type,planar,channel,CNT,
+paper_072,CNT-FET,cnt_fet_sd,3,p-type,planar,source_drain,Pd,30 nm
+paper_072,CNT-FET,cnt_fet_gd,3,p-type,planar,gate_dielectric,HfO2,10 nm
+paper_072,CNT-FET,cnt_fet_ge,3,p-type,planar,gate_electrode,Pd,45 nm
+paper_072,IGZO-FET,igzo_fet_channel,3,n-type,planar,channel,IGZO,10 nm
+paper_072,IGZO-FET,igzo_fet_sd,3,n-type,planar,source_drain,Ti/Pt,20 nm/65 nm
+paper_072,IGZO-FET,igzo_fet_gd,3,n-type,planar,gate_dielectric,HfO2,15 nm
+paper_072,IGZO-FET,igzo_fet_ge,3,n-type,planar,gate_electrode,Pd,45 nm
+paper_083,IWO_DG_FET,iwo_channel,1,n-type,planar,channel,W-doped In2O3,5 nm
+paper_083,IWO_DG_FET,iwo_sd,1,n-type,planar,source_drain,Ni,30 nm
+paper_083,IWO_DG_FET,iwo_gd_back,1,n-type,planar,gate_dielectric,HfO2,5 nm
+paper_083,IWO_DG_FET,iwo_ge_back,1,n-type,planar,gate_electrode,Pd,20 nm
+paper_083,IWO_DG_FET,iwo_gd_top,1,n-type,planar,gate_dielectric,HfO2,5 nm
+paper_083,IWO_DG_FET,iwo_ge_top,1,n-type,planar,gate_electrode,Pd,
+paper_083,read_transistor,read_channel,1,n-type,planar,channel,W-doped In2O3,5 nm
+paper_083,read_transistor,read_sd,1,n-type,planar,source_drain,Ni,30 nm
+paper_083,read_transistor,read_gd_back,1,n-type,planar,gate_dielectric,HfO2,5 nm
+paper_083,read_transistor,read_ge_back,1,n-type,planar,gate_electrode,Pd,20 nm
+paper_083,read_transistor,read_gd_top,1,n-type,planar,gate_dielectric,HfO2,5 nm
+paper_083,read_transistor,read_ge_top,1,n-type,planar,gate_electrode,Pd,
+paper_083,write_transistor,write_channel,1,n-type,planar,channel,W-doped In2O3,5 nm
+paper_083,write_transistor,write_sd,1,n-type,planar,source_drain,Ni,30 nm
+paper_083,write_transistor,write_gd_back,1,n-type,planar,gate_dielectric,HfO2,5 nm
+paper_083,write_transistor,write_ge_back,1,n-type,planar,gate_electrode,Pd,20 nm
+paper_083,write_transistor,write_gd_top,1,n-type,planar,gate_dielectric,HfO2,5 nm
+paper_083,write_transistor,write_ge_top,1,n-type,planar,gate_electrode,Pd,
+paper_095,bottom_nFET,bottom_nFET_channel,1,n-type,planar,channel,CNT,
+paper_095,bottom_nFET,bottom_nFET_gate_dielectric,1,n-type,planar,gate_dielectric,HfO2,8.5 nm
+paper_095,bottom_nFET,bottom_nFET_gate_electrode,1,n-type,planar,gate_electrode,Ti/Pd/Au,0.3 nm/20 nm/100 nm
+paper_095,bottom_nFET,bottom_nFET_source_drain,1,n-type,planar,source_drain,Sc/Al,80 nm/40 nm
+paper_095,bottom_pFET,bottom_pFET_channel,1,p-type,planar,channel,CNT,
+paper_095,bottom_pFET,bottom_pFET_gate_dielectric,1,p-type,planar,gate_dielectric,HfO2,8.5 nm
+paper_095,bottom_pFET,bottom_pFET_gate_electrode,1,p-type,planar,gate_electrode,Ti/Pd/Au,0.3 nm/20 nm/100 nm
+paper_095,bottom_pFET,bottom_pFET_source_drain,1,p-type,planar,source_drain,Pd/Au,40 nm/20 nm
+paper_095,upper_sensor_FET,upper_sensor_FET_channel,2,n-type,planar,channel,CNT,
+paper_095,upper_sensor_FET,upper_sensor_FET_source_drain,2,n-type,planar,source_drain,Ti/Au,20 nm/60 nm
+paper_095,upper_load_FET,upper_load_FET_channel,2,n-type,planar,channel,CNT,
+paper_095,upper_load_FET,upper_load_FET_source_drain,2,n-type,planar,source_drain,Ti/Au,20 nm/60 nm
+paper_096,Si_NMOSFET,si_nmos_gate_dielectric,1,n-type,planar,gate_dielectric,Al2O3,30 nm
+paper_096,Si_NMOSFET,si_nmos_gate_electrode,1,n-type,planar,gate_electrode,Ti/Cr,25 nm/45 nm
+paper_096,Si_NMOSFET,si_nmos_source_drain,1,n-type,planar,source_drain,,
+paper_096,SWNT_FET,swnt_channel,2,p-type,planar,channel,SWNT,
+paper_096,SWNT_FET,swnt_source_drain,2,p-type,planar,source_drain,Cr/Ni/Cr,2 nm/40 nm/30 nm
+paper_096,SWNT_FET,swnt_gate_dielectric_sog,2,p-type,planar,gate_dielectric,SOG,
+paper_096,SWNT_FET,swnt_gate_dielectric_hfo2,2,p-type,planar,gate_dielectric,HfO2,30 nm
+paper_096,SWNT_FET,swnt_gate_electrode,2,p-type,planar,gate_electrode,,
+paper_097,p-channel Si FinFET,si_finfet_channel,1,p-type,FinFET,channel,Si,20 nm
+paper_097,p-channel Si FinFET,si_finfet_gate_dielectric,1,p-type,FinFET,gate_dielectric,HfO2,2.5 nm
+paper_097,p-channel Si FinFET,si_finfet_gate_electrode,1,p-type,FinFET,gate_electrode,TaN/TiN,
+paper_097,n-channel MoS2 FET,mos2_fet_channel,2,n-type,planar,channel,MoS2,
+paper_097,n-channel MoS2 FET,mos2_fet_gate_dielectric,2,n-type,planar,gate_dielectric,Al2O3,20 nm
+paper_097,n-channel MoS2 FET,mos2_fet_gate_electrode,2,n-type,planar,gate_electrode,Ti/Ni,
+paper_097,n-channel MoS2 FET,mos2_fet_source_drain,2,n-type,planar,source_drain,Ti/Ni,
+paper_098,bottom_nMOS,bottom_nMOS_channel,1,n-type,planar,channel,Si,
+paper_098,bottom_nMOS,bottom_nMOS_gate_dielectric,1,n-type,planar,gate_dielectric,SiO2,30 nm
+paper_098,bottom_nMOS,bottom_nMOS_gate_electrode,1,n-type,planar,gate_electrode,poly-Si,250 nm
+paper_098,bottom_pMOS,bottom_pMOS_channel,1,p-type,planar,channel,Si,
+paper_098,bottom_pMOS,bottom_pMOS_gate_dielectric,1,p-type,planar,gate_dielectric,SiO2,30 nm
+paper_098,bottom_pMOS,bottom_pMOS_gate_electrode,1,p-type,planar,gate_electrode,poly-Si,250 nm
+paper_098,top_nMOS,top_nMOS_channel,2,n-type,planar,channel,Si,
+paper_098,top_nMOS,top_nMOS_gate_dielectric,2,n-type,planar,gate_dielectric,SiO2,30 nm
+paper_098,top_nMOS,top_nMOS_gate_electrode,2,n-type,planar,gate_electrode,poly-Si,250 nm
+paper_098,top_pMOS,top_pMOS_channel,2,p-type,planar,channel,Si,
+paper_098,top_pMOS,top_pMOS_gate_dielectric,2,p-type,planar,gate_dielectric,SiO2,30 nm
+paper_098,top_pMOS,top_pMOS_gate_electrode,2,p-type,planar,gate_electrode,poly-Si,250 nm
+paper_098,SRAM_top_pMOS,SRAM_top_pMOS_channel,2,p-type,planar,channel,Si,
+paper_098,SRAM_top_pMOS,SRAM_top_pMOS_gate_dielectric,2,p-type,planar,gate_dielectric,SiO2,30 nm
+paper_098,SRAM_top_pMOS,SRAM_top_pMOS_gate_electrode,2,p-type,planar,gate_electrode,Al,
+paper_098,SRAM_bottom_nMOS,SRAM_bottom_nMOS_channel,1,n-type,planar,channel,Si,
+paper_098,SRAM_bottom_nMOS,SRAM_bottom_nMOS_gate_dielectric,1,n-type,planar,gate_dielectric,SiO2,30 nm
+paper_098,SRAM_bottom_nMOS,SRAM_bottom_nMOS_gate_electrode,1,n-type,planar,gate_electrode,poly-Si,250 nm
+paper_098,APS_reset_transistor,APS_reset_channel,1,n-type,planar,channel,Si,
+paper_098,APS_readout_transistor,APS_readout_channel,1,n-type,planar,channel,Si,
+paper_098,APS_select_transistor,APS_select_channel,1,n-type,planar,channel,Si,
+paper_099,GZTO_TFT,gzto_channel,1,n-type,planar,channel,GaZnSnO,60 nm
+paper_099,GZTO_TFT,gzto_sd,1,n-type,planar,source_drain,Al,
+paper_099,GZTO_TFT,gzto_gd,1,n-type,planar,gate_dielectric,Al2O3,40 nm
+paper_099,GZTO_TFT,gzto_ge,1,n-type,planar,gate_electrode,Al,
+paper_099,pentacene_TFT,pentacene_channel,2,p-type,planar,channel,pentacene,50 nm
+paper_099,pentacene_TFT,pentacene_sd,2,p-type,planar,source_drain,Au,
+paper_099,pentacene_TFT,pentacene_gd,2,p-type,planar,gate_dielectric,Al2O3,40 nm
+paper_099,pentacene_TFT,pentacene_ge,2,p-type,planar,gate_electrode,Al,
+paper_100,n-channel IGZO TFT,igzo_channel,1,n-type,planar,channel,IGZO,25 nm
+paper_100,n-channel IGZO TFT,igzo_sd,1,n-type,planar,source_drain,ITO,50 nm
+paper_100,n-channel IGZO TFT,igzo_gd,1,n-type,planar,gate_dielectric,Al2O3,100 nm
+paper_100,n-channel IGZO TFT,igzo_ge,1,n-type,planar,gate_electrode,Mo,50 nm
+paper_100,p-channel SnO TFT,sno_channel,2,p-type,planar,channel,SnO,24 nm
+paper_100,p-channel SnO TFT,sno_sd,2,p-type,planar,source_drain,ITO,80 nm
+paper_100,p-channel SnO TFT,sno_gd,2,p-type,planar,gate_dielectric,Al2O3,100 nm
+paper_100,p-channel SnO TFT,sno_ge,2,p-type,planar,gate_electrode,Mo,50 nm
+paper_101,n-type UTB MOSFET,n_utb_channel,1,n-type,planar,channel,Si,14nm
+paper_101,n-type UTB MOSFET,n_utb_gate_dielectric,1,n-type,planar,gate_dielectric,,
+paper_101,n-type UTB MOSFET,n_utb_gate_electrode,1,n-type,planar,gate_electrode,TiN,
+paper_101,p-type UTB MOSFET,p_utb_channel,1,p-type,planar,channel,Si,14nm
+paper_101,p-type UTB MOSFET,p_utb_gate_dielectric,1,p-type,planar,gate_dielectric,,
+paper_101,p-type UTB MOSFET,p_utb_gate_electrode,1,p-type,planar,gate_electrode,TiN,
+paper_101,n-type JL device,n_jl_channel,1,n-type,planar,channel,Si,8nm
+paper_102,bottom_n_utb_mosfet,bottom_n_channel,1,n-type,planar,channel,Si,20 nm
+paper_102,bottom_n_utb_mosfet,bottom_n_gate_dielectric,1,n-type,planar,gate_dielectric,SiO2,5 nm
+paper_102,bottom_n_utb_mosfet,bottom_n_gate_electrode,1,n-type,planar,gate_electrode,TiN,
+paper_102,bottom_p_utb_mosfet,bottom_p_channel,1,p-type,planar,channel,Si,20 nm
+paper_102,bottom_p_utb_mosfet,bottom_p_gate_dielectric,1,p-type,planar,gate_dielectric,SiO2,5 nm
+paper_102,bottom_p_utb_mosfet,bottom_p_gate_electrode,1,p-type,planar,gate_electrode,TiN,
+paper_102,top_n_utb_mosfet,top_n_channel,2,n-type,planar,channel,Si,20 nm
+paper_102,top_n_utb_mosfet,top_n_gate_dielectric,2,n-type,planar,gate_dielectric,SiO2,5 nm
+paper_102,top_n_utb_mosfet,top_n_gate_electrode,2,n-type,planar,gate_electrode,TiN,
+paper_102,top_p_utb_mosfet,top_p_channel,2,p-type,planar,channel,Si,20 nm
+paper_102,top_p_utb_mosfet,top_p_gate_dielectric,2,p-type,planar,gate_dielectric,SiO2,5 nm
+paper_102,top_p_utb_mosfet,top_p_gate_electrode,2,p-type,planar,gate_electrode,TiN,
+paper_103,n-type CNT-TFT,n_cnt_channel,1,n-type,planar,channel,SWCNT,
+paper_103,n-type CNT-TFT,n_cnt_gate_dielectric,1,n-type,planar,gate_dielectric,Si3N4,50 nm
+paper_103,n-type CNT-TFT,n_cnt_source_drain,1,n-type,planar,source_drain,Ti/Au,
+paper_103,n-type CNT-TFT,n_cnt_gate_electrode,1,n-type,planar,gate_electrode,Ti/Au,
+paper_103,p-type CNT-TFT,p_cnt_channel,2,p-type,planar,channel,SWCNT,
+paper_103,p-type CNT-TFT,p_cnt_gate_dielectric,2,p-type,planar,gate_dielectric,Al2O3,30 nm
+paper_103,p-type CNT-TFT,p_cnt_source_drain,2,p-type,planar,source_drain,Ti/Au,
+paper_103,p-type CNT-TFT,p_cnt_gate_electrode,2,p-type,planar,gate_electrode,Ti/Au,
+paper_104,BG_In2O3_TFT,bg_channel,1,n-type,planar,channel,In2O3,10 nm
+paper_104,BG_In2O3_TFT,bg_gate_dielectric,1,n-type,planar,gate_dielectric,parylene C,25 nm
+paper_104,BG_In2O3_TFT,bg_gate_electrode,1,n-type,planar,gate_electrode,Al,20 nm
+paper_104,BG_In2O3_TFT,bg_source_drain,1,n-type,planar,source_drain,Al,
+paper_104,TG_In2O3_TFT,tg_channel,1,n-type,planar,channel,In2O3,10 nm
+paper_104,TG_In2O3_TFT,tg_gate_dielectric,1,n-type,planar,gate_dielectric,parylene C,25 nm
+paper_104,TG_In2O3_TFT,tg_gate_electrode,1,n-type,planar,gate_electrode,Al,
+paper_104,TG_In2O3_TFT,tg_source_drain,1,n-type,planar,source_drain,Al,
+paper_104,DG_In2O3_TFT,dg_channel,1,n-type,planar,channel,In2O3,10 nm
+paper_104,DG_In2O3_TFT,dg_bg_dielectric,1,n-type,planar,gate_dielectric,parylene C,25 nm
+paper_104,DG_In2O3_TFT,dg_tg_dielectric,1,n-type,planar,gate_dielectric,parylene C,25 nm
+paper_104,DG_In2O3_TFT,dg_bg_electrode,1,n-type,planar,gate_electrode,Al,20 nm
+paper_104,DG_In2O3_TFT,dg_tg_electrode,1,n-type,planar,gate_electrode,Al,
+paper_104,DG_In2O3_TFT,dg_source_drain,1,n-type,planar,source_drain,Al,
+paper_105,n-type dual-gate transistor,n_dg_channel,1,n-type,planar,channel,TU-3,
+paper_105,n-type dual-gate transistor,n_dg_gd_bottom,1,n-type,planar,gate_dielectric,Parylene,180 nm
+paper_105,n-type dual-gate transistor,n_dg_gd_top,1,n-type,planar,gate_dielectric,Parylene,180 nm
+paper_105,n-type dual-gate transistor,n_dg_ge_bottom,1,n-type,planar,gate_electrode,Ag,
+paper_105,n-type dual-gate transistor,n_dg_ge_top,1,n-type,planar,gate_electrode,Ag,
+paper_105,n-type dual-gate transistor,n_dg_sd,1,n-type,planar,source_drain,Ag,
+paper_105,p-type dual-gate transistor,p_dg_channel,2,p-type,planar,channel,DTBDT-C6,
+paper_105,p-type dual-gate transistor,p_dg_gd_bottom,2,p-type,planar,gate_dielectric,Parylene,360 nm
+paper_105,p-type dual-gate transistor,p_dg_gd_top,2,p-type,planar,gate_dielectric,Parylene,360 nm
+paper_105,p-type dual-gate transistor,p_dg_ge_bottom,2,p-type,planar,gate_electrode,Ag,
+paper_105,p-type dual-gate transistor,p_dg_ge_top,2,p-type,planar,gate_electrode,Ag,
+paper_105,p-type dual-gate transistor,p_dg_sd,2,p-type,planar,source_drain,Ag,
+paper_106,WSe2 pFET,wse2_channel,1,p-type,planar,channel,WSe2,
+paper_106,WSe2 pFET,wse2_sd,1,p-type,planar,source_drain,Ni/Pt/Au,1/10/30 nm
+paper_106,WSe2 pFET,wse2_gd,1,p-type,planar,gate_dielectric,HfO2,12 nm
+paper_106,WSe2 pFET,wse2_ge,1,p-type,planar,gate_electrode,Au/Ni,40/5 nm
+paper_106,MoS2 nFET,mos2_channel,2,n-type,planar,channel,MoS2,
+paper_106,MoS2 nFET,mos2_sd,2,n-type,planar,source_drain,Ni/Au,20/60 nm
+paper_106,MoS2 nFET,mos2_gd,2,n-type,planar,gate_dielectric,HfO2,18 nm
+paper_106,MoS2 nFET,mos2_ge,2,n-type,planar,gate_electrode,Au/Ni,40/5 nm
+paper_107,P1,P1_channel,1,p-type,planar,channel,s-CNT,
+paper_107,P1,P1_sd,1,p-type,planar,source_drain,m-CNT,
+paper_107,P1,P1_gd,1,p-type,planar,gate_dielectric,PI-Al2O3,40 nm
+paper_107,P1,P1_ge,1,p-type,planar,gate_electrode,ITO,65 nm
+paper_107,P2,P2_channel,1,p-type,planar,channel,s-CNT,
+paper_107,P2,P2_sd,1,p-type,planar,source_drain,m-CNT,
+paper_107,P2,P2_gd,1,p-type,planar,gate_dielectric,PI-Al2O3,40 nm
+paper_107,P2,P2_ge,1,p-type,planar,gate_electrode,ITO,65 nm
+paper_107,N1,N1_channel,2,n-type,planar,channel,a-IGZO,25 nm
+paper_107,N1,N1_sd,2,n-type,planar,source_drain,ITO,65 nm
+paper_107,N1,N1_gd,2,n-type,planar,gate_dielectric,PI-Al2O3,40 nm
+paper_107,N1,N1_ge,2,n-type,planar,gate_electrode,ITO,65 nm
+paper_107,N2,N2_channel,2,n-type,planar,channel,a-IGZO,25 nm
+paper_107,N2,N2_sd,2,n-type,planar,source_drain,ITO,65 nm
+paper_107,N2,N2_gd,2,n-type,planar,gate_dielectric,PI-Al2O3,40 nm
+paper_107,N2,N2_ge,2,n-type,planar,gate_electrode,ITO,65 nm
+paper_107,N3,N3_channel,2,n-type,planar,channel,a-IGZO,25 nm
+paper_107,N3,N3_sd,2,n-type,planar,source_drain,ITO,65 nm
+paper_107,N3,N3_gd,2,n-type,planar,gate_dielectric,PI-Al2O3,40 nm
+paper_107,N3,N3_ge,2,n-type,planar,gate_electrode,ITO,65 nm
+paper_107,N4,N4_channel,2,n-type,planar,channel,a-IGZO,25 nm
+paper_107,N4,N4_sd,2,n-type,planar,source_drain,ITO,65 nm
+paper_107,N4,N4_gd,2,n-type,planar,gate_dielectric,PI-Al2O3,40 nm
+paper_107,N4,N4_ge,2,n-type,planar,gate_electrode,ITO,65 nm
+paper_108,n-type MoS2 VIP-FET,n_mos2_channel,1,n-type,planar,channel,MoS2,
+paper_108,n-type MoS2 VIP-FET,n_mos2_gate_dielectric,1,n-type,planar,gate_dielectric,h-BN,
+paper_108,n-type MoS2 VIP-FET,n_mos2_gate_electrode,1,n-type,planar,gate_electrode,graphene,
+paper_108,n-type MoS2 VIP-FET,n_mos2_sd,1,n-type,planar,source_drain,Cr/Au,
+paper_108,p-type MoS2-CrOCl VIP-FET,p_mos2_channel,2,p-type,planar,channel,MoS2,
+paper_108,p-type MoS2-CrOCl VIP-FET,p_crocl_coupling,2,p-type,planar,channel,CrOCl,
+paper_108,p-type MoS2-CrOCl VIP-FET,p_mos2_gate_dielectric,2,p-type,planar,gate_dielectric,h-BN,
+paper_108,p-type MoS2-CrOCl VIP-FET,p_mos2_gate_electrode,2,p-type,planar,gate_electrode,graphene,
+paper_108,p-type MoS2-CrOCl VIP-FET,p_mos2_sd,2,p-type,planar,source_drain,Cr/Au,
+paper_109,n-channel a-IGZO TFT,n_igzo_channel,1,n-type,planar,channel,a-IGZO,30 nm
+paper_109,n-channel a-IGZO TFT,n_igzo_gate_dielectric,1,n-type,planar,gate_dielectric,Al2O3,100 nm
+paper_109,n-channel a-IGZO TFT,n_igzo_source_drain,1,n-type,planar,source_drain,Ti/Au,6 nm/50 nm
+paper_109,p-channel pentacene TFT,p_pentacene_channel,2,p-type,planar,channel,pentacene,50 nm
+paper_109,p-channel pentacene TFT,p_pentacene_gate_dielectric,2,p-type,planar,gate_dielectric,Al2O3,75 nm
+paper_109,p-channel pentacene TFT,p_pentacene_source_drain,2,p-type,planar,source_drain,Au,100 nm
+paper_109,common gate electrode,common_gate_electrode,1,,planar,gate_electrode,Al,50 nm
+paper_111,planar SnOx TFT,planar_snox_channel,1,p-type,planar,channel,SnOx,
+paper_111,planar SnOx TFT,planar_snox_gd,1,p-type,planar,gate_dielectric,HfO2,
+paper_111,planar SnOx TFT,planar_snox_ge,1,p-type,planar,gate_electrode,Ti/Pt,
+paper_111,planar SnOx TFT,planar_snox_sd,1,p-type,planar,source_drain,Ti/Ag,
+paper_111,planar IGZO TFT,planar_igzo_channel,1,n-type,planar,channel,IGZO,
+paper_111,stacked SnOx TFT,stacked_snox_channel,2,p-type,planar,channel,SnOx,
+paper_111,stacked SnOx TFT,stacked_snox_gd,2,p-type,planar,gate_dielectric,HfO2,
+paper_111,stacked SnOx TFT,stacked_snox_ge,2,p-type,planar,gate_electrode,Ti/Pt,
+paper_111,stacked SnOx TFT,stacked_snox_sd,2,p-type,planar,source_drain,Ti/Ag,
+paper_111,stacked IGZO TFT,stacked_igzo_channel,1,n-type,planar,channel,IGZO,
+paper_112,n-Bi2S3 FET,n_bi2s3_channel,1,n-type,planar,channel,Bi2S3,
+paper_112,n-Bi2S3 FET,n_bi2s3_gate_dielectric,1,n-type,planar,gate_dielectric,Al2O3,
+paper_112,n-Bi2S3 FET,n_bi2s3_gate_electrode,1,n-type,planar,gate_electrode,Pd/Au,
+paper_112,n-Bi2S3 FET,n_bi2s3_source_drain,1,n-type,planar,source_drain,,
+paper_112,p-Te FET,p_te_channel,2,p-type,planar,channel,Te,8.3 nm
+paper_112,p-Te FET,p_te_gate_dielectric,2,p-type,planar,gate_dielectric,Al2O3,
+paper_112,p-Te FET,p_te_gate_electrode,2,p-type,planar,gate_electrode,Pd/Au,
+paper_112,p-Te FET,p_te_source_drain,2,p-type,planar,source_drain,,
+paper_113,LTPS n-FET,ltps_nfet_channel,1,n-type,planar,channel,LTPS,
+paper_113,ZnO n-FET,zno_nfet_gate_electrode,2,n-type,planar,gate_electrode,Ni,40 nm
+paper_113,ZnO n-FET,zno_nfet_gate_dielectric,2,n-type,planar,gate_dielectric,Al2O3,13 nm
+paper_113,ZnO n-FET,zno_nfet_channel,2,n-type,planar,channel,ZnO,12 nm
+paper_113,ZnO n-FET,zno_nfet_source_drain,2,n-type,planar,source_drain,,
+paper_114,WSe2 pMOS,WSe2_pMOS_channel,1,p-type,planar,channel,WSe2,
+paper_114,WSe2 pMOS,WSe2_pMOS_sd,1,p-type,planar,source_drain,Pt,
+paper_114,WSe2 pMOS,WSe2_pMOS_gd,1,p-type,planar,gate_dielectric,a-HfO2,10 nm
+paper_114,WSe2 pMOS,WSe2_pMOS_ge,1,p-type,planar,gate_electrode,Pt,15 nm
+paper_114,MoS2 nMOS,MoS2_nMOS_channel,2,n-type,planar,channel,MoS2,
+paper_114,MoS2 nMOS,MoS2_nMOS_sd,2,n-type,planar,source_drain,Cr,15 nm
+paper_114,MoS2 nMOS,MoS2_nMOS_gd,2,n-type,planar,gate_dielectric,a-HfO2,20 nm
+paper_114,MoS2 nMOS,MoS2_nMOS_ge,2,n-type,planar,gate_electrode,Pt,15 nm
+paper_115,bottom_A-CNT_FET,bottom_channel,1,p-type,planar,channel,A-CNT,
+paper_115,bottom_A-CNT_FET,bottom_sd,1,p-type,planar,source_drain,Pd/Au,
+paper_115,bottom_A-CNT_FET,bottom_gd,1,p-type,planar,gate_dielectric,HfO2,5.5 nm
+paper_115,bottom_A-CNT_FET,bottom_ge,1,p-type,planar,gate_electrode,Pd,
+paper_115,upper_A-CNT_FET,upper_channel,2,p-type,planar,channel,A-CNT,
+paper_115,upper_A-CNT_FET,upper_sd,2,p-type,planar,source_drain,Pd/Au,
+paper_115,upper_A-CNT_FET,upper_gd,2,p-type,planar,gate_dielectric,HfO2,5.5 nm
+paper_115,upper_A-CNT_FET,upper_ge,2,p-type,planar,gate_electrode,Ti/Au,
+paper_116,first-layer a-IGZO transistor,fl_igzo_channel,1,n-type,planar,channel,a-IGZO,
+paper_116,first-layer a-IGZO transistor,fl_al2o3_gi,1,n-type,planar,gate_dielectric,Al2O3,20-nm
+paper_116,first-layer a-IGZO transistor,fl_sio2_gi,1,n-type,planar,gate_dielectric,SiO2,5-nm
+paper_116,first-layer a-IGZO transistor,fl_mo_gate,1,n-type,planar,gate_electrode,Mo,20-nm
+paper_116,first-layer a-IGZO transistor,fl_ti_au_sd,1,n-type,planar,source_drain,Ti/Au,10-/30-nm
+paper_116,second-layer a-IGZO transistor,sl_igzo_channel,2,n-type,planar,channel,a-IGZO,
+paper_116,second-layer a-IGZO transistor,sl_al2o3_gi,2,n-type,planar,gate_dielectric,Al2O3,30-nm
+paper_116,second-layer a-IGZO transistor,sl_sio2_gi,2,n-type,planar,gate_dielectric,SiO2,5-nm
+paper_116,second-layer a-IGZO transistor,sl_ti_au_gate,2,n-type,planar,gate_electrode,Ti/Au,10/30 nm
+paper_116,second-layer a-IGZO transistor,sl_ti_au_sd,2,n-type,planar,source_drain,Ti/Au,10-/30-nm

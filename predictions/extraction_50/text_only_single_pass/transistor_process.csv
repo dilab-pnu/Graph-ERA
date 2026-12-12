@@ -1,0 +1,342 @@
+paper_id,transistor_label,layer_label,process_step_order,process_raw_text,method,process_temperature,process_time,process_ambient
+paper_001,SnO_TFT,sno_tft_channel,1,"discrete feeding method (DFM), which divides the pulse and purge steps in a single ALD cycle",DFM,,,
+paper_001,SnO_TFT,sno_tft_channel,2,rapid thermal annealing (RTA) was performed at 300 °C for 5 minutes in an N2 ambient to activate the p-type SnO TFT,RTA,300 °C,5 minutes,N2
+paper_001,IGZO_TFT,igzo_tft_channel,1,AO-IGZO channel TFTs deposited at 100 W,PE-ALD,,,O2 plasma
+paper_002,Te-TeOx p-FET,te_teox_channel,1,The 10 nm thick Te-TeOx p-type channel layer... were sputtered at room temperature (RT),sputtering,RT,,
+paper_002,ITO n-FET,ito_channel,1,2 nm thick ITO n-type channel layer were sputtered at room temperature (RT),sputtering,RT,,
+paper_003,IGZO n-FET,igzo_nfet_channel,1,a 5-nm IGZO layer was deposited to serve as the channel,deposition,,,
+paper_003,IGZO n-FET,igzo_nfet_sd,1,a 20-/10-nm Ni/Pd bilayer was deposited and patterned to form the S/D contacts,deposition,,,
+paper_003,IGZO n-FET,igzo_nfet_gd,1,"a 10-nm HfO2 gate dielectric was deposited via ALD at 250 ◦C, using O3 as the oxidant",ALD,250 C,,O3
+paper_003,IGZO n-FET,igzo_nfet_ge,1,"another 20-/10-nm Ni/Pd bilayer, deposited and patterned to form the n-FET gate electrode",deposition,,,
+paper_003,Te0.8Se0.2 p-FET,tese_pfet_channel,1,a 7-nm-thick Te1−xSex channel layer was deposited at room temperature via co-sputtering,co-sputtering,RT,,
+paper_003,Te0.8Se0.2 p-FET,tese_pfet_sd,1,a 20-/10-nm Ni/Pd bilayer was deposited by e-beam evaporation and patterned via lift-off,e-beam evaporation,,,
+paper_003,Te0.8Se0.2 p-FET,tese_pfet_gd,1,A 10-nm HfO2 gate dielectric was then deposited using atomic layer deposition (ALD) at 150 ◦C with trimethylhafnium (TMHf) and ozone (O3) as the precursors,ALD,150 C,,O3
+paper_003,Te0.8Se0.2 p-FET,tese_pfet_ge,1,a 30-nm tungsten (W) layer was deposited to serve - as the BG electrode,deposition,,,
+paper_004,n-MoS2_transistor,mos2_channel,1,few-layer MoS2 flakes... were mechanically exfoliated onto the 300 nm Si/SiO2 substrate,mechanical exfoliation,,,
+paper_004,n-MoS2_transistor,mos2_sd,1,standard ultraviolet maskless lithography and thermal evaporation process were used to pattern the Source/Drain electrodes,thermal evaporation,,,
+paper_004,n-MoS2_transistor,mos2_gd,1,"selected MoO3 nanoflake was directly picked up from growth substrate, and then stacked onto MoS2",polymer-free transfer,,,
+paper_004,n-MoS2_transistor,mos2_ge,1,pre-fabricated Au electrode (50nm) was transfer as top-gate electrode through classical dry transfer,dry transfer,,,
+paper_005,p-type copper tin halide TFT,p_tft_gate_dielectric,1,HfO2 dielectric precursor solutions were spin coated at 1500 rpm for 35 s,spin coating,,35 s,
+paper_005,p-type copper tin halide TFT,p_tft_gate_dielectric,2,annealing at 200 °C for 90 min in an ambient environment,annealing,200 °C,90 min,ambient
+paper_005,p-type copper tin halide TFT,p_tft_channel,1,spin coating of the p-type semiconductor ink at 3000 rpm for 15 s,spin coating,,15 s,
+paper_005,p-type copper tin halide TFT,p_tft_channel,2,annealed in nitrogen at 120 °C for 45 min,annealing,120 °C,45 min,N2
+paper_006,IGZO n-type transistor,igzo_channel,1,The 2 nm IGZO (10:1:1) was deposited by ALD at 225 ºC,ALD,225 ºC,,
+paper_006,IGZO n-type transistor,igzo_sd,1,30 nm/20 nm Ni/Pd was deposited by e-beam evaporation,e-beam evaporation,,,
+paper_006,IGZO n-type transistor,igzo_gd,1,An 8-nm-thick HfO2 top-gate dielectric for IGZO channel was deposited by plasmaenhanced ALD (PEALD) at 150 ºC,PEALD,150 ºC,,
+paper_006,IGZO n-type transistor,igzo_ge,1,deposition of 20 nm/20 nm Ni/Pd as the common gate metal,deposition,,,
+paper_006,TeOx/Te p-type transistor,te_channel,1,ALD TeOx was grown using Te(OEt)4 and H2O,ALD,80 ºC,,
+paper_006,TeOx/Te p-type transistor,te_channel,2,"ALD Te was grown using Te(SiMe3)2 (BTMS-Te), Te(OEt)4, and MeOH",ALD,80 ºC,,
+paper_006,TeOx/Te p-type transistor,te_sd,1,40 nm Ni was deposited as source/drain metal contacts,deposition,,,
+paper_006,TeOx/Te p-type transistor,te_gd,1,An 8-nmthick HfO2 bottom-gate dielectric for Te channel was then deposited using PEALD at 150 or 200 ºC,PEALD,150 or 200 ºC,,
+paper_008,n-type MoS2 transistor,mos2_channel,1,The treated 2D semiconductor inks were drop-cast onto the patterned photoresist to conﬁne the formation of the 2D thin ﬁlm,drop-cast,,,
+paper_008,n-type MoS2 transistor,mos2_channel,2,The substrate with the 2D thin-ﬁlm arrays was then annealed on a hot plate in a N2-ﬁlled glovebox at 150°C for 1 h,annealing,150°C,1 h,N2
+paper_008,n-type MoS2 transistor,mos2_source_drain,1,The Ni (40 nm) electrodes were thermally evaporated and patterned via photolithography,thermal evaporation,,,
+paper_008,p-type WSe2 transistor,wse2_channel,1,the WSe2 device was further annealed in a HTFSI or HOTf solution at 120 °C for 15 min,annealing,120 °C,15 min,HTFSI or HOTf solution
+paper_009,poly-Si P-TFT,poly-Si_channel,1,a 50 nm-thick amorphous silicon (a-Si) was deposited,deposition,,,
+paper_009,poly-Si P-TFT,poly-Si_channel,2,a-Si ﬁlm was patterned as P-TFT active region by inductively coupled plasmaetch process,inductively coupled plasma etch,,,
+paper_009,poly-Si P-TFT,poly-Si_channel,3,layer of a-Si ﬁlm converted to the poly-Si ﬁlm below 500 °C,annealing,<500 °C,,N2
+paper_009,poly-Si P-TFT,poly-Si_gate_dielectric,1,15 nm-thick HfO2 was deposited as the gate insulator of P-TFT by atomic layer deposition (ALD),ALD,,,
+paper_009,poly-Si P-TFT,poly-Si_gate_electrode,1,A layer of Mo ﬁlm was deposited as the common-gate electrode,deposition,,,
+paper_009,poly-Si P-TFT,poly-Si_source_drain,1,implantation of BF2 was carried out to form source/drain regions,implantation,,,
+paper_009,a-IWO N-TFT,a-IWO_gate_dielectric,1,A 10 nm-thick HfO2 was deposited by ALD process,ALD,,,
+paper_009,a-IWO N-TFT,a-IWO_channel,1,a-IWO channel layer of N-TFT was then deposited by radio frequency (RF) sputtering,RF sputtering,,,
+paper_009,a-IWO N-TFT,a-IWO_source_drain,1,contact holes for source/drain regions were formed by dry etching process,dry etching,,,
+paper_009,a-IWO N-TFT,a-IWO_source_drain,2,Mo deposition as the source/drain electrodes of N-TFT,deposition,,,
+paper_010,SOI_pFET,pFET_channel,1,photolithography and wet etching (tetramethylammonium hydroxide(TMAH):H2O = 2:5 in volume) were performed to define the active region and channel,wet etching,,,TMAH:H2O = 2:5
+paper_010,SOI_pFET,pFET_channel,2,ion implantation of BF2 was used to form p+ doping for the active region,ion implantation,,,BF2
+paper_010,SOI_pFET,pFET_channel,3,rapid thermal anneal at 950 °C was performed for activation,rapid thermal anneal,950 °C,,
+paper_010,SOI_pFET,pFET_source_drain,1,"Metal deposition (Ti/Au, 20 nm/80 nm) on the active region by electron beam evaporation",electron beam evaporation,,,
+paper_010,SOI_pFET,pFET_source_drain,2,rapid thermal anneal at 300 °C for 10 min to achieve a better contact performance,rapid thermal anneal,300 °C,10 min,
+paper_010,SOI_pFET,pFET_gate_dielectric,1,20 nm HfO2 ... deposited by atomic layer deposition,atomic layer deposition,,,
+paper_010,SOI_pFET,pFET_gate_electrode,1,60 nm Au were deposited by ... electron beam evaporation,electron beam evaporation,,,
+paper_011,n-type IGTO TFT,igto_tft_gate_electrode,1,The back gate was formed by magnetron sputtering a 100-nm-thick tungsten (W) film on ILD,magnetron sputtering,,,
+paper_011,n-type IGTO TFT,igto_tft_gate_dielectric,1,A 10-nm-thick HfO2 by thermal atomic-layer-deposition (ALD) was used as a gate insulator,T-ALD,250 ◦C,,O2
+paper_011,n-type IGTO TFT,igto_tft_channel,1,"The active layer, a 10-nm-thick IGTO film, was deposited by RF magnetron sputtering process",RF magnetron sputtering,,,O2
+paper_011,n-type IGTO TFT,igto_tft_channel,2,the IGTO channel was etched using hydrofluoric acid (HF) solution and patterned,wet etching,,,HF solution
+paper_011,n-type IGTO TFT,igto_tft_source_drain,1,the S/D were formed by sputtering a 100-nm-thick ITO film,sputtering,,,
+paper_011,n-type IGTO TFT,igto_tft_channel,3,the devices were post-annealed at 400 ◦C for 1 h in air,post-annealing,400 ◦C,1 h,air
+paper_013,n-MoS2 FET,n_mos2_channel,1,large-scale monolayer n-MoS2 film were grown on p+-Si/ SiO2 (285 nm) substrate via CVD method,CVD,,,
+paper_013,n-MoS2 FET,n_mos2_sd,1,Ti/Au (10/50 nm) source and drain electrodes were fabricated,E-beam evaporation,,,
+paper_013,n-MoS2 FET,n_mos2_sd,2,followed by an annealing process for better contact between the electrodes and n-MoS2,annealing,300 °C,60 min,Ar and H2 gas
+paper_013,n-MoS2 FET,n_mos2_gd,1,a layer of HfO2 gate dielectric (20 nm) for n-MoS2 FETs was deposited by ALD,ALD,105 °C,,N2
+paper_013,n-MoS2 FET,n_mos2_ge,1,arrayed In/ Au (10/20 nm) gate electrodes were fabricated,thermal evaporation,,,
+paper_013,p-MoTe2 FET,p_mote2_channel,1,CVD-grown p-MoTe2 was transferred on the target substrate,transfer,,,deionized water
+paper_013,p-MoTe2 FET,p_mote2_gd,1,another layer of HfO2 gate dielectric (30 nm) ... were fabricated,ALD,90 °C,,N2
+paper_013,p-MoTe2 FET,p_mote2_sd,1,In/Au (10/40 nm) source and drain electrodes for p-MoTe2 FETs were fabricated,thermal evaporation,,,
+paper_014,MoS2 NMOS,mos2_nmos_gate_dielectric,1,additional ﬁlm of HfO2 with a thickness of 10 nm was deposited as the top gate dielectric using PEALD,PEALD,,,
+paper_014,MoS2 NMOS,mos2_nmos_gate_electrode,1,metallization process was carried out to fabricate the top gate electrode (Al/Ti 30/5 nm),EBV,,,
+paper_014,MoS2 NMOS,mos2_nmos_source_drain,1,Ti/Al/Ti (5/30/5 nm) source and drain electrodes were fabricated by EBV,EBV,,,
+paper_016,MoS2_NMOS,mos2_nmos_channel,1,MoS2 and WSe2 flakes were transferred onto the substrate using the mechanical exfoliation method,mechanical exfoliation,,,
+paper_016,MoS2_NMOS,mos2_nmos_channel,2,The chosen MoS2 flakes were etched into rectangular shapes using xenon difluoride (XeF2) gas,etching,,,XeF2
+paper_016,MoS2_NMOS,mos2_nmos_sd,1,40nm of nickel (Ni) was evaporated and lifted-off to form the source/drain contacts to MoS2,evaporation,,,
+paper_016,MoS2_NMOS,mos2_nmos_gd,1,1nm of SiOx was evaporated as the seeding layer,evaporation,,,
+paper_016,MoS2_NMOS,mos2_nmos_gd,2,20nm zirconium dioxide (ZrO2) deposited using atomic layer deposition (ALD) at 110 C,ALD,110 C,,
+paper_016,MoS2_NMOS,mos2_nmos_ge,1,Ni top gate is formed,formation,,,
+paper_016,WSe2_PMOS,wse2_pmos_channel,1,WSe2 flake was transferred on top of the gate dielectric using a pick-and-place transfer method,pick-and-place transfer,,,
+paper_016,WSe2_PMOS,wse2_pmos_channel,2,The flake was etched into a rectangular shape using XeF2 gas,etching,,,XeF2
+paper_016,WSe2_PMOS,wse2_pmos_channel,3,forming gas anneal was performed at 120 C for 30min,forming gas anneal,120 C,30min,forming gas
+paper_016,WSe2_PMOS,wse2_pmos_sd,1,10nm of platinum (Pt) and 30nm of gold (Au) were evaporated and lifted-off to form the S/D contacts to WSe2,evaporation,,,
+paper_019,a-IZO N-TFT,a_izo_n_tft_gate_electrode,1,A 25 nm Mo was deposited via DC sputtering as the gate electrode,DC sputtering,,,
+paper_019,a-IZO N-TFT,a_izo_n_tft_gate_dielectric,1,HfO2 was deposited by atomic layer deposition (ALD) as the GI,ALD,250°C,,
+paper_019,a-IZO N-TFT,a_izo_n_tft_channel,1,The a-IZO channel was deposited by RF sputtering,RF sputtering,room temperature,,
+paper_019,a-IZO N-TFT,a_izo_n_tft_source_drain,1,A Mo layer deposited by DC sputtering was used as the source/drain (S/D) electrode via a lift-off process,DC sputtering,,,
+paper_019,a-IZO N-TFT,a_izo_n_tft_source_drain,2,via a lift-off process,lift-off,,,
+paper_020,CNT_driver_TFT,cnt_driver_ge,1,local bottom-gate electrode (Ti/Au: 5/ 50 nm) and interconnections were first deposited... by photolithography and metallization,metallization,,,
+paper_020,CNT_driver_TFT,cnt_driver_gd,1,A 40 nm-thick Al2O3 dielectric layer was deposited on the substrate by atomic layer deposition,ALD,150 °C,,trimethylaluminum and H2O
+paper_020,CNT_driver_TFT,cnt_driver_sd,1,source and drain electrodes and interconnections (Ti/Au: 5/50 nm) were formed on the gate insulator,metallization,,,
+paper_020,CNT_driver_TFT,cnt_driver_channel,1,immersed in the semiconducting CNT solution at 60 °C for 2 h to deposit a uniform CNT thin film,immersion,60 °C,2 h,semiconducting CNT solution
+paper_020,CNT_driver_TFT,cnt_driver_channel,2,"semiconducting CNT film was patterned by photolithography and oxygen plasma etching (180 sccm O2, 200 W, 3 min) to form the channels",oxygen plasma etching,,3 min,O2
+paper_021,n-Bi2S3_FET,n_Bi2S3_channel,1,bottom patterned Bi2S3 channels were thermally evaporated,thermal evaporation,room temperature,,
+paper_021,n-Bi2S3_FET,n_Bi2S3_channel,2,Bi2S3 channels were annealed at 250 °C for 30 min in a Ar filled glove box,annealing,250 °C,30 min,Ar
+paper_021,n-Bi2S3_FET,n_Bi2S3_source_drain,1,Ti/Au (10/15 nm) electrodes were prepared... by photolithography and electron beam evaporation followed by a lift-oﬀ process,electron beam evaporation,,,
+paper_021,n-Bi2S3_FET,n_Bi2S3_gate_dielectric,1,atomic layer deposition (ALD) of 20 nm Al2O3 was used as the dielectric layer,ALD,,,
+paper_021,n-Bi2S3_FET,n_Bi2S3_gate_electrode,1,In/Au (5/15 nm) electrode was thermally evaporated as the common gate,thermal evaporation,,,
+paper_021,p-Te_FET,p_Te_channel,1,top p-type Te channel was also prepared by thermal evaporation,thermal evaporation,room temperature,,
+paper_021,p-Te_FET,p_Te_gate_dielectric,1,depositing another layer of 20 nm ALD Al2O3 top channel dielectric layer,ALD,,,
+paper_021,p-Te_FET,p_Te_gate_electrode,1,In/Au (5/15 nm) electrode was thermally evaporated as the common gate,thermal evaporation,,,
+paper_021,p-Te_FET,p_Te_source_drain,1,Pd/Au (5/30 nm) electrodes were prepared... by thermal evaporation,thermal evaporation,,,
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_channel,1,MoS2 thin ﬂakes are exfoliated on to Si/SiO2 (260 nm thick) substrate,mechanical exfoliation,,,
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_channel,2,etched into rectangular patterns using xenon diﬂuoride (XeF2),etching,,,XeF2
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_sd,1,thermal evaporation of Ni (40 nm) and metal liftoff process,thermal evaporation,,,
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_gd,1,1 nm of SiO x was deposited using electron-beam evaporation,electron-beam evaporation,,,
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_gd,2,deposition of 20 nm of ZrO2 using ALD,ALD,,,
+paper_024,MoS2_NMOS_bottom,mos2_nmos_bottom_ge,1,40 nm of Ni was deposited using thermal evaporation followed by metal liftoff process,thermal evaporation,,,
+paper_024,WSe2_PMOS_top,wse2_pmos_top_channel,1,WSe2 thin ﬁlms were exfoliated from their crystals,mechanical exfoliation,,,
+paper_024,WSe2_PMOS_top,wse2_pmos_top_channel,2,transferred onto the device stack using dry transfer method,dry transfer,,,
+paper_024,WSe2_PMOS_top,wse2_pmos_top_channel,3,etching the ﬁlms into rectangular shapes using XeF2 gas,etching,,,XeF2
+paper_024,WSe2_PMOS_top,wse2_pmos_top_sd,1,electron-beam evaporation of 10 nm platinum and 30 nm gold and metal liftoff process,electron-beam evaporation,,,
+paper_024,WSe2_PMOS_top,wse2_pmos_top_gd,1,1 nm of SiO x and 20 nm of ZrO2 were deposited using electron-beam evaporation and ALD,electron-beam evaporation,,,
+paper_024,WSe2_PMOS_top,wse2_pmos_top_gd,2,1 nm of SiO x and 20 nm of ZrO2 were deposited using electron-beam evaporation and ALD,ALD,,,
+paper_024,WSe2_PMOS_top,wse2_pmos_top_ge,1,this metal layer also acts as the shared gate electrode for the WSe2 MOSFET,thermal evaporation,,,
+paper_025,LTPS p-FET,ltps_pfet_channel,1,plasma-enhanced chemical vapor deposition (PECVD) deposition of 47.5 nm thick a-Si,PECVD,,,
+paper_025,LTPS p-FET,ltps_pfet_channel,2,dehydrogenation and excimer-laser annealing (ELA) at or below 450 °C to form the poly-Si channel,ELA,<= 450 °C,,
+paper_025,LTPS p-FET,ltps_pfet_gate_dielectric,1,A 140 nm thick SiNx/SiO2 layer was deposited as the gate insulator (GI) by PECVD at 360 °C,PECVD,360 °C,,
+paper_025,LTPS p-FET,ltps_pfet_gate_electrode,1,a Mo layer of 300 nm was deposited by physical vapor deposition (PVD),PVD,,,
+paper_025,LTPS p-FET,ltps_pfet_sd,1,"p+ implantation was performed, followed by annealing at 380 °C for dopant activation",implantation,,,
+paper_025,LTPS p-FET,ltps_pfet_sd,2,annealing at 380 °C for dopant activation,annealing,380 °C,,
+paper_025,ALD In2O3 n-FET,ald_in2o3_nfet_gate_electrode,1,A 50 nm thick ITO layer was deposited as the contact electrode and also as the gate electrode,deposition,,,
+paper_025,ALD In2O3 n-FET,ald_in2o3_nfet_gate_dielectric,1,12 nm Al2O3 as gate insulator... deposited by ALD at 200 °C,ALD,200 °C,,
+paper_025,ALD In2O3 n-FET,ald_in2o3_nfet_channel,1,In2O3 as n-type channel were then deposited by ALD at 200 °C,ALD,200 °C,,
+paper_025,ALD In2O3 n-FET,ald_in2o3_nfet_sd,1,Ni S/D electrodes were then evaporated,evaporation,,,
+paper_032,SnOx p-FET,snox_p_gate_electrode,1,Ti/Pt gate for the SnOx p-FET was ﬁrst deposited via e-beam evaporation,e-beam evaporation,,,
+paper_032,SnOx p-FET,snox_p_gate_dielectric,1,atomic layer deposition (ALD) of a 10 nm HfO2 gate dielectric at 250 ◦C,ALD,250 ◦C,,
+paper_032,SnOx p-FET,snox_p_channel,1,SnOx channel was formed via reactive sputtering with a Sn target using 3% oxygen partial pressure,reactive sputtering,,,3% oxygen partial pressure
+paper_032,SnOx p-FET,snox_p_channel,2,patterned via a lift-oﬀ process,lift-off,,,
+paper_032,SnOx p-FET,snox_p_channel,3,SnOx was annealed at 200 ◦C for 1 hour in ambient air,annealing,200 ◦C,1 hour,ambient air
+paper_032,SnOx p-FET,snox_p_source_drain,1,Ti/Au as source/drain electrodes were then fabricated via sputtering,sputtering,,,
+paper_032,IGZO n-FET,igzo_n_gate_electrode,1,Ti/Au was then deposited to form the bottom gate of the IGZO n-FET,deposition,,,
+paper_032,IGZO n-FET,igzo_n_gate_dielectric,1,HfO2 and IGZO thin ﬁlms grown sequentially by ALD at 200 ◦C,ALD,200 ◦C,,
+paper_032,IGZO n-FET,igzo_n_channel,1,HfO2 and IGZO thin ﬁlms grown sequentially by ALD at 200 ◦C,ALD,200 ◦C,,
+paper_032,IGZO n-FET,igzo_n_channel,2,IGZO and HfO2 layers were etched using buﬀered oxide etch (BOE) solution,wet etching,,,buffered oxide etch (BOE) solution
+paper_032,IGZO n-FET,igzo_n_source_drain,1,Ti/Au deposited as the source/drain electrodes,deposition,,,
+paper_033,SnO p-TFT,sno_p_gate_electrode,1,A 25 nm Mo gate is patterned on Si wafers,patterning,,,
+paper_033,SnO p-TFT,sno_p_gate_dielectric,1,A 10 nm-thick HfO2 gate insulator is then deposited using atomic layer deposition (ALD),ALD,,,
+paper_033,SnO p-TFT,sno_p_channel,1,SnO thin film is deposited by RF sputtering,RF sputtering,RT,,"3 mTorr, oxygen partial pressure (OPP) of 4%"
+paper_033,SnO p-TFT,sno_p_sd,1,the source/drain metal is patterned using a lift-off process,lift-off,,,
+paper_033,SnO p-TFT,sno_p_channel,2,optimized post-metal annealing (PMA) at 275°C for 30 minutes in N2 ambient,PMA,275°C,30 minutes,N2
+paper_037,NFET,nfet_channel,1,P(NDI2OD-T2) ... was spin-coated at 3000 rpm for 60 s and annealed at 120 °C for 30 min,spin-coating,,60 s,
+paper_037,NFET,nfet_channel,2,annealed at 120 °C for 30 min,annealing,120 °C,30 min,
+paper_037,NFET,nfet_gate_dielectric,1,Cytop (1:1 in solvent) was spin-coated at 3000 rpm for 60 s and annealed at 100 °C for 30 min,spin-coating,,60 s,
+paper_037,NFET,nfet_gate_dielectric,2,annealed at 100 °C for 30 min,annealing,100 °C,30 min,
+paper_037,NFET,nfet_gate_dielectric,3,treated in Ar gas for 5 s with a DC plasma treater,plasma treatment,,5 s,Ar
+paper_037,NFET,nfet_gate_dielectric,4,"PVP:PMF in PGMEA (12 wt%, 1:1 ratio) was spin-coated at 2000 rpm for 60 s and was annealed at 150 °C for 30 min",spin-coating,,60 s,
+paper_037,NFET,nfet_gate_dielectric,5,annealed at 150 °C for 30 min,annealing,150 °C,30 min,
+paper_037,NFET,nfet_gate_electrode,1,thermally depositing an Al gate electrode of 50 nm,thermal deposition,,,
+paper_037,NFET,nfet_source_drain,1,Au/Ti (3 and 40 nm) electrodes were thermally evaporated,thermal evaporation,,,
+paper_037,PFET,pfet_gate_dielectric,1,"PVP:PMF in PGMEA (20 wt%, 1:1 ratio) was spin-coated at 2000 rpm for 60 s and annealed at 150 °C for 30 min",spin-coating,,60 s,
+paper_037,PFET,pfet_gate_dielectric,2,annealed at 150 °C for 30 min,annealing,150 °C,30 min,
+paper_037,PFET,pfet_channel,1,1 wt% TIPS-pentacene ... was spin-coated at 2000 rpm for 60 s and annealed at 60 °C for 30 min,spin-coating,,60 s,
+paper_037,PFET,pfet_channel,2,annealed at 60 °C for 30 min,annealing,60 °C,30 min,
+paper_037,PFET,pfet_source_drain,1,Au of 40 nm was thermally evaporated,thermal evaporation,,,
+paper_039,P-3NS Ge FET,p3ns_ge_channel,1,epitaxially grown on SOI wafers,epitaxy growth,,,
+paper_039,P-3NS Ge FET,p3ns_ge_channel,2,vacuum annealing (VA) process at 600 ◦C for 5 min,vacuum annealing,600 ◦C,5 min,
+paper_039,P-3NS Ge FET,p3ns_ge_gate_dielectric,1,5-nmthick Al2O3 gate dielectric... deposited by ALD,ALD,,,
+paper_039,P-3NS Ge FET,p3ns_ge_gate_electrode,1,20-nm-thick TiN layer were deposited by ALD,ALD,,,
+paper_039,N-3NS Ge FET,n3ns_ge_channel,1,epitaxially grown on SOI wafers,epitaxy growth,,,
+paper_039,N-3NS Ge FET,n3ns_ge_channel,2,vacuum annealing (VA) process at 600 ◦C for 5 min,vacuum annealing,600 ◦C,5 min,
+paper_039,N-3NS Ge FET,n3ns_ge_gate_dielectric,1,5-nmthick Al2O3 gate dielectric... deposited by ALD,ALD,,,
+paper_039,N-3NS Ge FET,n3ns_ge_gate_electrode,1,20-nm-thick TiN layer were deposited by ALD,ALD,,,
+paper_041,layer_1_n_cnt_tft,l1_n_channel,1,immersion of the substrate in a toluene-diluted CNT network solution for 10 h,solution-based method,,10 h,toluene-diluted CNT network solution
+paper_041,layer_1_n_cnt_tft,l1_n_gd,1,dielectric layer of the N-type device was 50 nm SiNx grown at 300 °C through PECVD,PECVD,300 °C,,
+paper_041,layer_1_n_cnt_tft,l1_n_ge,1,"gate metal is Ti/Au (5 nm/50 nm), which were deposited by electron beam evaporation",electron beam evaporation,,,
+paper_041,layer_1_n_cnt_tft,l1_n_sd,1,source drain electrode of the N-type carbon nanotube thin-film transistor is Ti/Au (5 nm/50 nm)... deposited by electron beam evaporation,electron beam evaporation,,,
+paper_041,layer_2_p_cnt_tft,l2_p_gd,1,dielectric layer of the P-type device was 30 nm Al2O3 grown at 150 °C through ALD,ALD,150 °C,,
+paper_041,layer_2_p_cnt_tft,l2_p_ge,1,"gate metal is Ti/Au (5 nm/50 nm), which were deposited by electron beam evaporation",electron beam evaporation,,,
+paper_041,layer_2_p_cnt_tft,l2_p_sd,1,source drain electrode of the P-type device is Ti/Pd (0.5 nm/50 nm)... deposited by electron beam evaporation,electron beam evaporation,,,
+paper_044,F8T2_TFT,F8T2_channel,1,F8T2 regions were patterned by ink-jet printing,ink-jet printing,,,
+paper_044,F8T2_TFT,F8T2_gate_dielectric,1,polymer gate insulator layer... was spinned over the whole chip region,spin coating,,,
+paper_044,F8T2_TFT,F8T2_gate_electrode,1,Au gate electrodes were deﬁned using a metal shadow mask and formed by vacuum evaporation at RT,vacuum evaporation,RT,,
+paper_044,F8T2_TFT,F8T2_source_drain,1,Au/Cr source and drain contacts were formed by photolithography and vacuum evaporation,vacuum evaporation,,,
+paper_044,a-IGZO_TFT,a-IGZO_channel,1,a-IGZO layer was deposited by pulsed laser deposition with an oxygen pressure PO2 of 6.2 Pa at room temperature RT,pulsed laser deposition,RT,,O2
+paper_044,a-IGZO_TFT,a-IGZO_source_drain,1,Au/Ti contacts were formed by electron beam evaporation,electron beam evaporation,,,
+paper_058,Tier 1 Rtr,tier1_rtr_gate_electrode,1,a 60-nm thickness of molybdenum (Mo) was sputtered to serve as the gate electrode,sputtering,,,
+paper_058,Tier 1 Rtr,tier1_rtr_gate_dielectric,1,hafnium dioxide (HfO2) was deposited as the GI using the atomic layer deposition (ALD) technique,ALD,,,
+paper_058,Tier 1 Rtr,tier1_rtr_channel,1,amorphous IGZO (a-IGZO) was deposited at room temperature using radio frequency magnetron sputtering in an Ar/O2 atmosphere,radio frequency magnetron sputtering,RT,,Ar/O2
+paper_058,Tier 1 Rtr,tier1_rtr_channel,2,a wet etching process was performed on the a-IGZO ﬁlm using a diluted nitric acid solution (HNO3:H2O = 1:20),wet etching,,,HNO3:H2O = 1:20
+paper_058,Tier 1 Rtr,tier1_rtr_source_drain,1,"a second sputtering of molybdenum, also at a thickness of 60 nm, was carried out",sputtering,,,
+paper_058,Tier 2 Wtr,tier2_wtr_gate_electrode,1,The process for the second layer was essentially the same as that for the ﬁrst layer,sputtering,,,
+paper_058,Tier 2 Wtr,tier2_wtr_gate_dielectric,1,The process for the second layer was essentially the same as that for the ﬁrst layer,ALD,,,
+paper_058,Tier 2 Wtr,tier2_wtr_channel,1,The process for the second layer was essentially the same as that for the ﬁrst layer,radio frequency magnetron sputtering,RT,,Ar/O2
+paper_058,Tier 2 Wtr,tier2_wtr_source_drain,1,The process for the second layer was essentially the same as that for the ﬁrst layer,sputtering,,,
+paper_065,Te_FET,te_sd,1,10 nm Ti adhesion layer and 60 nm Ni S/D electrodes were deposited using an e-beam evaporator,e-beam evaporator,,,
+paper_065,Te_FET,te_channel,1,4.4 nm Te channel layer was deposited using a direct current (DC) sputtering process,DC sputtering,,18 sec,Ar
+paper_065,Te_FET,te_gd,1,deposition of an 11 nm Al2O3 gate dielectric using an ALD process at 150 °C,ALD,150 °C,,H2O
+paper_065,Te_FET,te_ge,1,60 nm Al gate was then deposited using an e-beam evaporation process,e-beam evaporation,,,
+paper_065,ZnO_FET,zno_gd,1,additional Al2O3 layer (thickness = 11 nm) was deposited using ALD,ALD,,,
+paper_065,ZnO_FET,zno_channel,1,12.6 nm ZnO layer was deposited via the ALD process at 120 °C,ALD,120 °C,,H2O
+paper_065,ZnO_FET,zno_sd,1,60 nm Al S/D layer was deposited via e-beam evaporation,e-beam evaporation,,,
+paper_072,CNT-FET,cnt_fet_channel,1,high-density CNTs were deposited using a high-purity CNT solution,deposition,,,CNT solution
+paper_072,CNT-FET,cnt_fet_sd,1,30 nm Pd was deposited as the source and drain contacts of CNT-FET,deposition,,,
+paper_072,CNT-FET,cnt_fet_channel,2,channel definition using O2 plasma,O2 plasma,,,O2 plasma
+paper_072,CNT-FET,cnt_fet_gd,1,10 nm HfO2 was deposited by ALD at 250 ±C as the gate dielectric,ALD,250 ±C,,
+paper_072,CNT-FET,cnt_fet_ge,1,45 nm Pd was deposited by evaporation as the common gate of CFET,evaporation,,,
+paper_072,IGZO-FET,igzo_fet_gd,1,15 nm HfO2 as the gate dielectric of IGZO-FET was also deposited by ALD at 250 ±C,ALD,250 ±C,,
+paper_072,IGZO-FET,igzo_fet_channel,1,10 nm IGZO was deposited by ALD at 250 ±C,ALD,250 ±C,,"trimethyl indium (TMIn), triethyl gallium (TEGa) and diethyl zinc (DEZ)"
+paper_072,IGZO-FET,igzo_fet_sd,1,20 nm Ti/65 nm Pt was deposited as the source and drain contacts of IGZO-FET,deposition,,,
+paper_072,IGZO-FET,igzo_fet_channel,2,channel definition by etching,etching,,,
+paper_083,IWO_DG_FET,iwo_ge_back,1,20nm thick palladium (Pd) metal gate was deposited via e-beam evaporation and liftoff as back-gate,e-beam evaporation,,,
+paper_083,IWO_DG_FET,iwo_gd_back,2,5nm-HfO2 back gate oxide deposition using thermal ALD at 250°C,thermal ALD,250°C,,
+paper_083,IWO_DG_FET,iwo_channel,3,5-nm amorphous W-doped (1 wt. %) In2O3 channel was deposited by RF magnetron sputtering in the presence of 0.02 Pa excess O2 at room temperature,RF magnetron sputtering,room temperature,,0.02 Pa excess O2
+paper_083,IWO_DG_FET,iwo_sd,4,30nm thick Ni was deposited as the source and drain electrode,deposition,,,
+paper_083,IWO_DG_FET,iwo_sd,5,10-min anneal at 150°C under N2 to improve the contact resistance,anneal,150°C,10-min,N2
+paper_083,IWO_DG_FET,iwo_gd_top,6,5nm thick HfO2 top gate oxide was deposited using thermal ALD at 120°C,thermal ALD,120°C,,
+paper_083,IWO_DG_FET,iwo_ge_top,7,deposition and patterning of Pd as the top gate,deposition,,,
+paper_095,bottom_nFET,bottom_nFET_channel,1,The channel area was defined by reactive-ion etching (RIE) with a yttrium film as a mask,RIE,,,
+paper_095,bottom_nFET,bottom_nFET_gate_dielectric,1,deposited with HfO2 (8.5 nm) by ALD,ALD,,,
+paper_095,bottom_pFET,bottom_pFET_channel,1,The channel area was defined by reactive-ion etching (RIE) with a yttrium film as a mask,RIE,,,
+paper_095,bottom_pFET,bottom_pFET_gate_dielectric,1,deposited with HfO2 (8.5 nm) by ALD,ALD,,,
+paper_095,upper_sensor_FET,upper_sensor_FET_channel,1,The CNT channels were patterned and etched by EBL and RIE,RIE,,,
+paper_095,upper_sensor_FET,upper_sensor_FET_channel,2,a Pd thin film (∼1 nm) was deposited to form Pd particles on the CNTs,deposition,,,
+paper_095,upper_load_FET,upper_load_FET_channel,1,The CNT channels were patterned and etched by EBL and RIE,RIE,,,
+paper_096,Si_NMOSFET,si_nmos_gate_dielectric,1,Al2O3 gate dielectric is deposited by thermal atomic layer deposition (ALD),thermal ALD,200 ◦C,,TMA and H2O
+paper_096,Si_NMOSFET,si_nmos_gate_electrode,1,deposited using e-beam evaporation,e-beam evaporation,,,
+paper_096,SWNT_FET,swnt_channel,1,dispersion of puriﬁed semiconducting SWNTs is then coated,coating,,,
+paper_096,SWNT_FET,swnt_source_drain,1,deposited by e-beam evaporation,e-beam evaporation,,,
+paper_096,SWNT_FET,swnt_gate_dielectric_sog,1,SOG was spin-coated onto the SWNT surface,spin-coating,,,
+paper_096,SWNT_FET,swnt_gate_dielectric_sog,2,subjected to an additional T = 250 ◦C anneal in a glove box,anneal,250 ◦C,,glove box
+paper_096,SWNT_FET,swnt_gate_dielectric_hfo2,1,conformal HfO2 layer is then deposited via thermal ALD,thermal ALD,200 ◦C,,TEMAHf and H2O
+paper_096,SWNT_FET,swnt_gate_electrode,1,deposited via e-beam evaporation,e-beam evaporation,,,
+paper_097,p-channel Si FinFET,si_finfet_gate_dielectric,1,Atomic Layer Deposition (ALD) process was used to grow the HfO2 layer around the ﬁn-shaped Si channel,ALD,,,
+paper_097,n-channel MoS2 FET,mos2_fet_channel,1,monolayer MoS2 triangles were synthesized on a c-plane sapphire or SiO2/Si substrate using CVD and transferred onto the SiO2 surface by wet-transfer technique,CVD,,,
+paper_097,n-channel MoS2 FET,mos2_fet_channel,2,transferred onto the SiO2 surface by wet-transfer technique,wet-transfer,,,
+paper_097,n-channel MoS2 FET,mos2_fet_gate_dielectric,1,a 20 nm Al2O3 dielectric layer was placed on the MoS2 ﬂake using e-beam VD,e-beam VD,,,
+paper_097,n-channel MoS2 FET,mos2_fet_gate_electrode,1,followed by a Ti (10 nm)/Ni (50 nm) top-gate electrode to form the MoS2 FET,e-beam VD,,,
+paper_098,bottom_nMOS,bottom_nMOS_gate_dielectric,1,deposited a 30 nm-thick TEOS PECVD SiO2 at 350 °C as a gate insulator,PECVD,350 °C,,
+paper_098,bottom_nMOS,bottom_nMOS_gate_electrode,1,a 250 nm thick a-Si is deposited and patterned as gate,deposition,,,
+paper_098,bottom_nMOS,bottom_nMOS_gate_electrode,2,gate a-Si is crystallized simultaneously into poly-Si,excimer-laser irradiation,,,
+paper_099,GZTO_TFT,gzto_sd,1,Aluminum (Al) source/drain (S/D) electrodes were deposited by thermal evaporation,thermal evaporation,,,
+paper_099,GZTO_TFT,gzto_channel,1,60 nm thick GaZnSnO (GZTO) channel layer was formed by co-sputtering,co-sputtering,100 °C,,Ar and O2 mixed (5%) gas
+paper_099,GZTO_TFT,gzto_gd,1,40 nm-thick Al2O3 layers were deposited by atomic layer deposition (ALD),ALD,200 °C,,
+paper_099,GZTO_TFT,gzto_ge,1,Al top gate electrodes were then deposited by thermal evaporation,thermal evaporation,,,
+paper_099,pentacene_TFT,pentacene_gd,1,another 40 nm-thick Al2O3 layer was deposited on Al gate of GZTO-TFT by ALD,ALD,200 °C,,
+paper_099,pentacene_TFT,pentacene_channel,1,Pentacene active channel layer was then patterned on the Al2O3 dielectric through a shadow mask at room temperature (RT) by thermal evaporation,thermal evaporation,RT,,
+paper_099,pentacene_TFT,pentacene_sd,1,Au pads were ﬁnally deposited as S/D electrodes by thermal evaporation,thermal evaporation,,,
+paper_100,n-channel IGZO TFT,igzo_channel,1,A 25-nm-thick IGZO channel layer was deposited by RF magnetron sputtering,RF magnetron sputtering,,,
+paper_100,n-channel IGZO TFT,igzo_sd,1,A 50 nm-thick ITO layer was deposited by DC sputtering,DC sputtering,,,
+paper_100,n-channel IGZO TFT,igzo_gd,1,A 100-nm-thick Al2O3 ﬁlm was deposited at 200 ◦C to serve as the gate insulator of the IGZO TFT by atomic layer deposition (ALD),ALD,200 C,,
+paper_100,n-channel IGZO TFT,igzo_ge,1,A sputtered molybdenum ﬁlm with a thickness of 50 nm was used as the common gate electrode,sputtering,,,
+paper_100,p-channel SnO TFT,sno_channel,1,a 24 nm-thick SnO layer was deposited using the RF magnetron sputtering method,RF magnetron sputtering,,,
+paper_100,p-channel SnO TFT,sno_channel,2,it was annealed at 180 ◦C for 30 min using hot a plate,annealing,180 C,30 min,
+paper_100,p-channel SnO TFT,sno_sd,1,An 80 nm-thick ITO layer was deposited by DC sputtering,DC sputtering,,,
+paper_100,p-channel SnO TFT,sno_gd,1,Another 100 nm-thick Al2O3 ﬁlm was deposited at 200 ◦C by ALD on top of the IGZO TFT to serve as the gate insulator for the SnO TFT,ALD,200 C,,
+paper_101,n-type UTB MOSFET,n_utb_channel,1,laser-crystallizing plasma a-Si,laser crystallization,,,
+paper_101,n-type UTB MOSFET,n_utb_channel,2,novel LT thinning and planarizing technology (so-called CMP),CMP,,,
+paper_101,p-type UTB MOSFET,p_utb_channel,1,laser-crystallizing plasma a-Si,laser crystallization,,,
+paper_101,p-type UTB MOSFET,p_utb_channel,2,novel LT thinning and planarizing technology (so-called CMP),CMP,,,
+paper_102,bottom_n_utb_mosfet,bottom_n_channel,1,plasma a-Si deposition,plasma deposition,,,
+paper_102,bottom_n_utb_mosfet,bottom_n_channel,2,"laser-crystallization (Nd:YAG Laser, wavelngth = 532 nm)",laser-crystallization,,,
+paper_102,bottom_n_utb_mosfet,bottom_n_channel,3,CMP-based LT thinning and planarizing technology,CMP,,,
+paper_103,n-type CNT-TFT,n_cnt_gate_dielectric,1,50 nm of silicon nitride was grown through PECVD as the dielectric layer,PECVD,300 °C,,"nitrogen, silane"
+paper_103,p-type CNT-TFT,p_cnt_gate_dielectric,1,A 30 nm alumina thin film was fabricated as the dielectric layer... using ALD,ALD,120 °C,,trimethylaluminum and water
+paper_103,n-type CNT-TFT,n_cnt_source_drain,1,All electrodes contained 5 nm Ti as an adhesive coating and 50 nm Au,photolithography,,,
+paper_103,p-type CNT-TFT,p_cnt_source_drain,1,All electrodes contained 5 nm Ti as an adhesive coating and 50 nm Au,photolithography,,,
+paper_104,DG_In2O3_TFT,dg_bg_electrode,1,d.c. sputtering and lithography patterning a 20-nm-thick BG aluminium (Al) electrode,d.c. sputtering,,,
+paper_104,DG_In2O3_TFT,dg_bg_dielectric,2,A 25-nm-thick layer of parylene C as the BG dielectric was deposited at room temperature,CVD,RT,,
+paper_104,DG_In2O3_TFT,dg_channel,3,around a 10 nm In2O3 active channel layer was deposited at room temperature using a radio-frequency sputtering system,radio-frequency sputtering,RT,,"Ar, O2"
+paper_104,DG_In2O3_TFT,dg_source_drain,4,the source and drain Al electrodes were patterned on top of the active channel layer,patterning,,,
+paper_104,DG_In2O3_TFT,dg_tg_dielectric,5,a 25 nm parylene-C TG dielectric was deposited at room temperature,CVD,RT,,
+paper_104,DG_In2O3_TFT,dg_tg_electrode,6,fabricated by d.c. sputtering the TG Al electrode,d.c. sputtering,,,
+paper_105,n-type dual-gate transistor,n_dg_gd_bottom,1,bottom-gate dielectric Parylene ﬁlm was conformally deposited to a thickness of 180 nm by the CVD process,CVD,,,
+paper_105,n-type dual-gate transistor,n_dg_sd,1,Pairs of Ag-nanoparticle S/D parallel lines were inkjet-printed on the Parylene dielectric layer,inkjet-printing,,,
+paper_105,n-type dual-gate transistor,n_dg_channel,1,n-type semiconductor TU-3 ink was printed by a dispenser,dispenser-printing,,,
+paper_105,n-type dual-gate transistor,n_dg_gd_top,1,180 nm-thick Parylene ﬁlm was conformally formed as a top-side dielectric layer,CVD,,,
+paper_105,n-type dual-gate transistor,n_dg_ge_top,1,inkjet-printing top-gate electrodes,inkjet-printing,,,
+paper_105,p-type dual-gate transistor,p_dg_gd_bottom,1,360 nm-thick bottom-gate dielectric Parylene ﬁlm... formed sequentially,CVD,,,
+paper_105,p-type dual-gate transistor,p_dg_sd,1,Ag S/D electrodes... formed sequentially,inkjet-printing,,,
+paper_105,p-type dual-gate transistor,p_dg_channel,1,p-type OSC DTBDT-C6 patterns... formed sequentially,dispenser-printing,,,
+paper_105,p-type dual-gate transistor,p_dg_gd_top,1,360 nm-thick top-gate dielectric Parylene ﬁlm... formed sequentially,CVD,,,
+paper_105,p-type dual-gate transistor,p_dg_ge_top,1,top-gate electrodes were formed sequentially,inkjet-printing,,,
+paper_106,WSe2 pFET,wse2_channel,1,directly synthesized on 20nm SiO2/Si substrates by chemical vapor deposition,CVD,,,
+paper_106,WSe2 pFET,wse2_channel,2,WSe2 channel was defined and isolated by O2 plasma etching,O2 plasma etching,,,O2 plasma
+paper_106,WSe2 pFET,wse2_sd,1,defined by Ni/Pt/Au (1/10/30 nm) using e-beam lithography and e-beam evaporation process,e-beam evaporation,,,
+paper_106,WSe2 pFET,wse2_gd,1,HfO2 of 12 nm was deposited by ALD at 90°C,ALD,90°C,,
+paper_106,WSe2 pFET,wse2_ge,1,top metal gate of 40/5 nm Au/Ni for the WSe2 channel was then deposited,deposition,,,
+paper_106,WSe2 pFET,wse2_ge,2,postmetal annealing (PMA) at 200°C under argon atmosphere was performed to optimize the performance,PMA,200°C,,Ar
+paper_106,MoS2 nFET,mos2_channel,1,CVD monolayer MoS2 film was transferred onto the common gate region,transfer,,,
+paper_106,MoS2 nFET,mos2_channel,2,MoS2 film was then etched by O2 plasma and the active region was defined,O2 plasma etching,,,O2 plasma
+paper_106,MoS2 nFET,mos2_sd,1,20/60 nm Ni/Au was deposited as source/drain contact,deposition,,,
+paper_106,MoS2 nFET,mos2_gd,1,Another 18-nm HfO2 film was deposited at 90°C on the gate electrode,deposition,90°C,,
+paper_107,P1,P1_channel,1,m-CNTs and s-CNTs were spin-coated,spin-coating,,,
+paper_107,P1,P1_channel,2,photolithographic patterning and oxygen plasma etching,oxygen plasma etching,,,oxygen plasma
+paper_107,P1,P1_sd,1,m-CNTs and s-CNTs were spin-coated,spin-coating,,,
+paper_107,P1,P1_sd,2,photolithographic patterning and oxygen plasma etching,oxygen plasma etching,,,oxygen plasma
+paper_107,P1,P1_gd,1,hybrid dielectric layer... was deposited by atom layer deposition at 165 °C,ALD,165 °C,,
+paper_107,P1,P1_gd,2,dielectric was patterned by phosphoric acid etching at 70 °C for 2 min,phosphoric acid etching,70 °C,2 min,phosphoric acid
+paper_107,P1,P1_ge,1,65 nm ITO layer was deposited by sputtering,sputtering,,,
+paper_107,P1,P1_ge,2,patterned by a lift-off method,lift-off,,,
+paper_107,N1,N1_channel,1,25 nm a-IGZO layer was deposited by sputtering,sputtering,,,
+paper_107,N1,N1_channel,2,patterned by wet etching,wet etching,,,
+paper_107,N1,N1_gd,1,40 nm hybrid dielectric layer was formed,ALD,165 °C,,
+paper_107,N1,N1_gd,2,PI−Al2O3 dielectric was patterned by the same technique as that of a CNT device dielectric,phosphoric acid etching,70 °C,2 min,phosphoric acid
+paper_107,N1,N1_ge,1,65 nm ITO layer was deposited by sputtering,sputtering,,,
+paper_107,N1,N1_ge,2,patterned by a lift-off method,lift-off,,,
+paper_107,N1,N1_sd,1,65 nm ITO layer... was formed by the same technique as that of gate electrodes,sputtering,,,
+paper_107,N1,N1_sd,2,65 nm ITO layer... was formed by the same technique as that of gate electrodes,lift-off,,,
+paper_108,n-type MoS2 VIP-FET,n_mos2_sd,1,Electrodes of Cr (5 nm) and Au (50 nm) are fabricated via standard lithography and thermal evaporation,thermal evaporation,,,
+paper_108,p-type MoS2-CrOCl VIP-FET,p_mos2_sd,1,Electrodes of Cr (5 nm) and Au (50 nm) are fabricated via standard lithography and thermal evaporation,thermal evaporation,,,
+paper_109,n-channel a-IGZO TFT,n_igzo_source_drain,1,Ti/Au (6 nm/50 nm) electrodes were deposited using electron-beam (e-beam) at room temperature,e-beam,RT,,
+paper_109,n-channel a-IGZO TFT,n_igzo_channel,1,a-IGZO (Ga2O3:In2O3:ZnO = 1:1:1 mol%) layer was then deposited by radio frequency (rf) sputtering,rf sputtering,,,O2/Ar (2/98)
+paper_109,n-channel a-IGZO TFT,n_igzo_gate_dielectric,1,100 nm-thick Al2O3 gate dielectric layer was deposited by atomic layer deposition (ALD),ALD,110 C,7 h 20 min,tri-methyl-aluminum (Al(CH3)3) and H2O vapor
+paper_109,common gate electrode,common_gate_electrode,1,50 nm-thick Al electrode was fabricated by thermal evaporation,thermal evaporation,,,
+paper_109,p-channel pentacene TFT,p_pentacene_gate_dielectric,1,another 75 nm-thick Al2O3 was deposited by ALD,ALD,,,
+paper_109,p-channel pentacene TFT,p_pentacene_channel,1,50 nm-thick layer of pentacene was deposited through a shadow mask using thermal evaporation,thermal evaporation,25 C,,
+paper_109,p-channel pentacene TFT,p_pentacene_source_drain,1,Au (100 nm) source/drain electrodes were deposited through a shadow mask,deposition,,,
+paper_111,planar SnOx TFT,planar_snox_channel,1,reactive RF magnetron sputtering,RF magnetron sputtering,,,O2
+paper_111,planar SnOx TFT,planar_snox_channel,2,post-encapsulation annealing (PEA) at 175 °C for 2 h,annealing,175 °C,2 h,
+paper_112,n-Bi2S3 FET,n_bi2s3_channel,1,thermal evaporation of the ﬁlm,thermal evaporation,,,
+paper_112,n-Bi2S3 FET,n_bi2s3_channel,2,"low-temperature treatment processes... for Bi2S3, it includes 250 °C annealing",annealing,250 °C,,
+paper_112,p-Te FET,p_te_channel,1,thermal evaporation of the ﬁlm,thermal evaporation,,,
+paper_112,p-Te FET,p_te_channel,2,"For Te channel, the treatment involves 80 °C atomic layer deposition (ALD) encapsulation",ALD,80 °C,,
+paper_112,n-Bi2S3 FET,n_bi2s3_gate_dielectric,1,dielectric layers consist of Al2O3 deposited at 150 °C using ALD,ALD,150 °C,,
+paper_112,p-Te FET,p_te_gate_dielectric,1,dielectric layers consist of Al2O3 deposited at 150 °C using ALD,ALD,150 °C,,
+paper_112,n-Bi2S3 FET,n_bi2s3_gate_electrode,1,common gate Pd/Au electrodes were deposited by thermal evaporation,thermal evaporation,,,
+paper_112,p-Te FET,p_te_gate_electrode,1,common gate Pd/Au electrodes were deposited by thermal evaporation,thermal evaporation,,,
+paper_113,ZnO n-FET,zno_nfet_gate_electrode,1,40 nm Ni was deposited as gate electrodes by thermal evaporation,thermal evaporation,,,
+paper_113,ZnO n-FET,zno_nfet_gate_dielectric,1,13 nm Al2O3 as gate insulator was grown by ALD at 200 °C,ALD,200 °C,,
+paper_113,ZnO n-FET,zno_nfet_channel,1,12 nm ZnO channel deposition in situ,deposition,,,
+paper_113,ZnO n-FET,zno_nfet_source_drain,1,source/drain metals were deposited and patterned,deposition,,,
+paper_113,ZnO n-FET,zno_nfet_source_drain,2,the devices were annealed in air at 250 C,annealing,250 C,,air
+paper_114,WSe2 pMOS,WSe2_pMOS_channel,1,Single-crystalline WSe2 channel layer was then synthesized at 485 °C,synthesis,485 °C,,
+paper_114,WSe2 pMOS,WSe2_pMOS_gd,1,a-HfO2 was deposited as a gate dielectric layer using the ALD process,ALD,,,
+paper_114,WSe2 pMOS,WSe2_pMOS_ge,1,15-nm-thick Pt gate metal regions were defined,e-beam evaporation,,,
+paper_114,MoS2 nMOS,MoS2_nMOS_channel,1,synthesizing the single-crystalline MoS2 channel layer at 385 °C,synthesis,385 °C,,
+paper_114,MoS2 nMOS,MoS2_nMOS_gd,1,a-HfO2 layer as the gate dielectric layer was deposited using the ALD process,ALD,,,
+paper_114,MoS2 nMOS,MoS2_nMOS_ge,1,15 nm-thick Pt gate metal regions were defined,e-Beam evaporation,,,
+paper_115,bottom_A-CNT_FET,bottom_channel,1,the channel was defined by EBL and etched via reactive ion etching (RIE) with 60 sccm oxygen flow and 80 W for 30 s,RIE,,30 s,O2
+paper_115,bottom_A-CNT_FET,bottom_sd,1,deposited of 40/20 nm Pd/Au film by EBE,EBE,,,
+paper_115,bottom_A-CNT_FET,bottom_gd,1,sequentially deposited of HfO2 by ALD,ALD,,,
+paper_115,bottom_A-CNT_FET,bottom_ge,1,deposition of 20 nm Pd film by EBE,EBE,,,
+paper_115,upper_A-CNT_FET,upper_channel,1,A-CNT film was prepared on the ILD layer as the semiconductor for upper-layer FETs through a clean transfer process,transfer,,,
+paper_115,upper_A-CNT_FET,upper_sd,1,deposition of 40/20 nm Pd/Au film for p-type source/drain contact electrodes,deposition,,,
+paper_115,upper_A-CNT_FET,upper_gd,1,Deposition of HfO2 film by ALD,ALD,,,
+paper_115,upper_A-CNT_FET,upper_ge,1,Metal gate was patterned and then deposited by 20/100 nm Ti/Au film,deposition,,,
+paper_116,first-layer a-IGZO transistor,fl_mo_gate,1,depositing 20-nm Mo by magnetron sputtering on a SiO2/Si substrate as the bottom gate metal,magnetron sputtering,,,
+paper_116,first-layer a-IGZO transistor,fl_mo_gate,2,patterned by a dry etching process,dry etching,,,
+paper_116,first-layer a-IGZO transistor,fl_al2o3_gi,1,20-nm Al2O3 is grown at 300 ◦C by an atomic layer deposition (ALD) process,ALD,300 ◦C,,H2O and Al2(CH3)6
+paper_116,first-layer a-IGZO transistor,fl_sio2_gi,1,5-nm SiO2 is deposited at 150 ◦C by radio frequency sputtering as gate dielectric,radio frequency sputtering,150 ◦C,,
+paper_116,first-layer a-IGZO transistor,fl_igzo_channel,1,in situ sputtering of 7-nm IGZO at 50 ◦C,sputtering,50 ◦C,,
+paper_116,first-layer a-IGZO transistor,fl_igzo_channel,2,a-IGZO active area is patterned by HNO3 wet etching,wet etching,,,HNO3
+paper_116,first-layer a-IGZO transistor,fl_ti_au_sd,1,10-/30-nm Ti/Au is patterned and lifted off as S/D metal,liftoff,,,
+paper_116,second-layer a-IGZO transistor,sl_ti_au_gate,1,bottom gate (10/30 nm Ti/Au) is grown by E-beam evaporation and patterned by a liftoff process,E-beam evaporation,,,
+paper_116,second-layer a-IGZO transistor,sl_ti_au_gate,2,patterned by a liftoff process,liftoff,,,
+paper_116,second-layer a-IGZO transistor,sl_al2o3_gi,1,the Al2O3 gate dielectrics are deposited at 200 ◦C,ALD,200 ◦C,,

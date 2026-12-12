@@ -1,0 +1,37 @@
+paper_id,ild_label,material,thickness
+paper_001,Al2O3_interlayer_dielectric,Al2O3,
+paper_008,SU-8_interlayer_dielectric,SU-8,
+paper_008,Al2O3_buffering_layer,Al2O3,
+paper_009,BEOL_interlayer,SiO2,
+paper_010,BOX_dielectric,SiO2,145 nm
+paper_011,SiO2_ILD,SiO2,
+paper_014,SiO2_ILD,SiO2,300 nm
+paper_016,ZrO2_interlayer_dielectric,ZrO2,20nm
+paper_020,PTFE_Al2O3_separator,PTFE,120 nm
+paper_020,PTFE_Al2O3_separator_oxide,Al2O3,60 nm
+paper_024,analog_interlayer_dielectric,SiO x/ZrO2,10 nm/40 nm
+paper_025,SiO2/SiNx_ILD,SiO2/SiNx,
+paper_032,HfO2_interlayer_dielectric,HfO2,10 nm
+paper_039,bonding_oxide,oxide,
+paper_039,SiO2_interlayer_dielectric,SiO2,
+paper_041,Al2O3_interlayer_1,Al2O3,30 nm
+paper_041,Al2O3_interlayer_2,Al2O3,40 nm
+paper_041,Y2O3_interlayer,Y2O3,15 nm
+paper_041,Al2O3_interlayer_3,Al2O3,35 nm
+paper_044,parylene_interlayer_dielectric,parylene,1 μm
+paper_058,LTPECVD_interlayer_dielectric,,
+paper_072,SiO2_interlayer_dielectric,SiO2,1 µm
+paper_095,SiO2_interlayer_dielectric,SiO2,200 nm
+paper_096,SiO2_interlayer_dielectric,SiO2,
+paper_097,intermediate_SiO2_layer,SiO2,250 nm
+paper_098,SiO2_interlayer_dielectric,SiO2,1.2 um
+paper_099,P(VDF/TrFE)_separator,P(VDF/TrFE),200 nm
+paper_102,interlayer_dielectric,SiO2,300 nm
+paper_103,Al2O3_separation_layer,Al2O3,30 nm
+paper_104,parylene_C_interstack_buffer,parylene C,50 nm
+paper_107,PI_Al2O3_interlayer_dielectric,PI-Al2O3,40 nm
+paper_108,hBN_dielectric_spacer,h-BN,
+paper_112,Al2O3_interlayer_dielectric,Al2O3,
+paper_114,a-HfO2_encapsulation,a-HfO2,
+paper_115,SOG_ILD,SiO2,400 nm
+paper_116,SiO2_interlayer_isolation_layer,SiO2,100-nm
