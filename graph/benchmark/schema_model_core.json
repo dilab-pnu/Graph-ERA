@@ -1,0 +1,169 @@
+{
+  "derived_from": "..",
+  "graph_scope": "schema_constrained_model_input",
+  "model_input_files": [
+    "nodes.csv",
+    "relationships.csv"
+  ],
+  "node_property_schema": {
+    "Circuit": [
+      "circuit_type"
+    ],
+    "Circuit_Performance": [
+      "metric",
+      "value",
+      "unit",
+      "qualifier",
+      "condition"
+    ],
+    "Element": [
+      "symbol",
+      "name",
+      "atomic_number"
+    ],
+    "Interlayer_Dielectric": [
+      "thickness"
+    ],
+    "M3D_Device_Stack": [
+      "thermal_budget"
+    ],
+    "Material": [],
+    "Paper": [
+      "title",
+      "journal",
+      "doi",
+      "year"
+    ],
+    "Process_Event": [
+      "method_name",
+      "sequence_orders",
+      "temperature",
+      "time",
+      "ambient"
+    ],
+    "Process_Method": [
+      "method_name"
+    ],
+    "Transistor": [
+      "tier_order",
+      "polarity",
+      "device_structure"
+    ],
+    "Transistor_Layer": [
+      "layer_type",
+      "thickness"
+    ],
+    "Transistor_Performance": [
+      "metric",
+      "value",
+      "unit",
+      "qualifier",
+      "condition"
+    ]
+  },
+  "provenance_sidecar": "provenance/node_origins.csv",
+  "relation_signatures": {
+    "APPLIES_TO": [
+      [
+        "Process_Event",
+        "Interlayer_Dielectric"
+      ],
+      [
+        "Process_Event",
+        "Transistor_Layer"
+      ]
+    ],
+    "COMPOSED_OF": [
+      [
+        "Circuit",
+        "Transistor"
+      ]
+    ],
+    "CONTAINS_ELEMENT": [
+      [
+        "Material",
+        "Element"
+      ]
+    ],
+    "DEMONSTRATES_CIRCUIT": [
+      [
+        "M3D_Device_Stack",
+        "Circuit"
+      ]
+    ],
+    "HAS_INTERLAYER_DIELECTRIC": [
+      [
+        "M3D_Device_Stack",
+        "Interlayer_Dielectric"
+      ]
+    ],
+    "HAS_LAYER": [
+      [
+        "Transistor",
+        "Transistor_Layer"
+      ]
+    ],
+    "HAS_PERFORMANCE": [
+      [
+        "Circuit",
+        "Circuit_Performance"
+      ],
+      [
+        "Transistor",
+        "Transistor_Performance"
+      ]
+    ],
+    "HAS_TRANSISTOR": [
+      [
+        "M3D_Device_Stack",
+        "Transistor"
+      ]
+    ],
+    "MADE_OF": [
+      [
+        "Interlayer_Dielectric",
+        "Material"
+      ],
+      [
+        "Transistor_Layer",
+        "Material"
+      ]
+    ],
+    "REPORTS": [
+      [
+        "Paper",
+        "M3D_Device_Stack"
+      ]
+    ],
+    "USES_METHOD": [
+      [
+        "Process_Event",
+        "Process_Method"
+      ]
+    ]
+  },
+  "relationship_property_schema": {
+    "APPLIES_TO": [],
+    "COMPOSED_OF": [],
+    "CONTAINS_ELEMENT": [
+      "stoichiometric_coefficient",
+      "composition_rule",
+      "composition_complete"
+    ],
+    "DEMONSTRATES_CIRCUIT": [],
+    "HAS_INTERLAYER_DIELECTRIC": [],
+    "HAS_LAYER": [],
+    "HAS_PERFORMANCE": [],
+    "HAS_TRANSISTOR": [],
+    "MADE_OF": [
+      "material_representation",
+      "source_material_expression",
+      "source_thickness",
+      "component_orders",
+      "component_thicknesses"
+    ],
+    "REPORTS": [],
+    "USES_METHOD": []
+  },
+  "schema_version": "2.4-model-core-1"
+}
