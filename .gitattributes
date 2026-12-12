@@ -1,0 +1,7 @@
+* text=auto eol=lf
+extraction/** -text
+graphrag/**/*.py -text
+graphrag/budget_client.py -text
+graph/** -text
+predictions/extraction_50/**/*.csv -text
+questions/** -text

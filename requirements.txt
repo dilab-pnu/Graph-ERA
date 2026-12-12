@@ -1,0 +1,10 @@
+# Client and PDF preprocessing. Install a matching torch/torchvision pair for your hardware.
+opendataloader-pdf==2.4.3
+Pillow==11.3.0
+PyMuPDF
+doclayout-yolo
+huggingface-hub
+numpy
+torch
+torchvision
+transformers>=5
