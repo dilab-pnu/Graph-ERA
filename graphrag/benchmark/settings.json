@@ -1,0 +1,12 @@
+{
+  "seed": 20260831,
+  "temperature": 0,
+  "input_tokens_per_call": 258048,
+  "output_tokens_per_call": 4096,
+  "total_llm_tokens_per_method_question": 12000000,
+  "controller_state_token_budget": 258048,
+  "max_controller_actions": 40,
+  "max_seed_nodes": 20,
+  "candidate_page_size": 30,
+  "path_page_size": 20
+}
