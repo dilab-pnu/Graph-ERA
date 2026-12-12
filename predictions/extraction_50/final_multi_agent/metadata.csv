@@ -1,0 +1,51 @@
+paper_id,title,journal,doi,year
+paper_001,"Challenges of Atomic-Layer-Deposited Oxide Semiconductor Channels beyond PVD: Material, Devices, and M3D Stacked Structures",SID Symposium Digest of Technical Papers,10.1002/sdtp.18327,2025
+paper_002,BEOL Three-Dimensional Stackable Oxide Semiconductor CMOS Inverter with a High Voltage Gain of 233 at Cryogenic Temperatures,Nano Letters,10.1021/acs.nanolett.4c04701,2025
+paper_003,BEOL-Compatible Co-Sputtered Te1−xSex p-FETs With Bandgap Engineering Enabling Monolithic 3-D CMOS Logic and Memory,IEEE Transactions on Electron Devices,10.1109/TED.2025.3612914,2025
+paper_004,Controllable growth of MoO3 dielectrics with sub-1 nm equivalent oxide thickness for 2D electronics,Nature Communications,10.1038/s41467-025-61972-y,2025
+paper_005,Copper Tin Halide p-Type TFT Enabled Solution Processed Monolithic 3D CMOS Circuits,Advanced Electronic Materials,10.1002/aelm.202500246,2025
+paper_006,First Demonstration of BEOL Wafer-Scale All-ALD Channel CFETs Using IGZO and Te for Monolithic 3D Integration,IEEE International Electron Devices Meeting (IEDM),10.1109/IEDM50854.2024.10873541,2024
+paper_008,Flexible monolithic 3D complementary circuits based on 2D semiconductor inks,Nature Communications,10.1038/s41467-025-66419-y,2025
+paper_009,Heterogeneous Integration of Atomically-Thin Indium Tungsten Oxide Transistors for Low-Power 3D Monolithic Complementary Inverter,Advanced Science,10.1002/advs.202205481,2023
+paper_010,Heterogeneous complementary fieldeffect transistors based on silicon and molybdenum disulfide,Nature Electronics,10.1038/s41928-022-00881-0,2022
+paper_011,Heterogeneous monolithic 3D integration for hybrid vertical CMOS inverter using n-type IGTO TFT on p-type Si FET,Materials Science in Semiconductor Processing,10.1016/j.mssp.2024.108871,2025
+paper_013,High-Performance CMOS Inverter Array with Monolithic 3D Architecture Based on CVD-Grown n-MoS2 and p-MoTe2,Small,10.1002/smll.202207927,2023
+paper_014,High-Performance Monolithic 3D Integrated Complementary Inverters Based on Monolayer n-MoS2 and p-WSe2,Small,10.1002/smll.202307728,2024
+paper_016,High-gain monolithic 3D CMOS inverter using layered semiconductors,Applied Physics Letters,10.1063/1.5004669,2017
+paper_019,Indium Zinc Oxide Nanosheet Transistor With 2 nm Channel Thickness for Monolithic Three-Dimensional Integrated Circuit,IEEE Electron Device Letters,10.1109/LED.2023.3285742,2023
+paper_020,Laminated three-dimensional carbon nanotube integrated circuits†,Nanoscale,10.1039/d2nr01498j,2022
+paper_021,Large-Scale Vertically Interconnected Complementary Field-Effect Transistors Based on Thermal Evaporation,Small,10.1002/smll.202309953,2023
+paper_024,Monolithic 3D CMOS Using Layered Semiconductors,Advanced Materials,10.1002/adma.201505113,2016
+paper_025,Monolithic 3D Integration of Vertically Stacked CMOS Devices and Circuits with High-Mobility Atomic-Layer-Deposited In2O3 n-FET and Polycrystalline Si pFET: Achieving Large Noise Margin and High Voltage Gain of 134 V/V,IEEE International Electron Devices Meeting (IEDM),10.1109/IEDM45625.2022.10019410,2022
+paper_032,Oxide-Based CMOS Logic Circuits Enabled by Monolithically 3D Stacked SnOx p-FET and IGZO n-FET With Matched Threshold Voltage,IEEE Electron Device Letters,10.1109/LED.2025.3635160,2026
+paper_033,P-Type SnO Thin-Film Transistor With Scaled Channel Lengths for High-Density Monolithic Integration in Complementary Logic Circuits Applications,IEEE Electron Device Letters,10.1109/LED.2025.3549439,2025
+paper_037,Solution-Processed Vertically Stacked Complementary Organic Circuits with Inkjet-Printed Routing,Advanced Science,10.1002/advs.201500439,2016
+paper_039,Surface Roughness and Dislocation Defects Improvement in Monolithic High-Mobility Ge CFETs Through Vacuum Annealing,IEEE Electron Device Letters,,2025
+paper_041,Three-Dimensional Monolithic CNT Circuit Integration for Photoelectric Amplification Applications,Nano Letters,10.1021/acs.nanolett.5c05498,
+paper_044,"Three-dimensionally stacked flexible integrated circuit: Amorphous oxide/polymer hybrid complementary inverter using n-type a-In–Ga–Zn–O and p-type poly-(9,9dioctylfluorene-co-bithiophene) thin-film transistors ",Applied Physics Letters,10.1063/1.3458799,2010
+paper_053,Wafer-Scale Monolithic 3D Integration of CMOS Logic Gates based on 2D Materials,,,
+paper_058,Monolithic Stacked IGZO 2T0C DRAM Cells With Divisional Optimization Scheme Achieving Ultralong Retention and Stable Multibit Operation,IEEE Transactions on Electron Devices,10.1109/TED.2025.3619479,2025
+paper_065,Demonstration of Vertically Stacked ZnO/Te Complementary Field-Effect Transistor,Advanced Electronic Materials,10.1002/aelm.202500031,2025
+paper_072,A Hybrid Computing-In-Memory Architecture by Monolithic 3D Integration of BEOL CNT/IGZObased CFET Logic and Analog RRAM,IEEE International Electron Devices Meeting (IEDM),10.1109/IEDM45625.2022.10019473,2022
+paper_083,Double-Gate W-Doped Amorphous Indium Oxide Transistors for Monolithic 3D Capacitorless Gain Cell eDRAM,IEEE International Electron Devices Meeting (IEDM),10.1109/IEDM13553.2020.9371981,2020
+paper_095,Monolithic Three-Dimensional Integration of Carbon Nanotube Circuits and Sensors for Smart Sensing Chips,ACS Nano,10.1021/acsnano.3c03190,2023
+paper_096,Monolithic 3-D Integration of NMOSFETs and Single-Walled Carbon Nanotube FETs With Electrical–Optical Validation via Inverter-Driven Micro-LEDs,IEEE Transactions on Electron Devices,10.1109/TED.2025.3648692,2026
+paper_097,Monolithic 3D integration of back-end compatible 2D material FET on Si FinFET,npj 2D Materials and Applications,10.1038/s41699-023-00371-7,2023
+paper_098,Monolithic 3D-ICs with single grain Si thin film transistors,Solid-State Electronics,10.1016/j.sse.2011.10.025,2012
+paper_099,"Organic/oxide hybrid complementary thin-film transistor inverter in vertical stack for logic, photo-gating, and ferroelectric memory operation",Organic Electronics,10.1016/j.orgel.2011.06.001,2011
+paper_100,Oxide Thin-Film Transistor-Based Vertically Stacked Complementary Inverter for Logic and Photo-Sensor Operations,Materials,10.3390/ma12233815,2019
+paper_101,Record-high 121/62 uA/um on-currents 3D stacked epi-like Si FETs with and without metal back gate,,,
+paper_102,Sub-50nm Monolithic 3D IC with Low-power CMOS Inverter and 6T SRAM,,,2015
+paper_103,Three-Dimensional Flexible Complementary Metal−Oxide−Semiconductor Logic Circuits Based On Two-Layer Stacks of Single-Walled Carbon Nanotube Networks,ACS Nano,10.1021/acsnano.5b06726,2016
+paper_104,Three-dimensional integrated metal-oxide transistors,Nature Electronics,10.1038/s41928-024-01205-0,2024
+paper_105,Three-dimensional monolithic integration in flexible printed organic transistors,Nature Communications,10.1038/s41467-018-07904-5,2018
+paper_106,"Top-Gate CVD WSe2 pFETs with Record-High Id~594 uA/um, Gm~244 uS/um and WSe2/MoS2 CFET based Half-adder Circuit Using Monolithic 3D Integration",IEEE International Electron Devices Meeting (IEDM),10.1109/IEDM45625.2022.10019476,2022
+paper_107,Ultraflexible Monolithic Three-Dimensional Static Random Access Memory,ACS Nano,10.1021/acsnano.3c10182,2024
+paper_108,Van der Waals polarity-engineered 3D integration of 2D complementary logic,Nature,10.1038/s41586-024-07438-5,2024
+paper_109,Vertically stacked hybrid organic–inorganic complementary inverters with low operating voltage on flexible substrates,Organic Electronics,10.1016/j.orgel.2010.10.012,2011
+paper_111,p‑Type Oxide Thin-Film Transistor with Unprecedented Hole FieldEffect Mobility for an All-Oxide CMOS CFET-like Inverter Suitable for Monolithic 3D Integration,Nano Letters,10.1021/acs.nanolett.4c03742,2024
+paper_112,Monolithic 3D Logic Gates Based on p-Te and n-Bi2S3 Complementary Thin-Film Transistors,Advanced Electronic Materials,10.1002/aelm.202400786,2025
+paper_113,BEOL-Compatible Photosensors by Atomic-Layer-Deposited ZnO Semiconductor Transistors and Their Monolithic 3D Integration,2025 9th IEEE Electron Devices Technology & Manufacturing Conference (EDTM),10.1109/EDTM61175.2025.11041538,2025
+paper_114,Growth-based monolithic 3D integration of single-crystal 2D semiconductors,Nature,10.1038/s41586-024-08236-9,2024
+paper_115,Monolithic three-dimensional integration of aligned carbon nanotube transistors for high-performance integrated circuits,InfoMat,10.1002/inf2.12420,2023
+paper_116,Monolithically Stacked Two Layers of a-IGZO-Based Transistors Upon a-IGZO-Based Analog/Logic Circuits,IEEE Transactions on Electron Devices,10.1109/TED.2023.3247364,2023

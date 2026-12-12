@@ -1,0 +1,118 @@
+paper_id,circuit_label,circuit_type,composed_of_transistor_labels
+paper_001,vertical CMOS inverter,inverter,IGZO TFT; SnO TFT
+paper_002,CMOS inverter,inverter,Te-TeOx p-FET; ITO n-FET
+paper_003,n–p DRAM,DRAM cell,n–p DRAM write transistor IGZO n-FET; n–p DRAM read transistor Te0.8Se0.2 p-FET
+paper_003,CFET inverter,inverter,CFET inverter n-device IGZO n-FET; CFET inverter p-device Te0.8Se0.2 p-FET
+paper_003,CFET-structured SRAM cell,SRAM cell,CFET-structured SRAM cell write transistor IGZO n-FET; CFET-structured SRAM cell cross-coupled inverter IGZO n-FET; CFET-structured SRAM cell cross-coupled inverter Te0.8Se0.2 p-FET
+paper_004,vertically stacked CMOS inverter,CMOS inverter,n-MoS2 transistor; p-WSe2 transistor
+paper_005,M3D complementary inverter,inverter,copper tin halide p-type TFT; n-type IGZO TFT
+paper_006,ALD-CFET inverter,inverter,TeOx/Te p-FET; IGZO n-FET
+paper_008,rigid M3D inverter,inverter,n-type MoS2 transistor (bottom tier); p-type WSe2 transistor (top tier)
+paper_008,flexible M3D inverter,inverter,n-type MoS2 transistor (bottom tier); p-type WSe2 transistor (top tier)
+paper_008,M3D NOR gate,NOR gate,n-type MoS2 transistor (bottom tier); p-type WSe2 transistor (top tier)
+paper_008,M3D NAND gate,NAND gate,n-type MoS2 transistor (bottom tier); p-type WSe2 transistor (top tier)
+paper_008,photosensor-in-logic circuit,photosensor-integrated gate,n-type MoS2 transistor (bottom tier); photosensor-in-logic sensor logic component p-type WSe2 transistor (top tier)
+paper_008,rigid 5-stage RO,ring oscillator,n-type MoS2 transistor (bottom tier); p-type WSe2 transistor (top tier)
+paper_008,flexible 3-stage RO,ring oscillator,n-type MoS2 transistor (bottom tier); p-type WSe2 transistor (top tier)
+paper_009,hybrid complementary inverter,inverter,p-channel poly-Si TFT; n-channel a-IWO TFT
+paper_010,SOI–MoS2 CFET inverter,inverter,MoS2 nFET; SOI pFET
+paper_010,NAND gate,logic gate,MoS2 nFET; SOI pFET
+paper_010,NOR gate,logic gate,MoS2 nFET; SOI pFET
+paper_011,hybrid CMOS inverter,inverter,n-type IGTO TFT; p-type Si FET
+paper_013,CMOS inverter,inverter,n-MoS2 FET; p-MoTe2 FET
+paper_014,M3D integrated inverter,inverter,MoS2 NMOS; WSe2 PMOS
+paper_016,monolithic 3D CMOS inverter,inverter,MoS2 NMOS; WSe2 PMOS
+paper_019,heterogeneous complementary inverter,inverter,a-IZO n-channel TFT; LTPS p-channel TFT
+paper_020,laminated 3D CNT inverter,inverter,bottom driver CNT TFT; upper load CNT TFT
+paper_020,laminated 3D 5-stage ring oscillator,ring oscillator,p-type depletion-mode PMOS CNT device; gate–source-shorted CNT TFT
+paper_021,CFET inverter,inverter,n-Bi2S3 FET; p-Te FET
+paper_024,inverter,digital,MoS2 NMOS; WSe2 PMOS
+paper_024,2-input NAND,digital,MoS2 NMOS; WSe2 PMOS
+paper_024,2-input NOR,digital,MoS2 NMOS; WSe2 PMOS
+paper_024,differential amplifier,analog,differential amplifier amplifier MoS2 MOSFET
+paper_024,common-source amplifier,analog,common-source amplifier amplifier MoS2 MOSFET; common-source amplifier triode load MoS2 MOSFET
+paper_024,signal mixer,analog,
+paper_025,M3D CMOS inverter,inverter,LTPS p-FET; ALD In2O3 n-FET
+paper_025,M3D CMOS NAND,NAND,LTPS p-FET; ALD In2O3 n-FET
+paper_025,M3D CMOS NOR,NOR,LTPS p-FET; ALD In2O3 n-FET
+paper_032,stacked inverter,inverter,SnOx p-FET; IGZO n-FET
+paper_032,NAND gate,logic gate,SnOx p-FET; IGZO n-FET
+paper_032,NOR gate,logic gate,SnOx p-FET; IGZO n-FET
+paper_032,SRAM cell,memory cell,SRAM cell pull-up SnOx p-FET; SRAM cell pull-down IGZO n-FET
+paper_032,3-stage ring oscillator,ring oscillator,SnOx p-FET; IGZO n-FET
+paper_033,full-oxide complementary inverter,complementary logic circuit,SnO p-TFT; ITO n-TFT
+paper_033,NAND logic circuit,complementary logic circuit,SnO p-TFT; ITO n-TFT
+paper_037,inverter,logic gate,TIPS-pentacene PFET; P(NDI2OD-T2) NFET
+paper_037,2-input NAND,logic gate,TIPS-pentacene PFET; P(NDI2OD-T2) NFET
+paper_037,2-input NOR,logic gate,TIPS-pentacene PFET; P(NDI2OD-T2) NFET
+paper_039,CFET inverter,inverter,P-3NS Ge pFET; N-3NS Ge nFET
+paper_041,lower inverter,CMOS inverter,layer 1 N-type CNT-TFT; layer 2 P-type CNT-TFT
+paper_041,upper inverter,CMOS inverter,layer 3 N-type CNT-TFT; layer 4 P-type CNT-TFT
+paper_041,seven-stage ring oscillator,ring oscillator,
+paper_041,trans-impedance amplifier (TIA),trans-impedance amplifier,
+paper_044,flexible complementary inverter,inverter,n-type a-IGZO TFT; p-type F8T2 TFT
+paper_053,M3D CFET inverter,inverter,MoS2 NMOS; WSe2 PMOS
+paper_053,M3D integrated NAND logic gate,NAND gate,MoS2 NMOS; WSe2 PMOS
+paper_058,monolithic stacked 2T0C DRAM cell,DRAM cell,monolithic stacked 2T0C DRAM cell read access transistor Tier 1 IGZO Rtr; monolithic stacked 2T0C DRAM cell write access transistor Tier 2 IGZO Wtr
+paper_065,CFET inverter,inverter,ZnO n-channel; Te p-channel
+paper_065,CFET NAND gate,logic gate,ZnO n-channel; Te p-channel
+paper_065,CFET NOR gate,logic gate,ZnO n-channel; Te p-channel
+paper_072,CFET inverter,inverter,CNT-FET; IGZO-FET
+paper_072,5-stage CFET RO,ring oscillator,CNT-FET; IGZO-FET
+paper_072,CFET-based NAND,logic gate,CNT-FET; IGZO-FET
+paper_072,CFET-based NOR,logic gate,CNT-FET; IGZO-FET
+paper_072,CFET SRAM,memory cell,CNT-FET; IGZO-FET
+paper_072,CFET router,,CNT-FET; IGZO-FET
+paper_072,1T1R array,memory array,1T1R access transistor Si-MOSFET
+paper_083,capacitor-less IWO 2T DRAM gain cell,eDRAM,capacitor-less IWO 2T DRAM gain cell read transistor W-doped amorphous In2O3 FET; capacitor-less IWO 2T DRAM gain cell write transistor W-doped amorphous In2O3 FET
+paper_095,inverter,logic gate,bottom-layer CNT p-FET; bottom-layer CNT n-FET
+paper_095,voltage-controlled oscillator,interfacing circuit,bottom-layer CNT p-FET; bottom-layer CNT n-FET
+paper_095,sensor branch,sensor,sensor branch sensor upper-layer CNT FET functionalized with Pd nanoparticles; sensor branch load resistor upper-layer CNT FET sealed by PMMA
+paper_096,complementary inverter,inverter,first layer NMOSFET; second layer p-type SWNT FET
+paper_097,3D CMOS inverter,inverter,p-type Si FinFET; n-type top-gated MoS2 FET
+paper_098,CMOS inverter (pMOS on top of nMOS),inverter,top pMOS SG-TFT; bottom nMOS SG-TFT
+paper_098,CMOS inverter (nMOS on top of pMOS),inverter,top nMOS SG-TFT; bottom pMOS SG-TFT
+paper_098,in-pixel amplifier,amplifier,in-pixel amplifier reset bottom SG-TFT; in-pixel amplifier source-follower bottom SG-TFT; in-pixel amplifier select bottom SG-TFT
+paper_098,3D 6T SRAM cell,SRAM,3D 6T SRAM cell cross-coupled inverter top pMOS SG-TFT; 3D 6T SRAM cell cross-coupled inverter bottom nMOS SG-TFT; 3D 6T SRAM cell access bottom nMOS SG-TFT
+paper_099,VS-CTFT inverter,inverter,bottom-gate pentacene-TFT; top-gate GZTO-TFT
+paper_099,CTFT memory inverter,nonvolatile memory inverter,bottom-gate pentacene memory TFT; top-gate GZTO-TFT
+paper_100,vertically stacked complementary inverter,inverter,p-channel SnO TFT; n-channel IGZO TFT
+paper_101,vertically stacked CMOS inverter with MBG,inverter,n-type UTB MOSFET with MBG; p-type UTB MOSFET with MBG
+paper_102,top-layer CMOS inverter,inverter,top-layer N-type UTB MOSFET; top-layer P-type UTB MOSFET
+paper_102,bottom-layer CMOS inverter,inverter,bottom-layer N-type UTB MOSFET; bottom-layer P-type UTB MOSFET
+paper_102,across-layer CMOS inverter,inverter,
+paper_102,stacked 6T SRAM bitcell,memory cell,stacked 6T SRAM bitcell pull-down NMOS UTB MOSFET; stacked 6T SRAM bitcell pull-up PMOS UTB MOSFET
+paper_103,3D flexible CMOS inverter,inverter,n-type SWCNT-TFT; p-type SWCNT-TFT
+paper_103,3D flexible CMOS NAND,logic gate,n-type SWCNT-TFT; p-type SWCNT-TFT
+paper_103,3D flexible CMOS NOR,logic gate,n-type SWCNT-TFT; p-type SWCNT-TFT
+paper_103,3D flexible CMOS 15-stage ring oscillator,ring oscillator,n-type SWCNT-TFT; p-type SWCNT-TFT
+paper_103,3D flexible CMOS 7-stage ring oscillator,ring oscillator,n-type SWCNT-TFT; p-type SWCNT-TFT
+paper_104,unipolar invertor,invertor,unipolar invertor driver DG In2O3 TFT; unipolar invertor load DG In2O3 TFT
+paper_105,3D-integrated dual-gate inverter,inverter,n-type dual-gate transistor; p-type dual-gate transistor
+paper_105,ring oscillator,ring oscillator,n-type dual-gate transistor; p-type dual-gate transistor
+paper_105,3D NAND gate,NAND gate,n-type dual-gate transistor; p-type dual-gate transistor
+paper_106,inverter,inverter,WSe2 pFET; MoS2 nFET
+paper_106,4T SRAM,memory cell,WSe2 pFET; MoS2 nFET
+paper_106,16T half-adder,digital logic gate,WSe2 pFET; MoS2 nFET
+paper_107,M3D SRAM cell,static random access memory,M3D SRAM cell pull-down a-IGZO TFT N1; M3D SRAM cell pull-down a-IGZO TFT N2; M3D SRAM cell pull-up CNT TFT P1; M3D SRAM cell pull-up CNT TFT P2; M3D SRAM cell access a-IGZO access transistor N3; M3D SRAM cell access a-IGZO access transistor N4
+paper_107,M3D inverter,inverter,
+paper_108,3D-integrated 2D inverter,inverter,n-type MoS2 VIP-FET; p-type MoS2 VIP-FET
+paper_108,3D-integrated NAND gate,NAND gate,n-type MoS2 VIP-FET; p-type MoS2 VIP-FET
+paper_108,3D-SRAM,SRAM,n-type MoS2 VIP-FET; p-type MoS2 VIP-FET
+paper_109,complementary inverter,inverter,p-channel pentacene TFT; n-channel a-IGZO TFT
+paper_111,planar CMOS inverter,inverter,SnOx TFT; IGZO TFT
+paper_111,stacked CFET-like inverter,inverter,SnOx TFT; IGZO TFT
+paper_112,inverter,logic gate,n-Bi2S3 FET; p-Te FET
+paper_112,NAND gate,logic gate,n-Bi2S3 FET; p-Te FET
+paper_112,NOR gate,logic gate,n-Bi2S3 FET; p-Te FET
+paper_112,AND gate,logic gate,n-Bi2S3 FET; p-Te FET
+paper_112,SRAM,memory cell,SRAM pull-down n-Bi2S3 FET; SRAM pull-up p-Te FET
+paper_112,ring oscillator,oscillator,n-Bi2S3 FET; p-Te FET
+paper_113,2T0C DRAM unit cell,DRAM,2T0C DRAM cell sensor and write transistor ZnO n-FET; 2T0C DRAM cell read transistor LTPS n-FET
+paper_114,vertical inverter,inverter,WSe2 pMOS; MoS2 nMOS
+paper_114,NAND gate,logic gate,WSe2 pMOS; MoS2 nMOS
+paper_114,NOR gate,logic gate,WSe2 pMOS; MoS2 nMOS
+paper_115,M3D inverter,inverter,bottom-layer A-CNT FET; upper-layer A-CNT FET
+paper_115,M3D 5-stage RO,ring oscillator,bottom-layer A-CNT FET; upper-layer A-CNT FET
+paper_116,a-IGZO-based single-stage amplifier,amplifier,a-IGZO driving transistor; a-IGZO loading transistor
+paper_116,a-IGZO-based five-stage RO,ring oscillator,a-IGZO driving transistor; a-IGZO loading transistor

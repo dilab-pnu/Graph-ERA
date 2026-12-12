@@ -1,0 +1,290 @@
+paper_id,circuit_label,metric,value,unit,qualifier,condition
+paper_001,vertical CMOS inverter,voltage gain,44.7,V/V,=,VDD = 10 V
+paper_001,vertical CMOS inverter,noise margin,87.5,%,=,VDD = 10 V
+paper_001,vertical CMOS inverter,transition voltage,1.25,V,=,VDD = 10 V
+paper_002,CMOS inverter,voltage gain,132,V/V,=,"VDD=2 V, room temperature"
+paper_002,CMOS inverter,noise margin high,0.91,V,=,room temperature
+paper_002,CMOS inverter,noise margin low,0.81,V,=,room temperature
+paper_002,CMOS inverter,voltage gain,233,V/V,=,"VDD=2 V, 77 K"
+paper_002,CMOS inverter,noise margin,86,%,=,"VDD=2 V, 77 K"
+paper_002,CMOS inverter,power consumption,60,pW,<,VDD=0.5 V
+paper_002,CMOS inverter,transition voltage,1.18,V,=,77 K
+paper_002,CMOS inverter,noise margin high,1.03,V,=,77 K
+paper_002,CMOS inverter,noise margin low,0.69,V,=,77 K
+paper_002,CMOS inverter,static power,50,pW,<,77 K
+paper_002,CMOS inverter,peak power,0.06-134.7,nW,range,"VDD=0.5-2 V, 77 K"
+paper_003,n–p DRAM,retention,1000,s,>,room temperature
+paper_003,CFET inverter,voltage gain,38,V/V,=,VDD = 2.5 V
+paper_004,vertically stacked CMOS inverter,voltage gain,6.2,V/V,=,VDD=1 V
+paper_004,vertically stacked CMOS inverter,voltage gain,10.1,V/V,=,VDD=2 V
+paper_005,M3D complementary inverter,inverter gain,20,V/V,=,VDD = 3V
+paper_005,M3D complementary inverter,noise margin high,1.238,V,=,VDD = 3V
+paper_005,M3D complementary inverter,noise margin low,0.7803,V,=,VDD = 3V
+paper_005,M3D complementary inverter,voltage gain,22,V/V,=,VDD = 2.5–3.5 V
+paper_006,ALD-CFET inverter,gain,116.5,V/V,=,VDD = 5 V
+paper_006,ALD-CFET inverter,noise margin,2.2,V,=,VDD = 5 V
+paper_008,rigid M3D inverter,voltage gain,462,V/V,=,VDD = 4 V
+paper_008,rigid M3D inverter,noise margin,90.3,%,=,VDD = 3 V
+paper_008,rigid M3D inverter,static power,18.5,pW,~,VDD = 0.3 V
+paper_008,rigid 5-stage RO,oscillation frequency,13.5,kHz,=,VDD = 12 V
+paper_008,rigid 5-stage RO,oscillation frequency,5.1,kHz,=,VDD = 5 V
+paper_008,flexible M3D inverter,voltage gain,61,V/V,=,VDD = 9 V
+paper_008,flexible 3-stage RO,oscillation frequency,6,kHz,=,VDD = 12 V
+paper_008,flexible 3-stage RO,oscillation frequency,1.31-2.37,kHz,range,
+paper_009,hybrid complementary inverter,voltage gain,152,V/V,=,VDD=1.5 V
+paper_009,hybrid complementary inverter,voltage gain,44,V/V,=,VDD=0.5 V
+paper_009,hybrid complementary inverter,noise margin high (NMH),0.6,V,=,VDD=1.5 V
+paper_009,hybrid complementary inverter,noise margin low (NML),0.6,V,=,VDD=1.5 V
+paper_009,hybrid complementary inverter,static power consumption,several,pW,=,high/low level state region
+paper_010,SOI–MoS2 CFET inverter,voltage gain,142.3,V/V,=,VDD = 3 V
+paper_010,SOI–MoS2 CFET inverter,voltage gain,1.2,V/V,=,VDD = 100 mV
+paper_010,SOI–MoS2 CFET inverter,power consumption,64,pW,=,VDD = 100 mV
+paper_010,SOI–MoS2 CFET inverter,voltage gain,177.2,V/V,=,modulated by VTG
+paper_010,SOI–MoS2 CFET inverter,total noise margin,73.1,%,=,VTH = 3 V
+paper_010,SOI–MoS2 CFET inverter,total noise margin,91.5,%,=,VTH = -4 V
+paper_011,hybrid CMOS inverter,switching voltage (VM),1.66,V,=,VDD = 3 V
+paper_011,hybrid CMOS inverter,voltage gain,30.1,V/V,=,VDD = 3 V
+paper_011,hybrid CMOS inverter,noise margin (NMH),1.22,V,=,VDD = 3 V
+paper_011,hybrid CMOS inverter,noise margin (NML),1.34,V,=,VDD = 3 V
+paper_013,CMOS inverter,voltage gain,4.2,V/V,=,VDD=1 V
+paper_013,CMOS inverter,power consumption,0.11,nW,=,VDD=1 V
+paper_013,CMOS inverter,average voltage gain,3.6,V/V,=,VDD=1 V
+paper_013,CMOS inverter,voltage gain,33.0,V/V,=,VDD=4 V
+paper_013,CMOS inverter,rising time (tr),397,µs,=,800 Hz
+paper_013,CMOS inverter,falling time (tf),372,µs,=,800 Hz
+paper_013,CMOS inverter,average power consumption,0.17,nW,=,VDD=1 V
+paper_014,M3D integrated inverter,average voltage gain,9,V/V,~,VDD = 2 V
+paper_014,M3D integrated inverter,maximum voltage gain,9.55,V/V,=,VDD = 2 V
+paper_014,M3D integrated inverter,power consumption,0.112,nW,=,VDD = 1 V
+paper_014,M3D integrated inverter,minimum power consumption,0.037,nW,=,VDD = 0.5 V
+paper_016,monolithic 3D CMOS inverter,voltage gain,45,V/V,=,"VDD=1.5V, LG=1lm"
+paper_016,monolithic 3D CMOS inverter,voltage gain,26,V/V,=,VB=-50V
+paper_016,monolithic 3D CMOS inverter,voltage gain,31,V/V,=,VB=-60V
+paper_016,monolithic 3D CMOS inverter,voltage gain,45,V/V,=,VB=-70V
+paper_019,heterogeneous complementary inverter,voltage gain,33,V/V,=,VDD = 0.7 V
+paper_019,heterogeneous complementary inverter,voltage gain,99,V/V,=,VDD = 1.5 V
+paper_019,heterogeneous complementary inverter,static power consumption,0.9,pW,=,VDD = 0.7 V
+paper_019,heterogeneous complementary inverter,static power consumption,37,pW,=,VDD = 1.5 V
+paper_019,heterogeneous complementary inverter,rising time,0.3,µs,~,VDD = 2.5 V
+paper_019,heterogeneous complementary inverter,falling time,0.3,µs,~,VDD = 2.5 V
+paper_019,heterogeneous complementary inverter,frequency,1.6,MHz,~,VDD = 2.5 V
+paper_020,laminated 3D CNT inverter,voltage gain,8.5,V/V,=,
+paper_020,laminated 3D CNT inverter,noise margin,0.6,,~,
+paper_020,laminated 3D 5-stage ring oscillator,oscillation frequency,100,Hz,=,VDD = -10 V
+paper_020,laminated 3D 5-stage ring oscillator,delay time,1,ms,=,5-stage ring oscillator
+paper_021,CFET inverter,voltage gain,17,V/V,=,Vdd = 4 V
+paper_021,CFET inverter,voltage gain,2,V/V,=,Vdd = 1 V
+paper_021,CFET inverter,voltage gain,5.6,V/V,=,Vdd = 2 V
+paper_021,CFET inverter,static peak power consumption,13.5,nW,=,Vdd = 1 V
+paper_021,CFET inverter,static peak power consumption,0.2,μW,=,Vdd = 4 V
+paper_021,CFET inverter,peak power consumption,0.13,μW,=,Vdd = 2 V
+paper_021,CFET inverter,threshold voltage,-1.04,V,=,Vdd = 2 V
+paper_021,CFET inverter,rising time,1.5,ms,=,"Vdd = 1.5 V, frequency = 500 Hz"
+paper_021,CFET inverter,falling time,1.6,ms,=,"Vdd = 1.5 V, frequency = 500 Hz"
+paper_024,inverter,voltage gain,10,V/V,~,VDD = 3 V
+paper_024,inverter,minimum supply voltage,150,mV,=,voltage gain > 1
+paper_024,differential amplifier,voltage gain,5.4,V/V,~,input peak-to-peak voltage of 50 mV
+paper_024,common-source amplifier,voltage gain,1.1,V/V,~,
+paper_024,common-source amplifier,voltage gain,4.7,V/V,=,50 mV peak-to-peak input signal
+paper_024,common-source amplifier,voltage gain,1.2,V/V,~,
+paper_025,M3D CMOS inverter,voltage gain,134.3,V/V,>,
+paper_025,M3D CMOS inverter,noise margin,0.84,V,=,VDD=2 V
+paper_032,stacked inverter,voltage gain,60,V/V,=,VDD=1 V
+paper_032,stacked inverter,voltage gain,100.6,V/V,=,VDD=1.5 V
+paper_032,stacked inverter,noise margin,0.44,V,=,VDD=1 V
+paper_032,3-stage ring oscillator,ringing frequency,62.5,kHz,=,VDD=2.5 V
+paper_033,full-oxide complementary inverter,voltage gain,73,V/V,=,VDD = 3.6 V
+paper_033,full-oxide complementary inverter,NMH,1.14,V,=,VDD = 2.8 V
+paper_033,full-oxide complementary inverter,NML,1.12,V,=,VDD = 2.8 V
+paper_033,NAND logic circuit,delay time,125,µs,=,
+paper_037,inverter,average gain,10.7,V/V,=,
+paper_037,inverter,maximum gain,14.04,V/V,=,
+paper_037,inverter,switching threshold voltage,14.5,V,=,
+paper_037,inverter,voltage gain,3,V/V,=,VDD=5 V
+paper_037,inverter,voltage gain,9,V/V,=,VDD=30 V
+paper_037,inverter,noise margin,8.0,V,=,C N/P = 1.3
+paper_039,CFET inverter,peak gain,20.8,V/V,=,VDD = 1.2 V
+paper_041,lower inverter,voltage gain,13,V/V,=,Vdd=5 V
+paper_041,lower inverter,power consumption,1e-6,W,=,Vdd=5 V
+paper_041,lower inverter,voltage gain,18,V/V,>,Vdd=10 V
+paper_041,upper inverter,voltage gain,16,V/V,=,Vdd=5 V
+paper_041,upper inverter,power consumption,1e-5,W,=,Vdd=5 V
+paper_041,upper inverter,voltage gain,11,V/V,=,Vdd=9 V
+paper_041,seven-stage ring oscillator,oscillation frequency,3.8,kHz,=,supply voltage=1 V
+paper_041,seven-stage ring oscillator,transistor operating delay time,18.8,μs,=,supply voltage=1 V
+paper_041,trans-impedance amplifier (TIA),gain,7.5e4,Ω,=,"Vb=3 V, Vdd=5 V"
+paper_041,trans-impedance amplifier (TIA),voltage amplification gain,1.125,V/V,=,Vdd=6 V
+paper_041,trans-impedance amplifier (TIA),trans-impedance gain,7.21e3,Ω,=,"input bias=0.1 V, wavelength=637 nm, optical power=12 mW"
+paper_044,flexible complementary inverter,voltage gain,67,V/V,=,Vdd=30 V
+paper_044,flexible complementary inverter,switching threshold voltage Vinv,6.7,V,=,Vdd=10 V
+paper_044,flexible complementary inverter,switching threshold voltage Vinv,12.8,V,=,Vdd=20 V
+paper_044,flexible complementary inverter,switching threshold voltage Vinv,18.7,V,=,Vdd=30 V
+paper_044,flexible complementary inverter,NMH,2.1,V,=,Vdd=10 V
+paper_044,flexible complementary inverter,NML,6.3,V,=,Vdd=10 V
+paper_044,flexible complementary inverter,NMH,10.4,V,=,Vdd=30 V
+paper_044,flexible complementary inverter,NML,18.3,V,=,Vdd=30 V
+paper_044,flexible complementary inverter,transition width VIN,1.6,V,=,Vdd=10 V
+paper_044,flexible complementary inverter,transition width VIN,1.2,V,=,Vdd=30 V
+paper_053,M3D CFET inverter,voltage gain,60,V/V,=,Vdd=2 V
+paper_053,M3D CFET inverter,voltage gain,16,V/V,=,Vdd=1 V
+paper_053,M3D CFET inverter,switching voltage,0.75-1.2,V,range,
+paper_058,monolithic stacked 2T0C DRAM cell,single-bit retention,1e4,s,>,single OHAD treatment on the Wtr
+paper_058,monolithic stacked 2T0C DRAM cell,4-bit retention,1000,s,>,divisional optimization strategy
+paper_058,monolithic stacked 2T0C DRAM cell,retention,1000,s,>,Wtr by the OHAD + O plasma treatment
+paper_065,CFET inverter,voltage gain,11,V/V,=,VDD = 1 V
+paper_065,CFET inverter,voltage gain,15,V/V,=,VDD = 2 V
+paper_065,CFET inverter,voltage gain,33,V/V,=,VDD = 3 V
+paper_065,CFET inverter,voltage gain,51,V/V,>,VDD = 4 V
+paper_065,CFET inverter,noise margin,0.36,V,=,VDD = 1 V
+paper_065,CFET inverter,noise margin,0.45,V,=,VDD = 1 V
+paper_072,CFET inverter,noise margin,1.5,V,~,
+paper_072,5-stage CFET RO,output frequency fO,2.94,MHz,=,VDD=6 V
+paper_072,5-stage CFET RO,output frequency fO,63.2,kHz,=,VDD=1 V
+paper_072,5-stage CFET RO,stage delay,50,ns,<,VDD=5 V
+paper_083,capacitor-less IWO 2T DRAM gain cell,cell level leakage current,1e-15,A/μm,~,25C
+paper_083,capacitor-less IWO 2T DRAM gain cell,cell level leakage current,1e-14,A/μm,~,85C
+paper_083,capacitor-less IWO 2T DRAM gain cell,retention time,1,s,=,"25C, effective storage node capacitance of 1 fF"
+paper_083,capacitor-less IWO 2T DRAM gain cell,retention time,300,ms,=,"85C, effective storage node capacitance of 1 fF"
+paper_083,capacitor-less IWO 2T DRAM gain cell,access time,2,ns,<,
+paper_095,inverter,voltage gain,10,V/V,>,Vdd=0.4 V
+paper_095,inverter,high-level noise margin (NMH),0.55,V,=,Vdd=1.4 V
+paper_095,inverter,low-level noise margin (NML),0.43,V,=,Vdd=1.4 V
+paper_095,voltage-controlled oscillator,oscillating frequency,240-1.31,GHz,range,Vctrl=1.2-3.5 V
+paper_095,voltage-controlled oscillator,sensitivity,0.46,GHz/V,=,
+paper_095,voltage-controlled oscillator,oscillating frequency,780-940,MHz,range,Vdd=2.5 V
+paper_095,voltage-controlled oscillator,oscillating frequency,0.78-1.11,GHz,range,Vdd=5 V
+paper_095,voltage-controlled oscillator,sensitivity,2.75,MHz/ppm,=,Vdd=5 V
+paper_095,voltage-controlled oscillator,output power,30,dBm,~,Vdd=5 V
+paper_095,voltage-controlled oscillator,oscillating frequency,0.41-0.62,GHz,range,Vdd=3 V
+paper_095,sensor branch,response time,197,s,=,
+paper_095,sensor branch,recovery time,289,s,=,
+paper_097,3D CMOS inverter,maximum gain,38,V/V,~,
+paper_097,3D CMOS inverter,maximum gain,30.8,V/V,=,VDD = 2.1 V
+paper_097,3D CMOS inverter,power consumption,5,μW,=,static states
+paper_097,3D CMOS inverter,noise margin low,0.449,VDD,=,VDD = 2.1 V
+paper_097,3D CMOS inverter,noise margin high,0.370,VDD,=,VDD = 2.1 V
+paper_097,3D CMOS inverter,transition voltage,0.6,V,=,
+paper_098,CMOS inverter (pMOS on top of nMOS),switching voltage,2,V,~,
+paper_098,CMOS inverter (nMOS on top of pMOS),switching voltage,2,V,~,
+paper_098,in-pixel amplifier,operation frequency,100,Hz,=,
+paper_098,3D 6T SRAM cell,read and write SNM,0.75,V,=,supply voltage of 5 V
+paper_099,VS-CTFT inverter,voltage gain,20,V/V,=,VDD=3 V
+paper_099,VS-CTFT inverter,voltage gain,25,V/V,=,VDD=5 V
+paper_099,VS-CTFT inverter,voltage gain,52,V/V,=,VDD=8 V
+paper_099,VS-CTFT inverter,response time,5-40,ms,range,5 V input pulses
+paper_099,VS-CTFT inverter,photo-induced gain,0.8,V,=,"Vin=2.5 V, VDD=5 V"
+paper_099,VS-CTFT inverter,response time,80,ms,=,photo-gating
+paper_099,CTFT memory inverter,Vout (WR state),4,V,=,"Vin=1 V, VDD=5 V"
+paper_099,CTFT memory inverter,Vout (ER state),0.5,V,=,"Vin=1 V, VDD=5 V"
+paper_100,vertically stacked complementary inverter,voltage gain,16.7,V/V,=,VDD=6 V
+paper_100,vertically stacked complementary inverter,voltage gain,24.1,V/V,=,VDD=8 V
+paper_100,vertically stacked complementary inverter,voltage gain,33.6,V/V,~,VDD=10 V
+paper_100,vertically stacked complementary inverter,switching threshold voltage,3.15,V,=,VDD=6 V
+paper_100,vertically stacked complementary inverter,switching threshold voltage,4.26,V,=,VDD=8 V
+paper_100,vertically stacked complementary inverter,switching threshold voltage,5.18,V,=,VDD=10 V
+paper_100,vertically stacked complementary inverter,noise margin low,1.72,V,=,VDD=6 V
+paper_100,vertically stacked complementary inverter,noise margin low,2.55,V,=,VDD=8 V
+paper_100,vertically stacked complementary inverter,noise margin low,3.16,V,=,VDD=10 V
+paper_100,vertically stacked complementary inverter,noise margin high,1.70,V,=,VDD=6 V
+paper_100,vertically stacked complementary inverter,noise margin high,2.30,V,=,VDD=8 V
+paper_100,vertically stacked complementary inverter,noise margin high,3.13,V,=,VDD=10 V
+paper_100,vertically stacked complementary inverter,switching threshold voltage,5.19,V,=,"VDD=10 V, light intensity=0 lx"
+paper_100,vertically stacked complementary inverter,switching threshold voltage,8.92,V,=,"VDD=10 V, light intensity=120,000 lx"
+paper_100,vertically stacked complementary inverter,static gain,33.2,V/V,~,"VDD=10 V, light intensity=0 lx"
+paper_100,vertically stacked complementary inverter,static gain,6.5,V/V,~,"VDD=10 V, light intensity=120,000 lx"
+paper_100,vertically stacked complementary inverter,switching threshold voltage,5.26,V,=,"VDD=10 V, dark"
+paper_100,vertically stacked complementary inverter,switching threshold voltage,6.75,V,=,"VDD=10 V, red light"
+paper_100,vertically stacked complementary inverter,switching threshold voltage,7.22,V,=,"VDD=10 V, green light"
+paper_100,vertically stacked complementary inverter,switching threshold voltage,7.67,V,=,"VDD=10 V, blue light"
+paper_100,vertically stacked complementary inverter,static voltage gain,33.5,V/V,~,"VDD=10 V, dark"
+paper_100,vertically stacked complementary inverter,static voltage gain,25.7,V/V,~,"VDD=10 V, red light"
+paper_100,vertically stacked complementary inverter,static voltage gain,22.8,V/V,~,"VDD=10 V, green light"
+paper_100,vertically stacked complementary inverter,static voltage gain,16.1,V/V,~,"VDD=10 V, blue light"
+paper_101,vertically stacked CMOS inverter with MBG,voltage gain,24,V/V,~,Vdd= 1V
+paper_102,top-layer CMOS inverter,voltage gain,37,V/V,=,
+paper_102,bottom-layer CMOS inverter,voltage gain,34,V/V,=,
+paper_102,across-layer CMOS inverter,voltage gain,33,V/V,=,
+paper_102,stacked 6T SRAM bitcell,static noise margin,280,mV,=,Vdd=2V
+paper_102,stacked 6T SRAM bitcell,static noise margin,95,mV,=,Vdd=1V
+paper_102,stacked 6T SRAM bitcell,static noise margin,390,mV,=,Vdd=1V
+paper_103,3D flexible CMOS inverter,gain,40,V/V,=,
+paper_103,3D flexible CMOS inverter,total noise margin,95,%,>,
+paper_103,3D flexible CMOS inverter,switching threshold,2.5,V,=,Vdd=5 V
+paper_103,3D flexible CMOS inverter,static power consumption,1e-9,W,<,switching threshold voltage
+paper_103,3D flexible CMOS inverter,gain,18,V/V,>,Vdd=0.75 V
+paper_103,3D flexible CMOS inverter,total noise margin,95.2,%,=,
+paper_103,3D flexible CMOS NAND,output voltage,4.8-5,V,range,logic 0 input
+paper_103,3D flexible CMOS NAND,output voltage,0-0.3,V,range,logic 1 input
+paper_103,3D flexible CMOS 15-stage ring oscillator,delay time of a single TFT,43.85,μs,=,Vdd=5 V
+paper_104,unipolar invertor,signal gain,47,V/V,=,VDD = +15 V
+paper_104,unipolar invertor,signal gain,50,V/V,<=,
+paper_104,unipolar invertor,signal gain,10,V/V,~,"VDD = 15 V, VTG1 = 10 V"
+paper_104,unipolar invertor,signal gain,10,V/V,~,"VDD = 15 V, VTG1 = 5 V"
+paper_104,unipolar invertor,signal gain,10,V/V,~,"VDD = 15 V, VTG1 = 0 V"
+paper_104,unipolar invertor,signal gain,10,V/V,~,"VDD = 15 V, VTG1 = -5 V"
+paper_105,ring oscillator,gate delay,13,ms,=,VDD = 1 V
+paper_105,ring oscillator,gate delay,340,μs,=,VDD = 15 V
+paper_105,ring oscillator,oscillation frequency,48.5,Hz,=,VDD = 5 V
+paper_106,inverter,noise margin,80,%,>,
+paper_106,inverter,voltage gain,18,V/V,=,
+paper_106,inverter,static power,2,nW,<,
+paper_107,M3D SRAM cell,read static noise margin,1.07,V,=,Vdd=5 V
+paper_107,M3D SRAM cell,write static noise margin,0.92,V,=,Vdd=5 V
+paper_107,M3D SRAM cell,static voltage noise margin,1.88,V,=,Vdd=5 V
+paper_107,M3D SRAM cell,static current noise margin,5.56,μA,=,Vdd=5 V
+paper_107,M3D SRAM cell,write-trip voltage,2.67,V,=,Vdd=5 V
+paper_107,M3D SRAM cell,write-trip current,-0.66,μA,=,Vdd=5 V
+paper_107,M3D SRAM cell,hold static noise margin,1.84,V,=,Vdd=5 V
+paper_107,M3D SRAM cell,normalized hold noise margin,73.6,%,=,Vdd=5 V
+paper_107,M3D SRAM cell,gain,151.2,V/V,=,"hold operation, Vdd=5 V"
+paper_107,M3D SRAM cell,static power consumption,3.15,μW,=,"hold operation, Vdd=3.5 V"
+paper_107,M3D SRAM cell,read static noise margin,0.64,V,=,after bending 6000 times
+paper_107,M3D SRAM cell,write static noise margin,2.03,V,=,after bending 6000 times
+paper_107,M3D SRAM cell,hold static noise margin,1.82,V,=,after bending 6000 times
+paper_107,M3D inverter,gain,120,V/V,=,
+paper_107,M3D inverter,noise margin,70,%,>,
+paper_108,3D-integrated 2D inverter,voltage gain,23,V/V,=,VDD = 7 V
+paper_108,3D-integrated 2D inverter,voltage gain,2,V/V,=,VDD = 1 V
+paper_108,3D-integrated 2D inverter,total noise margin,83,%,~,VDD = 3 V
+paper_108,3D-integrated 2D inverter,peak power consumption,518,pW,=,VDD = 1 V
+paper_109,complementary inverter,maximum dVOUT/dVIN,42,V/V,~,VD=4 V
+paper_109,complementary inverter,NML,1.57,V,=,VD=4 V
+paper_109,complementary inverter,NMH,1.72,V,=,VD=4 V
+paper_109,complementary inverter,DVIN,0.39,V,=,VD=4 V
+paper_109,complementary inverter,VM (measured),1.95,V,=,VD=4 V
+paper_109,complementary inverter,maximum dVOUT/dVIN,61,V/V,~,VD=5 V
+paper_109,complementary inverter,NML,1.87,V,=,VD=5 V
+paper_109,complementary inverter,NMH,2.07,V,=,VD=5 V
+paper_109,complementary inverter,DVIN,0.47,V,=,VD=5 V
+paper_109,complementary inverter,VM (measured),2.41,V,=,VD=5 V
+paper_109,complementary inverter,maximum dVOUT/dVIN,78,V/V,~,VD=6 V
+paper_109,complementary inverter,NML,2.17,V,=,VD=6 V
+paper_109,complementary inverter,NMH,2.46,V,=,VD=6 V
+paper_109,complementary inverter,DVIN,0.62,V,=,VD=6 V
+paper_109,complementary inverter,VM (measured),2.88,V,=,VD=6 V
+paper_111,planar CMOS inverter,voltage gain,7.8,V/V,=,VDD=0.5 V
+paper_111,planar CMOS inverter,voltage gain,46,V/V,=,VDD=1.5 V
+paper_111,planar CMOS inverter,static power consumption,13.95,pW,=,"VDD=1.5 V, logic 1"
+paper_111,planar CMOS inverter,static power consumption,260,nW,=,"VDD=1.5 V, logic 0"
+paper_111,stacked CFET-like inverter,voltage gain,15,V/V,=,VDD=0.5 V
+paper_111,stacked CFET-like inverter,voltage gain,57,V/V,=,VDD=1.5 V
+paper_111,stacked CFET-like inverter,static power consumption,750,pW,=,"VDD=1.5 V, logic 1"
+paper_111,stacked CFET-like inverter,static power consumption,6,nW,=,"VDD=1.5 V, logic 0"
+paper_111,stacked CFET-like inverter,static power consumption,34,pW,=,VDD=0.5 V
+paper_112,ring oscillator,oscillation frequency,50,Hz,=,"5-stage ring oscillator, Vdd=2.5 V, Vss=0 V"
+paper_115,M3D 5-stage RO,gate propagation delay,17,ps,=,5-stage ring oscillator
+paper_115,M3D 5-stage RO,maximum oscillation frequency,2.58-5.78,GHz,range,Vdd=2-2.8 V
+paper_116,a-IGZO-based single-stage amplifier,voltage gain,102,V/V,=,"VDD = 10 V, before second-layer integration"
+paper_116,a-IGZO-based single-stage amplifier,voltage gain,112,V/V,=,"VDD = 10 V, after second-layer integration"
+paper_116,a-IGZO-based single-stage amplifier,voltage sensitivity,10.25,V-1,=,before second-layer integration
+paper_116,a-IGZO-based single-stage amplifier,voltage sensitivity,10.37,V-1,=,after second-layer integration
+paper_116,a-IGZO-based single-stage amplifier,output swing,1.86-9.91,V,range,after second-layer integration
+paper_116,a-IGZO-based five-stage RO,oscillation frequency,1.6,kHz,=,"VDD = 2 V, before second-layer integration"
+paper_116,a-IGZO-based five-stage RO,oscillation frequency,1.76,kHz,=,"VDD = 2 V, after second-layer integration"
+paper_116,a-IGZO-based five-stage RO,stage delay,62.5,µs,=,"VDD = 2 V, before second-layer integration"
+paper_116,a-IGZO-based five-stage RO,stage delay,56.8,µs,=,"VDD = 2 V, after second-layer integration"
+paper_116,a-IGZO-based five-stage RO,peak-to-peak voltage,72,mV,=,"VDD = 2 V, before second-layer integration"
+paper_116,a-IGZO-based five-stage RO,peak-to-peak voltage,67.24,mV,=,"VDD = 2 V, after second-layer integration"
+paper_116,a-IGZO-based five-stage RO,voltage sensitivity,0.549,kHz/V,=,after second-layer integration
+paper_116,a-IGZO-based five-stage RO,oscillation frequency,1.54,kHz,=,"VDD = 1.5 V, after second-layer integration"
+paper_116,a-IGZO-based five-stage RO,oscillation frequency,3.29,kHz,=,"VDD = 5.5 V, after second-layer integration"
