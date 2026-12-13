@@ -1,16 +1,15 @@
 # Multi-Agent GraphRAG
 
-We built a knowledge graph from 393 publications on monolithic three-dimensional (M3D) semiconductor integration. The multi-agent extractor links fabrication steps to individual layers and measurements to the devices or circuits tested. Agentic GraphRAG uses the evidence retrieved at each step to guide the next search.
+This repository contains the multi-agent extractor evaluated on 50 papers and the Agentic GraphRAG system evaluated on 40 questions about monolithic three-dimensional (M3D) semiconductor integration. The extractor links fabrication steps to individual layers and measurements to the devices or circuits tested. Agentic GraphRAG uses the evidence retrieved at each step to guide the next search.
 
 ## Code and data
 
 | Component | Files | Paper figure |
 | --- | --- | --- |
-| Multi-agent extraction | [Corpus workflow](extraction/corpus/m3d_extractor/pipeline/batch_runner.py), [agents and prompts](extraction/corpus/m3d_extractor/agents/), [backbone comparison](extraction/benchmark/m3d_extractor/pipeline/batch_runner.py) | Fig. 3 |
+| Multi-agent extraction | [Workflow](extraction/m3d_extractor/pipeline/batch_runner.py) and [agents and prompts](extraction/m3d_extractor/agents/) | Fig. 3 |
 | Extraction results for 50 papers | [Multi-agent predictions](predictions/extraction_50/final_multi_agent/) and [text-only single-pass predictions](predictions/extraction_50/text_only_single_pass/) | Fig. 3 |
-| M3D knowledge graph | [Nodes](graph/benchmark/nodes.csv), [relationships](graph/benchmark/relationships.csv), [source papers by node](graph/benchmark/provenance/node_origins.csv) and [schema](graph/benchmark/schema_model_core.json) | Fig. 4 |
-| Agentic GraphRAG | [Controller](graphrag/benchmark/run_m3d_agentic_graphrag.py), [graph search and traversal](graphrag/benchmark/m3d_agentic_graph.py) and [40 benchmark questions](questions/benchmark.jsonl) | Figs. 5 and 6a |
-| Stacked-inverter case study | [Planning question](questions/planning.jsonl), [controller and settings](graphrag/planning/) and [graph](graph/planning/) | Fig. 6b |
+| M3D knowledge graph | [Nodes](graph/nodes.csv), [relationships](graph/relationships.csv), [source papers by node](graph/provenance/node_origins.csv) and [schema](graph/schema_model_core.json) | Fig. 4 |
+| Agentic GraphRAG | [Controller](graphrag/run_m3d_agentic_graphrag.py), [graph search and traversal](graphrag/m3d_agentic_graph.py) and [40 benchmark questions](questions/benchmark.jsonl) | Figs. 5 and 6a |
 
 **Supplementary Data 1** contains the answers and scores for the 40 questions and the separate planning case. **Supplementary Data 2** contains the expert reference records and field-level extraction scores for the 50 papers.
 
@@ -25,7 +24,7 @@ The worksheet names match the CSV filenames except that `metadata.csv` and `pape
 
 ## Running the code
 
-You can [query the graph](ask.py) directly without processing any PDFs. The graph contains 14,956 nodes and 24,556 relationships. [Extracting records from new papers](extract.py) does not modify it.
+You can [query the graph](ask.py) directly without processing any PDFs. The graph contains 14,956 nodes and 24,556 relationships from 393 publications. [Extracting records from new papers](extract.py) does not modify it.
 
 ### Setup
 
@@ -35,7 +34,7 @@ Use Python 3.10 or later and install the [client dependencies](requirements.txt)
 python -m pip install -r requirements.txt
 ```
 
-Set `GENERATION_CHECKPOINT` to the local model directory. We used Gemma 4 31B IT (4-bit) for corpus extraction and question answering. For graph queries, also set `EMBEDDING_CHECKPOINT` to a local copy of `nvidia/Nemotron-3-Embed-8B`.
+Set `GENERATION_CHECKPOINT` to the local model directory. We used Gemma 4 31B IT (4-bit) for extraction and question answering. For graph queries, also set `EMBEDDING_CHECKPOINT` to a local copy of `nvidia/Nemotron-3-Embed-8B`.
 
 Start vLLM in a separate environment. The example below uses the graph context length. For PDF extraction, set `--max-model-len` to `65536`.
 
@@ -55,7 +54,7 @@ python ask.py --id L1-10 --served-model m3d-gemma \
   --output outputs/L1-10
 ```
 
-For the inverter case, replace `--id L1-10` with `--profile planning --id FIG6B-REQUIREMENT-DECISION` and use `--output outputs/inverter`. For a new question, replace `--id L1-10` with `--question "Your question here"`.
+For a new question, replace `--id L1-10` with `--question "Your question here"`.
 
 The answer and supporting evidence are in `responses.jsonl`. The first run builds an embedding cache under `.cache/m3d/`.
 
@@ -67,13 +66,13 @@ PDF processing requires Java 11 or later and the `juliozhao/DocLayout-YOLO-DocSt
 python extract.py --pdf-dir inputs --output outputs/extraction --served-model m3d-gemma
 ```
 
-The default `corpus` workflow writes per-paper tables to `outputs/extraction/csv/`. Use `--profile benchmark` for the extraction workflow used to compare backbone models.
+The extractor writes per-paper tables to `outputs/extraction/csv/`.
 
 <details>
-<summary>Study settings and differences between runs</summary>
+<summary>Study settings</summary>
 
-- **Extraction.** The corpus workflow checks the transistor inventory and circuit-to-transistor links in separate passes (12,288 output tokens per call). The backbone comparison omitted those passes (16,384 tokens) and reused parsed papers across models. The command above parses the supplied PDFs. For Mistral Small 3.2, add `--omit-thinking-option`.
-- **Graph queries.** The [benchmark](graphrag/benchmark/settings.json) and [planning](graphrag/planning/settings.json) profiles allow up to 40 and 100 controller actions, respectively. Their graphs share node IDs, relationships and source papers but differ in 234 display labels. The planning controller can revisit nodes and request corrections to invalid path reviews.
+- **Extraction.** The extractor allows up to 16,384 output tokens per call. The backbone comparison reused parsed papers across models. For Mistral Small 3.2, add `--omit-thinking-option`.
+- **Graph queries.** The [controller settings](graphrag/settings.json) allow up to 40 actions per question.
 - **Inference.** The extraction environment used vLLM 0.23.0, PyTorch 2.11.0 and transformers 5.8.0.dev0. Graph queries use the server's `/tokenize` endpoint and the same generation checkpoint for local tokenization. Changes to checkpoints, serving software or embeddings can affect rankings and answers. Local logs contain prompts and responses.
 
 </details>
@@ -84,4 +83,6 @@ The default `corpus` workflow writes per-paper tables to `outputs/extraction/csv
 python -m unittest discover -s tests -v
 ```
 
-The [tests](tests/test_release.py) check file hashes, both graphs, retrieval, extraction logic and token limits without running model inference. The repository does not include source PDFs, model weights, baseline implementations or scripts for constructing the graph or plotting the figures.
+The [tests](tests/test_release.py) check file hashes, graph traversal, question selection, extraction logic and token limits without running model inference.
+
+This release provides the graph, not the separate workflow used to build it from 393 papers. The experimental planning implementation (Fig. 6b), source PDFs, model weights, baseline implementations and plotting scripts are not included.

@@ -9,26 +9,25 @@ ROOT = Path(__file__).resolve().parent
 
 def arguments():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--profile", choices=("benchmark", "planning"), default="benchmark")
     question = parser.add_mutually_exclusive_group(required=True)
-    question.add_argument("--id", help="Item in questions/<profile>.jsonl.")
+    question.add_argument("--id", help="Question ID in questions/benchmark.jsonl.")
     question.add_argument("--question", help="A new question; no reference answer is used.")
     parser.add_argument("--model", required=True, type=Path, help="Local generation tokenizer/checkpoint.")
     parser.add_argument("--embedding-model", required=True, type=Path, help="Local Nemotron embedding checkpoint.")
     parser.add_argument("--served-model", required=True, help="Model name reported by the vLLM server.")
     parser.add_argument("--url", default="http://127.0.0.1:8000/v1")
     parser.add_argument("--output", required=True, type=Path, help="New directory for this question.")
-    parser.add_argument("--cache", type=Path, default=Path(".cache/m3d"), help="Parent of per-profile embedding caches.")
+    parser.add_argument("--cache", type=Path, default=Path(".cache/m3d"), help="Embedding cache directory.")
     parser.add_argument("--trust-remote-code", action="store_true", help="Allow custom generation-tokenizer code from the supplied local checkpoint.")
     return parser.parse_args()
 
 
-def select_question(profile, question_id, text):
+def select_question(question_id, text):
     if text is not None:
         if not text.strip():
             raise ValueError("Question cannot be blank.")
         return {"question_id": "custom", "question": text}
-    path = ROOT / "questions" / (profile + ".jsonl")
+    path = ROOT / "questions" / "benchmark.jsonl"
     for line in path.read_text(encoding="utf-8-sig").splitlines():
         item = json.loads(line)
         if item["question_id"] == question_id:
@@ -40,9 +39,9 @@ def controller_arguments(args, item, settings):
     flags = {
         "--model": args.model.resolve(), "--embedding-model": args.embedding_model.resolve(),
         "--served-model-name": args.served_model, "--vllm-base-url": args.url,
-        "--kg-release": ROOT / "graph" / args.profile, "--output-dir": args.output,
+        "--kg-release": ROOT / "graph", "--output-dir": args.output,
         "--questions": args.output / "question.jsonl", "--question-id": item["question_id"],
-        "--embedding-cache-dir": args.cache / args.profile,
+        "--embedding-cache-dir": args.cache,
         "--seed": settings["seed"], "--seed-fusion": "normalized_combsum",
         "--seed-retrieval-backend": "dense_embedding", "--embedding-device": "cpu",
         "--embedding-batch-size": 1, "--embedding-max-length": 512,
@@ -60,15 +59,15 @@ def controller_arguments(args, item, settings):
 def main():
     args = arguments()
     try:
-        item = select_question(args.profile, args.id, args.question)
+        item = select_question(args.id, args.question)
     except ValueError as exc:
         raise SystemExit(str(exc)) from exc
     for path in (args.model, args.embedding_model):
         if not path.is_dir():
             raise SystemExit(f"Local checkpoint directory not found: {path}")
-    profile_dir = ROOT / "graphrag" / args.profile
-    settings = json.loads((profile_dir / "settings.json").read_text(encoding="utf-8"))
-    sys.path[:0] = [str(profile_dir), str(profile_dir.parent)]
+    graph_code = ROOT / "graphrag"
+    settings = json.loads((graph_code / "settings.json").read_text(encoding="utf-8"))
+    sys.path.insert(0, str(graph_code))
     from budget_client import limited_client_class
     import run_m3d_agentic_graphrag as controller
 
