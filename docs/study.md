@@ -82,7 +82,7 @@ graph-era ask --db m3d.sqlite --index m3d-index --weights "$GRAPH_ERA_GENERATOR"
   --questions outputs/m3d-questions.json --output outputs/m3d-run
 ```
 
-The [summary script](../examples/summarize.py) aggregates **existing scores**, including missing responses in the denominator. It reports M3D accuracy by type and overall, and exact match and bootstrap ROUGE-L F1 for the 140 materials science questions in GRBench. It does not grade new answers. The 20 research questions are separate from these accuracy totals. GRBench uses a different corpus; the corpus, baseline implementations and benchmark execution tools are not bundled here.
+The [summary script](../examples/summarize.py) aggregates **existing scores**, including missing responses in the denominator. It reports M3D accuracy by type and overall, and exact match and bootstrap ROUGE-L F1 for the 140 materials science questions in GRBench. The 20 research questions are separate from these accuracy totals. See [benchmark execution and scoring](benchmarks.md) for new predictions, the external GRBench corpus and comparison controllers.
 
 ## PDF extraction
 
@@ -93,4 +93,4 @@ python -m pip install -r requirements.txt
 python extract.py --pdf-dir inputs --output outputs/extraction --served-model m3d-gemma
 ```
 
-Put PDFs named `paper_001.pdf`, `paper_002.pdf`, etc. in `inputs/` before running the extractor. It writes records to a new directory and does not modify the supplied graph. The full corpus assembly pipeline is not included.
+Put PDFs named `paper_001.pdf`, `paper_002.pdf`, etc. in `inputs/` before running the extractor. It writes records to a new directory and does not modify the supplied graph. Continue with [KG construction](construction.md) after reviewing the extracted CSVs.

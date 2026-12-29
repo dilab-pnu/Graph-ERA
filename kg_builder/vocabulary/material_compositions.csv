@@ -1,0 +1,62 @@
+canonical_material,elements,formula,complete,note
+CNT,C,,true,Carbon nanotube
+SWCNT,C,,true,Single-walled carbon nanotube
+sc-SWCNT,C,,true,Semiconducting single-walled carbon nanotube
+s-CNT,C,,true,Semiconducting carbon nanotube
+s-CNTs,C,,true,Plural semiconducting carbon nanotube
+m-CNT,C,,true,Metallic carbon nanotube
+m-CNTs,C,,true,Plural metallic carbon nanotube
+A-CNT,C,,true,Aligned carbon nanotube
+graphene,C,,true,Graphene
+h-BN,B;N,,true,Hexagonal boron nitride
+MLG,C,,true,Multilayer graphene
+FLG,C,,true,Few-layer graphene
+MG,C,,true,Monolayer graphene
+IGZO,In;Ga;Zn;O,,true,Indium gallium zinc oxide
+a-IGZO,In;Ga;Zn;O,,true,Amorphous indium gallium zinc oxide
+CAAC-IGZO,In;Ga;Zn;O,,true,CAAC indium gallium zinc oxide
+ITO,In;Sn;O,,true,Indium tin oxide
+IZO,In;Zn;O,,true,Indium zinc oxide
+a-IZO,In;Zn;O,,true,Amorphous indium zinc oxide
+IWO,In;W;O,,true,Indium tungsten oxide
+a-IWO,In;W;O,,true,Amorphous indium tungsten oxide
+AIZTO,Al;In;Zn;Sn;O,,true,Aluminum indium zinc tin oxide
+Al-IZTO,Al;In;Zn;Sn;O,,true,Aluminum-doped indium zinc tin oxide
+Al:IZTO,Al;In;Zn;Sn;O,,true,Aluminum-doped indium zinc tin oxide
+GZTO,Ga;Zn;Sn;O,,true,Gallium zinc tin oxide
+IGTO,In;Ga;Sn;O,,true,Indium gallium tin oxide
+HZO,Hf;Zr;O,,true,Hafnium zirconium oxide
+HfLaO,Hf;La;O,,true,Hafnium lanthanum oxide
+HfAlOx,Hf;Al;O,,true,Hafnium aluminum oxide with unspecified oxygen stoichiometry
+HfSiON,Hf;Si;O;N,,true,Hafnium silicon oxynitride
+SiON,Si;O;N,,true,Silicon oxynitride
+BCN,B;C;N,,true,Boron carbon nitride
+TEOS,C;H;O;Si,C8H20O4Si,true,Tetraethyl orthosilicate
+PMMA,C;H;O,C5H8O2,true,Poly(methyl methacrylate) repeat unit
+Parylene C,C;H;Cl,C8H7Cl,true,Parylene C repeat unit
+Cytop,C;F;O,,true,Amorphous fluoropolymer elemental membership
+pV3D3,C;H;O;Si,C9H18O3Si3,true,pV3D3 precursor repeat composition
+PTFE,C;F,C2F4,true,PTFE repeat unit
+pentacene,C;H,C22H14,true,Pentacene
+DNTT,C;H;S,C22H12S2,true,Dinaphthothienothiophene
+PEDOT:PSS,C;H;O;S,,true,PEDOT and PSS blend elemental membership
+P(VDF-TrFE),C;H;F,,true,VDF-TrFE copolymer elemental membership
+PCBM,C;H;O,,true,Phenyl-C61-butyric acid methyl ester elemental membership
+PTCDI-C13,C;H;N;O,,true,Perylene tetracarboxylic diimide derivative
+silver nanoparticle,Ag,,true,Elemental silver nanoparticles
+Ni silicide,Ni;Si,,true,Nickel silicide with unspecified stoichiometry
+copper oxide,Cu;O,,true,Copper oxide with unspecified stoichiometry
+SOG,Si;O,,false,Spin-on-glass may include organic constituents
+oxide,O,,false,Only oxygen membership is explicit
+Si-based dielectrics,Si,,false,Other constituent elements are unspecified
+PI,C;H;N;O,,false,Generic polyimide may include additional elements
+Parylene,C;H,,false,Generic parylene type is unspecified
+Nb:STO,Nb;Sr;Ti;O,,true,Niobium-doped strontium titanate
+Al:ZnO,Al;Zn;O,,true,Aluminum-doped zinc oxide
+LTPS,Si,,true,Low-temperature polycrystalline silicon
+sGe,Ge,,true,Strained germanium
+Te-TeOx,Te;O,,true,Tellurium and tellurium oxide stack
+SiGe60%:B/Ti/TiN/W,Si;Ge;B;Ti;N;W,,true,Explicit doped semiconductor and metal stack
+PI/Al2O3,C;H;N;O;Al,,false,Polyimide and alumina hybrid; polyimide composition is generic
+PI and Al2O3 hybrid film,C;H;N;O;Al,,false,Polyimide and alumina hybrid; polyimide composition is generic
+In-Al-Zn oxide,In;Al;Zn;O,,true,Explicit indium aluminum zinc oxide elemental membership

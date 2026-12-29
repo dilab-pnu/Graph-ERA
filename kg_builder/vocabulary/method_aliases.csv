@@ -1,0 +1,214 @@
+alias,canonical,note
+ALD,ALD,Canonical abbreviation
+ALD process,ALD,Redundant process suffix
+ALD-deposited,ALD,Verb form
+atom layer deposition,ALD,Corpus spelling variant
+atomic layer deposition,ALD,Expanded abbreviation
+atomic-layer deposition,ALD,Hyphenation variant
+atomic layer deposition (ALD),ALD,Expanded abbreviation
+atomic-layer deposition (ALD),ALD,Expanded abbreviation
+PEALD,PE-ALD,Orthographic variant
+PE-ALD,PE-ALD,Canonical abbreviation
+plasma ALD,PE-ALD,Expanded subtype
+plasma-ALD,PE-ALD,Expanded subtype
+plasma enhanced atomic layer deposition,PE-ALD,Expanded abbreviation
+plasma-enhanced atomic layer deposition,PE-ALD,Expanded abbreviation
+plasma enhanced atomic layer deposition (PEALD),PE-ALD,Expanded abbreviation
+plasma-enhanced atomic layer deposition (PEALD),PE-ALD,Expanded abbreviation
+T-ALD,thermal ALD,Orthographic subtype variant
+thermal atomic layer deposition,thermal ALD,Expanded subtype
+thermal atomic layer deposition (ALD),thermal ALD,Expanded subtype
+CVD,CVD,Canonical abbreviation
+CVD method,CVD,Redundant method suffix
+CVD processed,CVD,Verb form
+chemical vapor deposition,CVD,Expanded abbreviation
+chemical vapour deposition,CVD,British spelling
+chemical vapor deposition (CVD),CVD,Expanded abbreviation
+LPCVD,LPCVD,Canonical abbreviation
+low-pressure chemical vapor deposition,LPCVD,Expanded abbreviation
+low-pressure chemical vapour deposition,LPCVD,British spelling
+low-pressure chemical vapor deposition (LPCVD),LPCVD,Expanded abbreviation
+PECVD,PECVD,Canonical abbreviation
+PECVD-deposited,PECVD,Verb form
+plasma enhanced chemical vapor deposition,PECVD,Expanded abbreviation
+plasma-enhanced chemical vapor deposition,PECVD,Expanded abbreviation
+plasma-enhanced chemical vapor deposition (PECVD),PECVD,Expanded abbreviation
+PVD,PVD,Canonical abbreviation
+physical vapor deposition,PVD,Expanded abbreviation
+physical vapour deposition,PVD,British spelling
+physical vapor deposition (PVD),PVD,Expanded abbreviation
+MOCVD,MOCVD,Canonical abbreviation
+metal-organic chemical vapor deposition,MOCVD,Expanded abbreviation
+metal-organic chemical vapour deposition,MOCVD,British spelling
+metal organic chemical vapor deposition (MOCVD),MOCVD,Expanded abbreviation
+metal-organic chemical vapour deposition (MOCVD),MOCVD,British spelling
+metal–organic chemical vapour deposition (MOCVD),MOCVD,Unicode dash variant
+MBE,MBE,Canonical abbreviation
+molecular beam epitaxy,MBE,Expanded abbreviation
+molecule beam epitaxy (MBE),MBE,Corpus spelling variant
+EBL,EBL,Canonical abbreviation
+e-beam lithography,EBL,Expanded abbreviation
+electron beam lithography,EBL,Expanded abbreviation
+electron-beam lithography,EBL,Expanded abbreviation
+e-beam lithography (EBL),EBL,Expanded abbreviation
+electron beam lithography (EBL),EBL,Expanded abbreviation
+electron-beam lithography (EBL),EBL,Expanded abbreviation
+EBE,electron-beam evaporation,Abbreviation
+EBV,electron-beam evaporation,Corpus abbreviation for beam vapor deposition
+EB evaporation,electron-beam evaporation,Abbreviation variant
+e-beam evaporation,electron-beam evaporation,Orthographic variant
+E-beam evaporation,electron-beam evaporation,Capitalization variant
+e-beam evaporation (EBE),electron-beam evaporation,Expanded abbreviation
+electron beam evaporation,electron-beam evaporation,Orthographic variant
+electron beam evaporation (EBE),electron-beam evaporation,Expanded abbreviation
+electron-beam evaporation (EBE),electron-beam evaporation,Expanded abbreviation
+electronbeam evaporation (EBE),electron-beam evaporation,Spacing variant
+electron-beam (EB) evaporation,electron-beam evaporation,Expanded abbreviation
+e-beam evaporated,electron-beam evaporation,Verb form
+e-beam evaporator,electron-beam evaporation,Equipment wording
+electron beam evaporator,electron-beam evaporation,Equipment wording
+thermal evaporation,thermal evaporation,Canonical term
+thermally evaporated,thermal evaporation,Verb form
+thermal evaporator,thermal evaporation,Equipment wording
+high vacuum thermal evaporation,high-vacuum thermal evaporation,Hyphenation variant
+deposition,deposition,Canonical generic term
+deposit,deposition,Verb form
+deposited,deposition,Verb form
+depositing,deposition,Verb form
+annealing,annealing,Canonical term
+anneal,annealing,Verb form
+annealed,annealing,Verb form
+RTA,rapid thermal annealing,Abbreviation
+rapid thermal anneal,rapid thermal annealing,Verb form
+rapid thermal annealing (RTA),rapid thermal annealing,Expanded abbreviation
+sputtering,sputtering,Canonical term
+sputter,sputtering,Verb form
+sputtered,sputtering,Verb form
+RF sputtering,RF sputtering,Canonical subtype
+rf-sputtering,RF sputtering,Orthographic variant
+RF-sputtered,RF sputtering,Verb form
+RF sputter,RF sputtering,Verb form
+radio frequency sputtering,RF sputtering,Expanded abbreviation
+radio-frequency sputtering,RF sputtering,Expanded abbreviation
+RF magnetron sputtering,RF magnetron sputtering,Canonical subtype
+RF magnetron sputter,RF magnetron sputtering,Verb form
+radio frequency (RF) magnetron sputter,RF magnetron sputtering,Expanded abbreviation
+radio-frequency magnetron sputtering,RF magnetron sputtering,Expanded abbreviation
+DC sputtering,DC sputtering,Canonical subtype
+d.c. sputtering,DC sputtering,Orthographic variant
+direct current (DC) sputtering process,DC sputtering,Expanded abbreviation
+DC magnetron sputtering,DC magnetron sputtering,Canonical subtype
+direct current (DC) magnetron sputter,DC magnetron sputtering,Expanded abbreviation
+lift-off,lift-off,Canonical term
+lift off,lift-off,Orthographic variant
+liftoff,lift-off,Orthographic variant
+liftoﬀ,lift-off,Ligature variant
+lift-oﬀ process,lift-off,Ligature and suffix variant
+lift-off process,lift-off,Redundant process suffix
+lift off process,lift-off,Redundant process suffix
+liftoff process,lift-off,Redundant process suffix
+lifted-off,lift-off,Verb form
+metal liftoff,lift-off,Redundant target wording
+spin coating,spin coating,Canonical term
+spin-coating,spin coating,Hyphenation variant
+spin coated,spin coating,Verb form
+spin-coated,spin coating,Verb form
+spincoated,spin coating,Spacing variant
+spin casting,spin casting,Canonical distinct term
+spin-cast,spin casting,Verb form
+etching,etching,Canonical generic term
+etch,etching,Verb form
+etched,etching,Verb form
+dry etching,dry etching,Canonical subtype
+dry etch,dry etching,Verb form
+dry etched,dry etching,Verb form
+dry-etching,dry etching,Hyphenation variant
+wet etching,wet etching,Canonical subtype
+wet-etching,wet etching,Hyphenation variant
+wet-etched,wet etching,Verb form
+wet etched,wet etching,Verb form
+RIE,RIE,Canonical abbreviation
+RIE etching,RIE,Redundant suffix
+reactive ion etching,RIE,Expanded abbreviation
+reactive-ion etching (RIE),RIE,Expanded abbreviation
+reactive ion etching (RIE),RIE,Expanded abbreviation
+reaction ion etching (RIE),RIE,Corpus spelling variant
+ICP-RIE,ICP-RIE,Canonical abbreviation
+inductively coupled plasma reactive ion etching (ICP-RIE),ICP-RIE,Expanded abbreviation
+CMP,CMP,Canonical abbreviation
+CMP process,CMP,Redundant process suffix
+chemical-mechanical polishing (CMP),CMP,Expanded abbreviation
+chemical-mechanical planarization (CMP),CMP,Expanded abbreviation
+BOE,BOE,Canonical abbreviation
+buffered oxide etch,BOE,Expanded abbreviation
+buffered oxide etching (BOE),BOE,Expanded abbreviation
+buffered oxide etchant (BOE) solution,BOE,Expanded solution wording
+XeF2 etching,XeF2 etching,Canonical term
+xenon difluoride (XeF2) etching,XeF2 etching,Expanded abbreviation
+photolithography,photolithography,Canonical term
+photolithographic patterning,photolithography,Verb form
+lithographically patterned,lithography,Verb form
+patterning,patterning,Canonical generic term
+patterned,patterning,Verb form
+transfer,transfer,Canonical generic term
+transferred,transfer,Verb form
+dry transfer,dry transfer,Canonical subtype
+dry-transfer,dry transfer,Hyphenation variant
+dry transferred,dry transfer,Verb form
+dry-transferred,dry transfer,Verb form
+dry-transfer method,dry transfer,Redundant method suffix
+wet transfer,wet transfer,Canonical subtype
+wet-transfer,wet transfer,Hyphenation variant
+wet transferred,wet transfer,Verb form
+mechanical exfoliation,mechanical exfoliation,Canonical term
+Mechanical exfoliated,mechanical exfoliation,Verb form
+mechanically exfoliated,mechanical exfoliation,Verb form
+mechanically exfoliating,mechanical exfoliation,Verb form
+implantation,implantation,Canonical generic term
+implantations,implantation,Plural variant
+implanted,implantation,Verb form
+ion implantation,ion implantation,Canonical subtype
+ion-implanted,ion implantation,Verb form
+patterned through a shadow mask,shadow-mask patterning,Expanded method
+shadow mask,shadow-mask patterning,Expanded method
+baked,baking,Verb form
+cured,curing,Verb form
+heated,heating,Verb form
+quenched,quenching,Verb form
+oxidized,oxidation,Verb form
+grown,growth,Verb form
+growing,growth,Verb form
+grow,growth,Verb form
+electron beam deposition,electron-beam deposition,Orthographic variant
+electron-beam deposition,electron-beam deposition,Canonical term
+excimer-laser,excimer laser,Hyphenation variant
+excimer laser,excimer laser,Canonical term
+HDP CVD,HDP-CVD,Orthographic variant
+HDP-CVD,HDP-CVD,Canonical abbreviation
+ink-jet printing,inkjet printing,Orthographic variant
+inkjet-printing,inkjet printing,Orthographic variant
+inkjet printing,inkjet printing,Canonical term
+Laser annealing,laser annealing,Capitalization variant
+laser annealing,laser annealing,Canonical term
+laser-crystallization,laser crystallization,Hyphenation variant
+laser crystallization,laser crystallization,Canonical term
+Lithography,lithography,Capitalization variant
+Metal-Organic Chemical Vapor Deposition (MOCVD),MOCVD,Expanded abbreviation
+metal-organic chemical vapor deposition (MOCVD),MOCVD,Expanded abbreviation
+postmetal annealing (PMA),post-metal annealing,Orthographic variant
+post-metal annealing (PMA),post-metal annealing,Expanded abbreviation
+postmetal annealing,post-metal annealing,Orthographic variant
+post-metal annealing,post-metal annealing,Canonical term
+radio frequency (RF) sputtering,RF sputtering,Expanded abbreviation
+radio frequency (rf) sputtering,RF sputtering,Capitalization variant
+Rapid thermal annealing,rapid thermal annealing,Capitalization variant
+solid phase crystallization (SPC),SPC,Expanded abbreviation
+Epi,epi,Capitalization variant
+epi,epi,Canonical abbreviation
+Salicidation,salicidation,Capitalization variant
+salicidation,salicidation,Canonical process name
+Solid Phase Epitaxy,solid phase epitaxy,Capitalization variant
+solid phase epitaxy,solid phase epitaxy,Canonical process name
+solid-phase crystallization (SPC),SPC,Hyphenation variant
+UV cured,UV curing,Verb form
+UV-cured,UV curing,Hyphenation variant

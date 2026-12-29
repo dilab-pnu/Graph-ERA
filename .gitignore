@@ -26,3 +26,6 @@ dist/
 *.log
 *.xlsx
 *-index/
+external/
+*.npy
+*.faiss

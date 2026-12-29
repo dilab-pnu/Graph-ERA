@@ -12,6 +12,8 @@ Use the included knowledge graph of monolithic three-dimensional (M3D) integrati
 | Ask a question or run a batch | [Run Graph-ERA](#run-graph-era) | Linux, CUDA, Nemotron and Qwen |
 | Use another knowledge graph | [Custom graphs](#custom-graphs) | JSON, JSONL or graph CSV files |
 | Check the study or extract from PDFs | [Study guide](docs/study.md) | Depends on the task |
+| Build a KG from extracted tables | [KG construction](docs/construction.md) | CPU, builder dependencies |
+| Run GRBench or the five M3D methods | [Benchmark guide](docs/benchmarks.md) | CPU for preparation and checks, GPU for inference |
 
 ## Quick start
 
@@ -122,3 +124,7 @@ python -m unittest discover -s tests
 ```
 
 See the [study guide](docs/study.md) for the tested software versions, benchmark question export, score aggregation and the separate extraction workflow. Weights, publisher PDFs, supplementary workbooks and private investigation logs are not included.
+
+## License
+
+The original Graph-ERA source code, including the research runners and KG builder, is licensed under [Apache License 2.0](LICENSE). You may use, modify and redistribute it under those terms. This grant does not cover data, publication content, model weights, or third-party software. The comparison runners load [Graph-CoT](https://github.com/PeterGriffinJin/Graph-CoT) and [Graph Counselor](https://github.com/gjq100/Graph-Counselor) from separate checkouts. No upstream controller source is bundled. Check the applicable terms before using or distributing those materials.

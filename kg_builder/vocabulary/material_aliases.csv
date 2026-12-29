@@ -1,0 +1,66 @@
+alias,canonical,note
+Al₂O₃,Al2O3,Unicode subscript variant
+aluminum oxide,Al2O3,Unambiguous chemical name
+aluminium oxide,Al2O3,Unambiguous chemical name
+alumina,Al2O3,Common material name
+HfO₂,HfO2,Unicode subscript variant
+hafnium oxide,HfO2,Used for explicitly stoichiometric HfO2 only
+SiO₂,SiO2,Unicode subscript variant
+silicon dioxide,SiO2,Unambiguous chemical name
+silica,SiO2,Common material name
+ZrO₂,ZrO2,Unicode subscript variant
+zirconium dioxide,ZrO2,Unambiguous chemical name
+Y₂O₃,Y2O3,Unicode subscript variant
+yttrium oxide,Y2O3,Unambiguous chemical name
+TiO₂,TiO2,Unicode subscript variant
+MoS₂,MoS2,Unicode subscript variant
+WSe₂,WSe2,Unicode subscript variant
+MoTe₂,MoTe2,Unicode subscript variant
+In₂O₃,In2O3,Unicode subscript variant
+Ta₂O₅,Ta2O5,Unicode subscript variant
+Si₃N₄,Si3N4,Unicode subscript variant
+silicon,Si,Element name
+poly silicon,poly-Si,Orthographic variant
+polysilicon,poly-Si,Orthographic variant
+PolySi,poly-Si,Orthographic variant
+TiN/polysilicon,TiN/poly-Si,Composite orthographic variant
+carbon nanotube,CNT,Unambiguous abbreviation
+carbon nanotubes,CNT,Plural variant
+SWNT,SWCNT,Single-walled carbon nanotube abbreviation
+single-walled carbon nanotube,SWCNT,Expanded abbreviation
+single-walled carbon nanotubes,SWCNT,Plural expanded abbreviation
+hBN,h-BN,Orthographic variant
+hexagonal boron nitride,h-BN,Expanded abbreviation
+aIGZO,a-IGZO,Orthographic variant
+amorphous IGZO,a-IGZO,Expanded abbreviation
+Parylene-C,Parylene C,Orthographic variant
+parylene C,Parylene C,Capitalization variant
+poly(methylmethacrylate),PMMA,Expanded abbreviation
+poly(methyl methacrylate),PMMA,Expanded abbreviation
+spin-on-glass,SOG,Expanded abbreviation
+spin on glass,SOG,Expanded abbreviation
+CuInP₂S₆,CuInP2S6,Unicode subscript variant
+CIPS,CuInP2S6,Common abbreviation for CuInP2S6
+Hf₀.₅Zr₀.₅O₂,Hf0.5Zr0.5O2,Unicode subscript variant
+Hf₀.₂Zr₀.₈O₂,Hf0.2Zr0.8O2,Unicode subscript variant
+Al2OX,Al2Ox,Capitalization variant
+Al2Ox,Al2Ox,Canonical nonstoichiometric formula
+CYTOP,Cytop,Capitalization variant
+Cytop,Cytop,Canonical trade name
+parylene,Parylene,Capitalization variant
+Parylene,Parylene,Canonical generic material
+parylene dix-SR,Parylene diX-SR,Trade-name capitalization variant
+parylene diX-SR,Parylene diX-SR,Canonical trade name
+Poly-Ge,poly-Ge,Capitalization variant
+poly-Ge,poly-Ge,Canonical term
+Poly-Si,poly-Si,Capitalization variant
+High-K,high-k,Capitalization variant
+High-k,high-k,Capitalization variant
+high-K,high-k,Capitalization variant
+high-k,high-k,Canonical generic dielectric class
+Poly,poly,Capitalization variant
+poly,poly,Canonical generic material label
+pV3D3,pV3D3,Canonical polymer abbreviation
+PV3D3,pV3D3,Capitalization variant
+P+ Si,p+ Si,Dopant-type capitalization variant
+p+ Si,p+ Si,Canonical doped-silicon term
