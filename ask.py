@@ -1,82 +1,111 @@
-"""Run one investigation against the M3D literature graph."""
+"""Graph-ERA: run a single investigation or a batch against an indexed snapshot."""
 import argparse
-import json
-import sys
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import closing, nullcontext
 from pathlib import Path
+import json
+import os
+import sys
 
-ROOT = Path(__file__).resolve().parent
-
-
-def arguments():
-    parser = argparse.ArgumentParser(description=__doc__)
-    question = parser.add_mutually_exclusive_group(required=True)
-    question.add_argument("--id", help="Question ID in questions/benchmark.jsonl.")
-    question.add_argument("--question", help="A new question; no reference answer is used.")
-    parser.add_argument("--model", required=True, type=Path, help="Local generation tokenizer/checkpoint.")
-    parser.add_argument("--embedding-model", required=True, type=Path, help="Local Nemotron embedding checkpoint.")
-    parser.add_argument("--served-model", required=True, help="Model name reported by the vLLM server.")
-    parser.add_argument("--url", default="http://127.0.0.1:8000/v1")
-    parser.add_argument("--output", required=True, type=Path, help="New directory for this question.")
-    parser.add_argument("--cache", type=Path, default=Path(".cache/m3d"), help="Embedding cache directory.")
-    parser.add_argument("--trust-remote-code", action="store_true", help="Allow custom generation-tokenizer code from the supplied local checkpoint.")
-    return parser.parse_args()
+import mtp
+from r32.__main__ import server
+from r32.agent import Agent, replay
+from r32.graph import Graph, dump, file_hash, key, require
+from r32.runtime import MODEL, WORKERS, LocalModel, command, save, scrape, verification
+from r32.search import Encoder, Search
 
 
-def select_question(question_id, text):
-    if text is not None:
-        if not text.strip():
-            raise ValueError("Question cannot be blank.")
-        return {"question_id": "custom", "question": text}
-    path = ROOT / "questions" / "benchmark.jsonl"
-    for line in path.read_text(encoding="utf-8-sig").splitlines():
-        item = json.loads(line)
-        if item["question_id"] == question_id:
-            return item
-    raise ValueError(f"{question_id!r} not found in {path.name}.")
+def inputs(args):
+    if args.question is not None:
+        questions = [args.question]
+    else:
+        questions = json.loads(args.questions.read_text(encoding="utf-8-sig"))
+    require(isinstance(questions, list) and questions
+            and all(isinstance(q, str) and q.strip() for q in questions),
+            "Use a non-empty JSON array of question strings, without answers.")
+    return questions
 
 
-def controller_arguments(args, item, settings):
-    flags = {
-        "--model": args.model.resolve(), "--embedding-model": args.embedding_model.resolve(),
-        "--served-model-name": args.served_model, "--vllm-base-url": args.url,
-        "--kg-release": ROOT / "graph", "--output-dir": args.output,
-        "--questions": args.output / "question.jsonl", "--question-id": item["question_id"],
-        "--embedding-cache-dir": args.cache,
-        "--seed": settings["seed"], "--seed-fusion": "normalized_combsum",
-        "--seed-retrieval-backend": "dense_embedding", "--embedding-device": "cpu",
-        "--embedding-batch-size": 1, "--embedding-max-length": 512,
-        "--max-controller-steps": settings["max_controller_actions"],
-        "--max-seed-nodes": settings["max_seed_nodes"], "--candidate-display-limit": settings["candidate_page_size"],
-        "--path-batch-limit": settings["path_page_size"], "--controller-state-token-budget": settings["controller_state_token_budget"],
-        "--request-timeout": 1800,
-    }
-    for stage in ("planner", "controller", "answer", "verifier"):
-        flags[f"--{stage}-max-new-tokens"] = settings["output_tokens_per_call"]
-    result = [part for key, value in flags.items() for part in (key, str(value))]
-    return result + ["--log-llm-calls"] + (["--trust-remote-code"] if args.trust_remote_code else [])
+def investigate(number, question, graph, search, url, model, output, instruction):
+    prefix = f"{number:04d}"
+    path = output / (prefix + ".jsonl")
+    with closing(Graph(graph.path)) as private:
+        require(private.version == graph.version, "Graph changed during the run.")
+        client = LocalModel(url, model, seed=17, high=True)
+        result = Agent(question, private, search, client, path,
+                       output_instruction=instruction).run()
+        save(output / (prefix + ".json"), result)
+        require(dump(replay(path, private, search)) == dump(result), "Journal replay mismatch.")
+    print(prefix, result["status"], result.get("resolution", ""), result.get("reason", ""),
+          flush=True)
+    return result["status"]
+
+
+def run(args):
+    questions = inputs(args)
+    require(1 <= args.workers <= WORKERS, "Choose between 1 and 6 workers.")
+    require(args.checkpoint, "Set EMBEDDING_CHECKPOINT or pass --checkpoint.")
+    require(not args.output.exists(), "Use a new --output directory.")
+    local = args.weights is not None
+    url = f"http://127.0.0.1:{args.port}"
+    model = MODEL if local else args.served_model
+    if not local:
+        LocalModel(url + "/v1", model, seed=17, high=True)
+    cmd = mtp.enable(command(args.weights, args.port)) if local else None
+    if local:
+        require(args.weights.is_dir(), "Expected a local Qwen model directory.")
+    with closing(Graph(args.db)) as graph:
+        search = Search(graph, Encoder(args.checkpoint), args.index)
+        out = args.output
+        out.mkdir(parents=True, exist_ok=False)
+        save(out / "manifest.json", dict(
+            graph=graph.version, index=search.digest, model=model, server=cmd,
+            workers=args.workers, seed=17, temperature=0, reasoning="high",
+            questions=key(questions), output_instruction=args.output_instruction,
+            sources={p.name: file_hash(p) for p in Path(__file__).with_name("r32").glob("*.py")},
+        ))
+        def one(pair):
+            return investigate(*pair, graph, search, url + "/v1", model,
+                               out, args.output_instruction)
+
+        with server(cmd, url, out) if local else nullcontext():
+            if local:
+                start = mtp.counters(scrape(url))
+                verification(url, model, out, graph.path, search)
+                stats = mtp.counters(scrape(url)) - start
+                save(out / "mtp_probe.json", dict(stats))
+                mtp.validate(stats, True)
+            with ThreadPoolExecutor(max_workers=args.workers) as pool:
+                states = list(pool.map(one, enumerate(questions, start=1)))
+        save(out / "summary.json", dict(statuses=states))
+        if len(states) == 1:
+            print(json.loads((out / "0001.json").read_bytes())["answer"])
+        return int("interrupted" in states)
 
 
 def main():
-    args = arguments()
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--db", type=Path, required=True)
+    cli.add_argument("--index", type=Path, required=True)
+    cli.add_argument("--checkpoint", default=os.getenv("EMBEDDING_CHECKPOINT"))
+    cli.add_argument("--output", type=Path, required=True)
+    cli.add_argument("--workers", type=int, default=WORKERS)
+    cli.add_argument("--port", default=8000, type=int)
+    cli.add_argument("--output-instruction", help="Optional answer-only formatting instruction")
+    prompt = cli.add_mutually_exclusive_group(required=True)
+    prompt.add_argument("--question")
+    prompt.add_argument("--questions", type=Path)
+    backend = cli.add_mutually_exclusive_group(required=True)
+    backend.add_argument("--weights", type=Path, help="Start and verify the Qwen vLLM + MTP server")
+    backend.add_argument("--served-model", help="Use an existing loopback vLLM server instead")
+    args = cli.parse_args()
+    if args.weights and sys.platform != "linux":
+        cli.error("Managed vLLM requires Linux. Use --served-model for an existing server.")
     try:
-        item = select_question(args.id, args.question)
-    except ValueError as exc:
-        raise SystemExit(str(exc)) from exc
-    for path in (args.model, args.embedding_model):
-        if not path.is_dir():
-            raise SystemExit(f"Local checkpoint directory not found: {path}")
-    graph_code = ROOT / "graphrag"
-    settings = json.loads((graph_code / "settings.json").read_text(encoding="utf-8"))
-    sys.path.insert(0, str(graph_code))
-    from budget_client import limited_client_class
-    import run_m3d_agentic_graphrag as controller
-
-    args.output.mkdir(parents=True, exist_ok=False)
-    (args.output / "question.jsonl").write_text(json.dumps(item, ensure_ascii=False) + "\n", encoding="utf-8")
-    controller.VLLMClient = limited_client_class(controller.VLLMClient, settings)
-    sys.argv = [controller.__file__, *controller_arguments(args, item, settings)]
-    controller.main()
+        return run(args)
+    except (OSError, ValueError, RuntimeError) as error:
+        cli.error(str(error))
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

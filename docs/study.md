@@ -1,0 +1,96 @@
+# Running the r32 study code
+
+The [quick start](../README.md#quick-start) builds a usable M3D database without a GPU. The following instructions cover the study's local inference setup and the optional data utilities. The extraction pipeline is independent of the graph QA pipeline.
+
+## GPU environment
+
+Use a Linux x86-64 environment with CUDA, a compatible NVIDIA driver and hardware supporting BF16 and the NVFP4 generator. The reference run used one GPU with both models resident. The encoder runs in the Graph-ERA process; vLLM serves the generator in a separate process. A GPU that fits the model weights alone may not fit both models and the context cache.
+
+The following are **reference environment versions**, not minimum requirements for all GPUs:
+
+| Component | Study configuration |
+| --- | --- |
+| Python | 3.11.15 |
+| PyTorch / Transformers | 2.14.0 / 5.27.1 |
+| vLLM | `0.36.0rc1.dev388+g32a658c4e` |
+| FlashInfer Python | 0.7.7 |
+| NumPy / jsonschema | 2.3.5 / 4.26.0 |
+| Generator | `nvidia/Qwen4-35B-A3B-NVFP4`, revision `00b1f612ea8c24739c2fc38d010d92ce54349e22` |
+| Encoder | `nvidia/Nemotron-3-Embed-8B`, BF16, revision `d1f2f25730bbd775b99b29185134bc86653bf2d1` |
+
+From the repository root, activate a GPU environment with compatible PyTorch and vLLM. On a matching Linux system, this is the wheel recorded in the study environment; skip the first command if your site already provides the build.
+
+```bash
+python -m pip install 'https://wheels.vllm.ai/32a658c4edc16052baf21a3df22c5d34be56ce64/vllm-0.36.0rc1.dev388%2Bg32a658c4e-cp311-abi3-manylinux_2_28_x86_64.whl'
+python -m pip install -e ".[encoder]"
+python -m pip check
+vllm --version
+graph-era --help
+```
+
+Download the checkpoints under their respective model terms, or use equivalent local paths provided by your institution. The following uses the Hugging Face CLI. The model directories are not part of the Git repository.
+
+```bash
+hf download nvidia/Nemotron-3-Embed-8B \
+  --revision d1f2f25730bbd775b99b29185134bc86653bf2d1 --local-dir weights/nemotron
+hf download nvidia/Qwen4-35B-A3B-NVFP4 \
+  --revision 00b1f612ea8c24739c2fc38d010d92ce54349e22 --local-dir weights/qwen
+```
+
+The [encoder](../r32/nemotron_embedding.py) checks its configuration, tokenizer, shard index and all four BF16 shards by SHA-256. It uses separate query and passage prefixes, a 512-token limit, mean pooling and L2 normalization. The [index](../r32/search.py) checks the encoder preprocessing hash, graph version, database and vector files. It never substitutes another encoder.
+
+Continue with [Run Graph-ERA](../README.md#run-graph-era). Use the `graph-era` command or `python ask.py` for the MTP profile. The lower-level `python -m r32 run` is not the study's MTP launcher.
+
+## Serving and troubleshooting
+
+[Managed serving](../ask.py) binds to `127.0.0.1`. Its [vLLM profile](../r32/runtime.py) uses high reasoning, temperature 0, initial seed 17, a 262,144-token context, GPU memory utilization 0.73 and six sequences. [MTP](../mtp.py) proposes one token. The full-decode CUDA graph capture sizes cover the draft and verification batches.
+
+- **Before a question starts:** the launcher sends six independent probes and checks retrieval, concurrent CUDA graph decoding and accepted MTP tokens. Check `vllm.log`, `parallel_probe.json` and `mtp_probe.json` in the run directory if available. A failed check is not a completed investigation.
+- **Port in use:** choose an unused port with `--port`. To use an existing server instead, pass `--served-model` and its port. It must support the OpenAI-style streaming chat endpoint, strict JSON schema output, usage reporting and high reasoning. External serving does not verify that the study configuration is active.
+- **Index mismatch or incomplete build:** retain the old files. Rebuild from the intended graph and checkpoint in new paths. Do not edit `ready.json` or disable the checks.
+- **Comparing runs:** retain the manifest and journal with the answer. Hardware, model revisions, scheduling and serving software can change generation even at temperature zero.
+
+## Graph provenance
+
+The supplied [nodes](../graph/nodes.csv), [directed edges](../graph/relationships.csv) and [node origins](../graph/provenance/node_origins.csv) describe 393 publications. The [CSV importer](../r32/importers.py) strips whitespace around semicolon-separated paper IDs, drops empty IDs and deduplicates them. For each edge, the importer takes the intersection of its endpoints' source sets. These are graph provenance links, not independent verification against the PDFs.
+
+With `python -m r32 build graph m3d.sqlite --profile m3d`, the expected logical snapshot version is:
+
+```text
+42d9551ed6c9a6cea1ba6e628f84389e561554bc40d05cebdee979cf9d5d294b
+```
+
+Use fresh database and index paths when upgrading from earlier versions. The [tests](../tests/test_transfer.py) check padded paper IDs, overlapping source sets, graph counts and edge provenance. [Source checksums](../tests/source-hashes.json) pin the study implementation.
+
+## Questions and scores
+
+Use the matching **Supplementary Data 1** workbook separately. Set `SD1` to its path. No workbook is needed for the examples or for your own questions.
+
+```bash
+python -m pip install -e ".[study]"
+export SD1="/path/to/Supplementary_Data_1.xlsx"
+mkdir -p outputs
+python examples/export_questions.py "$SD1" outputs/m3d-questions.json
+python examples/export_questions.py "$SD1" outputs/research-questions.json --research
+python examples/summarize.py "$SD1"
+```
+
+The [exporter](../examples/export_questions.py) writes only question strings, in workbook order: 200 M3D questions or 20 open-ended research questions. Run numbers are one-based positions in those files, not publication IDs. Do not pass the workbook or reference answers to the agent. For example, after building the M3D index:
+
+```bash
+graph-era --db m3d.sqlite --index m3d-index --weights "$GENERATION_CHECKPOINT" \
+  --questions outputs/m3d-questions.json --output outputs/m3d-run
+```
+
+The [summary script](../examples/summarize.py) aggregates **existing scores**, including missing responses in the denominator. It reports M3D accuracy by type and overall, and exact match and bootstrap ROUGE-L F1 for the 140 materials science questions in GRBench. It does not grade new answers. The 20 research questions are separate from these accuracy totals. GRBench uses a different corpus; the corpus, baseline implementations and benchmark execution tools are not bundled here.
+
+## PDF extraction
+
+The [multi-agent extractor](../extraction/m3d_extractor/pipeline/batch_runner.py) and [50-paper predictions](../predictions/extraction_50/) are separate from r32 inference. To process new papers, use a separate environment with Java 11+, compatible PyTorch and torchvision, and access to the DocLayout-YOLO-DocStructBench checkpoint used by the [PDF parser](../extraction/m3d_extractor/parsing/pdf_parser.py). Start a local multimodal vLLM server serving Gemma 4 31B IT (4-bit) with context length 65536 and alias `m3d-gemma` on port 8000.
+
+```bash
+python -m pip install -r requirements.txt
+python extract.py --pdf-dir inputs --output outputs/extraction --served-model m3d-gemma
+```
+
+Put PDFs named `paper_001.pdf`, `paper_002.pdf`, etc. in `inputs/` before running the extractor. It writes records to a new directory and does not modify the supplied graph. The full corpus assembly pipeline is not included.

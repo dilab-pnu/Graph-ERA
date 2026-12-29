@@ -1,88 +1,108 @@
-# Multi-Agent GraphRAG
+# Graph-ERA
 
-This repository contains the multi-agent extractor evaluated on 50 papers and the Agentic GraphRAG system evaluated on 40 questions about monolithic three-dimensional (M3D) semiconductor integration. The extractor links fabrication steps to individual layers and measurements to the devices or circuits tested. Agentic GraphRAG uses the evidence retrieved at each step to guide the next search.
+**Graph exploration and record-level assessment** is an agentic GraphRAG system for answering research questions over a knowledge graph. This repository contains the r32 controller, a graph of monolithic three-dimensional (M3D) integration from 393 publications, and a separate multi-agent PDF extractor.
 
-## Code and data
+Graph-ERA starts with the question, searches the graph and decides what to inspect next. It can follow a relationship, revise a search, compare values or stop. It tracks which records support or contradict each requirement. The same language model then answers in a fresh context using the evidence, without the investigator's draft or verdict.
 
-| Component | Files | Paper figure |
+| Goal | Start here | Requirements |
 | --- | --- | --- |
-| Multi-agent extraction | [Workflow](extraction/m3d_extractor/pipeline/batch_runner.py) and [agents and prompts](extraction/m3d_extractor/agents/) | Fig. 3 |
-| Extraction results for 50 papers | [Multi-agent predictions](predictions/extraction_50/final_multi_agent/) and [text-only single-pass predictions](predictions/extraction_50/text_only_single_pass/) | Fig. 3 |
-| M3D knowledge graph | [Nodes](graph/nodes.csv), [relationships](graph/relationships.csv), [source papers by node](graph/provenance/node_origins.csv) and [schema](graph/schema_model_core.json) | Fig. 4 |
-| Agentic GraphRAG | [Controller](graphrag/run_m3d_agentic_graphrag.py), [graph search and traversal](graphrag/m3d_agentic_graph.py) and [40 benchmark questions](questions/benchmark.jsonl) | Figs. 5 and 6a |
+| Inspect the graph and its sources | [Quick start](#quick-start) | Python, no GPU |
+| Ask a question or run a batch | [Run Graph-ERA](#run-graph-era) | Linux, CUDA, Nemotron and Qwen |
+| Use another knowledge graph | [Custom graphs](#custom-graphs) | JSON, JSONL or graph CSV files |
+| Check the study or extract from PDFs | [Study guide](docs/study.md) | Depends on the task |
 
-**Supplementary Data 1** contains the answers and scores for the 40 questions and the separate planning case. **Supplementary Data 2** contains the expert reference records and field-level extraction scores for the 50 papers.
+## Quick start
 
-<details>
-<summary>Comparing extraction predictions with the reference records</summary>
-
-Filter each CSV and its corresponding worksheet by `paper_id`, then match the device, layer or circuit within that paper. For example, compare `paper_001` in each method's `transistor_process.csv` with the same paper in the `transistor_process` worksheet. Row numbers and model-generated labels need not match.
-
-The worksheet names match the CSV filenames except that `metadata.csv` and `paper_stack.csv` share the `paper_stack` worksheet. The CSVs retain duplicate rows and omit papers for which a method returned no records in that table. The `Extraction scores` worksheet reports manual field-level counts, not exact row matches.
-
-</details>
-
-## Running the code
-
-You can [query the graph](ask.py) directly without processing any PDFs. The graph contains 14,956 nodes and 24,556 relationships from 393 publications. [Extracting records from new papers](extract.py) does not modify it.
-
-### Setup
-
-Use Python 3.10 or later and install the [client dependencies](requirements.txt) with a compatible PyTorch and torchvision build:
+Use Python 3.10 or newer with SQLite FTS5. Run the commands from the repository root. No weights, PDFs or API keys are needed for this example.
 
 ```bash
-python -m pip install -r requirements.txt
+git clone https://github.com/dilab-pnu/multi-agent-graphrag.git
+cd multi-agent-graphrag
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e .
+python -m r32 build graph m3d.sqlite --profile m3d
+python -X utf8 examples/inspect_node.py m3d.sqlite n:Stack:m3d-0001:55d7774d
 ```
 
-Set `GENERATION_CHECKPOINT` to the local model directory. We used Gemma 4 31B IT (4-bit) for extraction and question answering. For graph queries, also set `EMBEDDING_CHECKPOINT` to a local copy of `nvidia/Nemotron-3-Embed-8B`.
+On Windows PowerShell, activate with `.\.venv\Scripts\Activate.ps1` instead of `source`.
 
-Start vLLM in a separate environment. The example below uses the graph context length. For PDF extraction, set `--max-model-len` to `65536`.
+The last command lists the paper reporting the stack, four transistors and seven circuits. Each line gives the direction, relation, neighboring node, edge ID and source IDs. Try the same command with any of the printed `n:` references. This reads real records, **not** an LLM-generated answer.
+
+The [M3D snapshot](graph/) has 14,956 nodes and 24,556 edges. Its version starts with `42d9551ed6c9`. If upgrading from an earlier snapshot, [rebuild the database and index](docs/study.md#graph-provenance) in new paths.
+
+## Run Graph-ERA
+
+First [prepare the GPU environment and local checkpoints](docs/study.md#gpu-environment). The managed runner starts its own vLLM server on loopback with multi-token prediction (MTP). It needs an unused port and enough GPU memory for the encoder, generator and context cache. Do not install the PDF extraction stack for graph queries.
 
 ```bash
-python -m vllm.entrypoints.openai.api_server \
-  --model "$GENERATION_CHECKPOINT" --served-model-name m3d-gemma \
-  --host 127.0.0.1 --port 8000 --dtype bfloat16 --max-model-len 262144
+# Set these to the actual local directories, not model IDs.
+export EMBEDDING_CHECKPOINT="$PWD/weights/nemotron"
+export GENERATION_CHECKPOINT="$PWD/weights/qwen"
+
+# Build once, using the database from Quick start.
+python -m r32 index m3d.sqlite m3d-index --checkpoint "$EMBEDDING_CHECKPOINT"
+
+# Use a new output directory for each run.
+graph-era --db m3d.sqlite --index m3d-index --weights "$GENERATION_CHECKPOINT" \
+  --question "Which channel materials and polarities were reported for the transistors in DOI 10.1002/adfm.202305379?" \
+  --output outputs/devices
 ```
 
-### Query the graph
+For a batch, replace `--question "..."` with `--questions path/to/questions.json`. Supply a nonempty JSON array of strings, [one prompt per entry](examples/questions.json). Use `--workers 1` to `--workers 6` for independent questions. Each investigation runs sequentially. Reuse the database and index for later runs; do not reuse an output directory.
 
-Run one question at a time, using a new output directory for each run:
+For an existing compatible vLLM server, replace `--weights "$GENERATION_CHECKPOINT"` with `--served-model YOUR_ALIAS --port 8000`. This still needs the local CUDA encoder and skips managed startup checks. See [server requirements and troubleshooting](docs/study.md#serving-and-troubleshooting).
+
+### Read the result
+
+| File in `outputs/devices/` | Contents |
+| --- | --- |
+| `0001.json` | Answer, status, coverage and source records for the first question |
+| `0001.jsonl` | Ordered investigation events, evidence choices and final decision |
+| `manifest.json` | Snapshot, index, model, run settings and code digests |
+| `summary.json` | Statuses in input order after the batch finishes |
+
+`answered` can include a partial answer. Check `resolution`, `coverage` and `sources` before using a result. `unresolved` indicates that no answer was returned; for `interrupted`, inspect `reason`. Journals can contain sensitive questions and evidence.
+
+To replay the evidence trail without generating another answer, use the same database, index and GPU encoder:
 
 ```bash
-python ask.py --id L1-10 --served-model m3d-gemma \
-  --model "$GENERATION_CHECKPOINT" --embedding-model "$EMBEDDING_CHECKPOINT" \
-  --output outputs/L1-10
+python -m r32 replay m3d.sqlite m3d-index outputs/devices/0001.jsonl \
+  --checkpoint "$EMBEDDING_CHECKPOINT"
 ```
 
-For a new question, replace `--id L1-10` with `--question "Your question here"`.
+Replay checks consistency, not scientific correctness. Verify claims and proposed experiments against the original publications.
 
-The answer and supporting evidence are in `responses.jsonl`. The first run builds an embedding cache under `.cache/m3d/`.
+## Custom graphs
 
-### Extract records from PDFs
-
-PDF processing requires Java 11 or later and the `juliozhao/DocLayout-YOLO-DocStructBench` checkpoint, cached locally or downloaded on first use. Place files named `paper_001.pdf`, `paper_002.pdf`, etc. in `inputs/`.
+Start with [a small synthetic graph](examples/coatings.json). Inspection shows why deposition at 90 degrees Celsius and annealing at 210 degrees Celsius are different records for the same film.
 
 ```bash
-python extract.py --pdf-dir inputs --output outputs/extraction --served-model m3d-gemma
+python -m r32 build examples/coatings.json coatings.sqlite
+python examples/inspect_node.py coatings.sqlite n:film
 ```
 
-The extractor writes per-paper tables to `outputs/extraction/csv/`.
+Give nodes stable string IDs, types, labels and structured properties. Edges reference node IDs through `from` and `to` and carry a `relation`. Include `sources` on both nodes and edges when available. Label units explicitly. For JSONL, put nodes before edges and set `kind` to `node` or `edge`. See [import formats](r32/importers.py) and the optional [M3D unit dictionary](profiles/m3d.py). Omit `--profile m3d` for unrelated data.
 
-<details>
-<summary>Study settings</summary>
-
-- **Extraction.** The extractor allows up to 16,384 output tokens per call. The backbone comparison reused parsed papers across models. For Mistral Small 3.2, add `--omit-thinking-option`.
-- **Graph queries.** The [controller settings](graphrag/settings.json) allow up to 40 actions per question.
-- **Inference.** The extraction environment used vLLM 0.23.0, PyTorch 2.11.0 and transformers 5.8.0.dev0. Graph queries use the server's `/tokenize` endpoint and the same generation checkpoint for local tokenization. Changes to checkpoints, serving software or embeddings can affect rankings and answers. Local logs contain prompts and responses.
-
-</details>
-
-## Offline checks
+With the GPU setup above, build a separate index and ask both sample questions:
 
 ```bash
-python -m unittest discover -s tests -v
+python -m r32 index coatings.sqlite coatings-index --checkpoint "$EMBEDDING_CHECKPOINT"
+graph-era --db coatings.sqlite --index coatings-index --weights "$GENERATION_CHECKPOINT" \
+  --questions examples/questions.json --workers 2 --output outputs/coatings
 ```
 
-The [tests](tests/test_release.py) check file hashes, graph traversal, question selection, extraction logic and token limits without running model inference.
+## Implementation and tests
 
-This release provides the graph, not the separate workflow used to build it from 393 papers. The experimental planning implementation (Fig. 6b), source PDFs, model weights, baseline implementations and plotting scripts are not included.
+- [Controller](r32/agent.py) and [tool definitions](r32/dialogue.py): question decomposition, retrieval and action selection.
+- [Search](r32/search.py) and [notebook](r32/notebook.py): exact, lexical and dense retrieval, graph observations and stalled-branch recovery.
+- [Evidence packet](r32/synthesis.py) and [final reader](r32/terminal.py): requirement-level evidence, missing information and answer generation.
+
+Run the offline tests, including scripted agent decisions, journal replay, graph provenance and extractor checks:
+
+```bash
+python -m pip install -e ".[test]"
+python -m unittest discover -s tests
+```
+
+See the [study guide](docs/study.md) for the tested software versions, benchmark question export, score aggregation and the separate extraction workflow. Weights, publisher PDFs, supplementary workbooks and private investigation logs are not included.

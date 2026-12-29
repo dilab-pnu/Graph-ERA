@@ -17,3 +17,12 @@ weights/
 raw_responses/
 llm_calls.jsonl
 budget_events.jsonl
+*.sqlite*
+*.egg-info/
+build/
+dist/
+*.f32
+*.ids
+*.log
+*.xlsx
+*-index/

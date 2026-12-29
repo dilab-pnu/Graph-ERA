@@ -5,6 +5,7 @@ PyMuPDF
 doclayout-yolo
 huggingface-hub
 numpy
+jsonschema>=4.18
 torch
 torchvision
 transformers>=5

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-era"
+version = "0.32.0"
+description = "Graph exploration and record-level assessment"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "jsonschema>=4.18"]
+
+[project.optional-dependencies]
+encoder = ["torch>=2.5", "transformers>=5", "safetensors"]
+test = ["opendataloader-pdf==2.4.3"]
+study = ["openpyxl>=3.1"]
+
+[project.urls]
+Repository = "https://github.com/dilab-pnu/multi-agent-graphrag"
+
+[project.scripts]
+graph-era = "ask:main"
+
+[tool.setuptools]
+packages = ["r32", "profiles"]
+py-modules = ["ask", "mtp"]

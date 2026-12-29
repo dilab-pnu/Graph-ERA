@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    {"id":"wafer", "type":"Specimen", "label":"Test wafer", "sources":["trial-1"]},
+    {"id":"film", "type":"Coating", "label":"Silica film", "props":{"thickness_nm":35}, "sources":["trial-1"]},
+    {"id":"run", "type":"Process", "label":"Deposition", "props":{"temperature_C":90}, "sources":["trial-1"]},
+    {"id":"post", "type":"Process", "label":"Annealing", "props":{"temperature_C":210}, "sources":["trial-1"]}
+  ],
+  "edges": [
+    {"id":"a","from":"wafer","relation":"HAS_COATING","to":"film","sources":["trial-1"]},
+    {"id":"b","from":"run","relation":"APPLIED_TO","to":"film","sources":["trial-1"]},
+    {"id":"c","from":"post","relation":"APPLIED_TO","to":"film","sources":["trial-1"]}
+  ]
+}
