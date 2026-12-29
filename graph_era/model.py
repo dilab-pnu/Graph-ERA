@@ -86,7 +86,7 @@ class LocalModel:
                     )
             self.trace.append(record)
             self.notify("attempt", dict(record))
-            if os.getenv("DESIGNRAG_PROGRESS") == "1":
+            if os.getenv("GRAPH_ERA_PROGRESS") == "1":
                 print(f"[{len(self.trace)}] {role}, attempt {attempt+1}", flush=True)
             request = urllib.request.Request(
                 self.url,

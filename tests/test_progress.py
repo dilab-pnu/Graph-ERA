@@ -3,13 +3,13 @@
 from jsonschema import Draft202012Validator, ValidationError
 from test_agent import Hits, Script, finish, plan, direct
 from test_graph import Fixture
-from r32.agent import Agent, replay
-from r32.dialogue import decision
-from r32.journal import read
-from r32.synthesis import EvidencePacket
-from r32.notebook import Notebook
-from r32.values import quantity, margin
-from profiles.m3d import dictionary
+from graph_era.agent import GraphERA, replay
+from graph_era.dialogue import decision
+from graph_era.journal import read
+from graph_era.synthesis import EvidencePacket
+from graph_era.notebook import Notebook
+from graph_era.values import quantity, margin
+from graph_era.profiles.m3d import dictionary
 from types import SimpleNamespace
 
 
@@ -18,7 +18,7 @@ class Progress(Fixture):
         book = Notebook(self.ev)
         def attempt(label):
             a = dict(tool="find", label=label, kind="node", type="")
-            from r32.agent import observe
+            from graph_era.agent import observe
             return book.update(a, book.observe(a, observe))
         self.assertEqual([attempt(x) for x in ("one", "two", "three")], ["continue"] * 3)
         self.assertEqual(attempt("one"), "reassess")
@@ -33,7 +33,7 @@ class Progress(Fixture):
         hits.refs = ["n:x"]
         log = self.root / "run.jsonl"
         model = Script(script)
-        agent = Agent("What is the flow?", self.g, hits, model, log, page=1,
+        agent = GraphERA("What is the flow?", self.g, hits, model, log, page=1,
                       output_instruction="Requested values only.")
         answer = agent.run()
         self.assertEqual(answer, replay(log, self.g, hits))

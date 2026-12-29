@@ -4,8 +4,8 @@ import io
 import json
 from unittest import TestCase
 from unittest.mock import patch
-from r32.generation import read_stream, RepeatedOutput
-from r32.model import LocalModel, choice, schema
+from graph_era.generation import read_stream, RepeatedOutput
+from graph_era.model import LocalModel, choice, schema
 
 
 def events(body, step, field="content"):

@@ -1,6 +1,6 @@
 """Exercise generic data bindings independently of any graph schema."""
 import unittest
-from r32.terminal import render, fields, terminal, prose
+from graph_era.terminal import render, fields, terminal, prose
 
 
 class Terminal(unittest.TestCase):

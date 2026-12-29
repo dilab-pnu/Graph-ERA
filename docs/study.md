@@ -1,4 +1,4 @@
-# Running the r32 study code
+# Graph-ERA study guide
 
 The [quick start](../README.md#quick-start) builds a usable M3D database without a GPU. The following instructions cover the study's local inference setup and the optional data utilities. The extraction pipeline is independent of the graph QA pipeline.
 
@@ -37,13 +37,13 @@ hf download nvidia/Qwen4-35B-A3B-NVFP4 \
   --revision 00b1f612ea8c24739c2fc38d010d92ce54349e22 --local-dir weights/qwen
 ```
 
-The [encoder](../r32/nemotron_embedding.py) checks its configuration, tokenizer, shard index and all four BF16 shards by SHA-256. It uses separate query and passage prefixes, a 512-token limit, mean pooling and L2 normalization. The [index](../r32/search.py) checks the encoder preprocessing hash, graph version, database and vector files. It never substitutes another encoder.
+The [encoder](../graph_era/nemotron_embedding.py) checks its configuration, tokenizer, shard index and all four BF16 shards by SHA-256. It uses separate query and passage prefixes, a 512-token limit, mean pooling and L2 normalization. The [index](../graph_era/search.py) checks the encoder preprocessing hash, graph version, database and vector files. It never substitutes another encoder.
 
-Continue with [Run Graph-ERA](../README.md#run-graph-era). Use the `graph-era` command or `python ask.py` for the MTP profile. The lower-level `python -m r32 run` is not the study's MTP launcher.
+Continue with [Run Graph-ERA](../README.md#run-graph-era). The `graph-era ask` command starts the managed MTP profile when given `--weights`. Set `GRAPH_ERA_PROGRESS=1` for per-call progress.
 
 ## Serving and troubleshooting
 
-[Managed serving](../ask.py) binds to `127.0.0.1`. Its [vLLM profile](../r32/runtime.py) uses high reasoning, temperature 0, initial seed 17, a 262,144-token context, GPU memory utilization 0.73 and six sequences. [MTP](../mtp.py) proposes one token. The full-decode CUDA graph capture sizes cover the draft and verification batches.
+[Managed serving](../graph_era/ask.py) binds to `127.0.0.1`. Its [vLLM profile](../graph_era/runtime.py) uses high reasoning, temperature 0, initial seed 17, a 262,144-token context, GPU memory utilization 0.73 and six sequences. [MTP](../graph_era/mtp.py) proposes one token. The full-decode CUDA graph capture sizes cover the draft and verification batches.
 
 - **Before a question starts:** the launcher sends six independent probes and checks retrieval, concurrent CUDA graph decoding and accepted MTP tokens. Check `vllm.log`, `parallel_probe.json` and `mtp_probe.json` in the run directory if available. A failed check is not a completed investigation.
 - **Port in use:** choose an unused port with `--port`. To use an existing server instead, pass `--served-model` and its port. It must support the OpenAI-style streaming chat endpoint, strict JSON schema output, usage reporting and high reasoning. External serving does not verify that the study configuration is active.
@@ -52,15 +52,15 @@ Continue with [Run Graph-ERA](../README.md#run-graph-era). Use the `graph-era` c
 
 ## Graph provenance
 
-The supplied [nodes](../graph/nodes.csv), [directed edges](../graph/relationships.csv) and [node origins](../graph/provenance/node_origins.csv) describe 393 publications. The [CSV importer](../r32/importers.py) strips whitespace around semicolon-separated paper IDs, drops empty IDs and deduplicates them. For each edge, the importer takes the intersection of its endpoints' source sets. These are graph provenance links, not independent verification against the PDFs.
+The supplied [nodes](../graph/nodes.csv), [directed edges](../graph/relationships.csv) and [node origins](../graph/provenance/node_origins.csv) describe 393 publications. The [CSV importer](../graph_era/importers.py) strips whitespace around semicolon-separated paper IDs, drops empty IDs and deduplicates them. For each edge, the importer takes the intersection of its endpoints' source sets. These are graph provenance links, not independent verification against the PDFs.
 
-With `python -m r32 build graph m3d.sqlite --profile m3d`, the expected logical snapshot version is:
+With `graph-era build graph m3d.sqlite --profile m3d`, the expected logical snapshot version is:
 
 ```text
 42d9551ed6c9a6cea1ba6e628f84389e561554bc40d05cebdee979cf9d5d294b
 ```
 
-Use fresh database and index paths when upgrading from earlier versions. The [tests](../tests/test_transfer.py) check padded paper IDs, overlapping source sets, graph counts and edge provenance. [Source checksums](../tests/source-hashes.json) pin the study implementation.
+Give each graph and its index separate paths. The [tests](../tests/test_transfer.py) check padded paper IDs, overlapping source sets, graph counts and edge provenance. [Source checksums](../tests/source-hashes.json) pin the study implementation.
 
 ## Questions and scores
 
@@ -78,7 +78,7 @@ python examples/summarize.py "$SD1"
 The [exporter](../examples/export_questions.py) writes only question strings, in workbook order: 200 M3D questions or 20 open-ended research questions. Run numbers are one-based positions in those files, not publication IDs. Do not pass the workbook or reference answers to the agent. For example, after building the M3D index:
 
 ```bash
-graph-era --db m3d.sqlite --index m3d-index --weights "$GENERATION_CHECKPOINT" \
+graph-era ask --db m3d.sqlite --index m3d-index --weights "$GRAPH_ERA_GENERATOR" \
   --questions outputs/m3d-questions.json --output outputs/m3d-run
 ```
 
@@ -86,7 +86,7 @@ The [summary script](../examples/summarize.py) aggregates **existing scores**, i
 
 ## PDF extraction
 
-The [multi-agent extractor](../extraction/m3d_extractor/pipeline/batch_runner.py) and [50-paper predictions](../predictions/extraction_50/) are separate from r32 inference. To process new papers, use a separate environment with Java 11+, compatible PyTorch and torchvision, and access to the DocLayout-YOLO-DocStructBench checkpoint used by the [PDF parser](../extraction/m3d_extractor/parsing/pdf_parser.py). Start a local multimodal vLLM server serving Gemma 4 31B IT (4-bit) with context length 65536 and alias `m3d-gemma` on port 8000.
+The [multi-agent extractor](../extraction/m3d_extractor/pipeline/batch_runner.py) and [50-paper predictions](../predictions/extraction_50/) are separate from Graph-ERA inference. To process new papers, use a separate environment with Java 11+, compatible PyTorch and torchvision, and access to the DocLayout-YOLO-DocStructBench checkpoint used by the [PDF parser](../extraction/m3d_extractor/parsing/pdf_parser.py). Start a local multimodal vLLM server serving Gemma 4 31B IT (4-bit) with context length 65536 and alias `m3d-gemma` on port 8000.
 
 ```bash
 python -m pip install -r requirements.txt

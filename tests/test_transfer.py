@@ -1,8 +1,8 @@
 from pathlib import Path
-from r32.evidence import Evidence
-from r32.path import shortest
-from r32.values import arithmetic, quantity
-from r32.importers import records
+from graph_era.evidence import Evidence
+from graph_era.path import shortest
+from graph_era.values import arithmetic, quantity
+from graph_era.importers import records
 from test_graph import Fixture, node, edge, sample, META
 
 
@@ -116,7 +116,7 @@ class Transfer(Fixture):
 
     def test_released_graph(self):
         folder = Path(__file__).resolve().parents[1] / "graph"
-        from profiles.m3d import dictionary
+        from graph_era.profiles.m3d import dictionary
         g = self.make("release", records(folder), dictionary=dictionary())
         self.assertEqual(g.version, "42d9551ed6c9a6cea1ba6e628f84389e561554bc40d05cebdee979cf9d5d294b")
         self.assertFalse(g.db.execute("SELECT 1 FROM origins WHERE origin != trim(origin)").fetchone())

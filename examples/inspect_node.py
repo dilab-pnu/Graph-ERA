@@ -3,7 +3,7 @@ import argparse
 from contextlib import closing
 from pathlib import Path
 
-from r32.graph import Graph, dump
+from graph_era.graph import Graph, dump
 
 
 def describe(graph, ref):
@@ -30,7 +30,7 @@ if __name__ == "__main__":
     parser.add_argument("ref", help="Node reference, including the n: prefix")
     args = parser.parse_args()
     if not args.db.is_file():
-        parser.error("Build the database first with python -m r32 build.")
+        parser.error("Build the database first with python -m graph_era build.")
     try:
         with closing(Graph(args.db)) as graph:
             for line in describe(graph, args.ref):

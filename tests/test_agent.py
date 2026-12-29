@@ -3,9 +3,9 @@
 import json
 from jsonschema import Draft202012Validator
 from test_graph import Fixture, node, edge
-from r32.agent import Agent, replay
-from r32.graph import key
-from r32.journal import read
+from graph_era.agent import GraphERA, replay
+from graph_era.graph import key
+from graph_era.journal import read
 
 
 class Hits:
@@ -69,7 +69,7 @@ class Controller(Fixture):
         self.hits.refs = refs
         self.log = self.root / "journal"
         self.model = Script(script)
-        agent = Agent("user request", g or self.g, self.hits, self.model, self.log,
+        agent = GraphERA("user request", g or self.g, self.hits, self.model, self.log,
                       output_instruction=instruction)
         out = agent.run()
         self.assertEqual(out, replay(self.log, g or self.g, self.hits))

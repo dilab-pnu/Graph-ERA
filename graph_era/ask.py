@@ -1,18 +1,50 @@
-"""Graph-ERA: run a single investigation or a batch against an indexed snapshot."""
-import argparse
+"""Run an investigation or batch with Graph-ERA and a local vLLM server."""
 from concurrent.futures import ThreadPoolExecutor
-from contextlib import closing, nullcontext
-from pathlib import Path
+from contextlib import closing, contextmanager, nullcontext
 import json
 import os
-import sys
+from pathlib import Path
+import signal
+import subprocess
+import time
+import urllib.request
 
-import mtp
-from r32.__main__ import server
-from r32.agent import Agent, replay
-from r32.graph import Graph, dump, file_hash, key, require
-from r32.runtime import MODEL, WORKERS, LocalModel, command, save, scrape, verification
-from r32.search import Encoder, Search
+from . import mtp
+from .agent import GraphERA, replay
+from .graph import Graph, dump, file_hash, key, require
+from .runtime import MODEL, WORKERS, LocalModel, command, save, scrape, verification
+from .search import Encoder, Search
+
+
+@contextmanager
+def server(cmd, url, out):
+    client = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    with (out / "vllm.log").open("x", encoding="utf8") as f:
+        proc = subprocess.Popen(
+            cmd, stdout=f, stderr=subprocess.STDOUT, start_new_session=True
+        )
+        try:
+            while proc.poll() is None:
+                try:
+                    with client.open(url + "/v1/models", timeout=5) as response:
+                        models = json.load(response)["data"]
+                except OSError:
+                    time.sleep(3)
+                    continue
+                require(
+                    any(
+                        m["id"] == MODEL and m["max_model_len"] == 262144
+                        for m in models
+                    ),
+                    "Wrong vLLM server",
+                )
+                yield
+                return
+            raise RuntimeError("vLLM stopped before readiness; see vllm.log")
+        finally:
+            if proc.poll() is None:
+                os.killpg(proc.pid, signal.SIGTERM)
+                proc.wait()
 
 
 def inputs(args):
@@ -32,8 +64,8 @@ def investigate(number, question, graph, search, url, model, output, instruction
     with closing(Graph(graph.path)) as private:
         require(private.version == graph.version, "Graph changed during the run.")
         client = LocalModel(url, model, seed=17, high=True)
-        result = Agent(question, private, search, client, path,
-                       output_instruction=instruction).run()
+        result = GraphERA(question, private, search, client, path,
+                          output_instruction=instruction).run()
         save(output / (prefix + ".json"), result)
         require(dump(replay(path, private, search)) == dump(result), "Journal replay mismatch.")
     print(prefix, result["status"], result.get("resolution", ""), result.get("reason", ""),
@@ -44,7 +76,7 @@ def investigate(number, question, graph, search, url, model, output, instruction
 def run(args):
     questions = inputs(args)
     require(1 <= args.workers <= WORKERS, "Choose between 1 and 6 workers.")
-    require(args.checkpoint, "Set EMBEDDING_CHECKPOINT or pass --checkpoint.")
+    require(args.checkpoint, "Set GRAPH_ERA_ENCODER or pass --checkpoint.")
     require(not args.output.exists(), "Use a new --output directory.")
     local = args.weights is not None
     url = f"http://127.0.0.1:{args.port}"
@@ -62,7 +94,7 @@ def run(args):
             graph=graph.version, index=search.digest, model=model, server=cmd,
             workers=args.workers, seed=17, temperature=0, reasoning="high",
             questions=key(questions), output_instruction=args.output_instruction,
-            sources={p.name: file_hash(p) for p in Path(__file__).with_name("r32").glob("*.py")},
+            sources={p.name: file_hash(p) for p in Path(__file__).parent.glob("*.py")},
         ))
         def one(pair):
             return investigate(*pair, graph, search, url + "/v1", model,
@@ -81,31 +113,3 @@ def run(args):
         if len(states) == 1:
             print(json.loads((out / "0001.json").read_bytes())["answer"])
         return int("interrupted" in states)
-
-
-def main():
-    cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--db", type=Path, required=True)
-    cli.add_argument("--index", type=Path, required=True)
-    cli.add_argument("--checkpoint", default=os.getenv("EMBEDDING_CHECKPOINT"))
-    cli.add_argument("--output", type=Path, required=True)
-    cli.add_argument("--workers", type=int, default=WORKERS)
-    cli.add_argument("--port", default=8000, type=int)
-    cli.add_argument("--output-instruction", help="Optional answer-only formatting instruction")
-    prompt = cli.add_mutually_exclusive_group(required=True)
-    prompt.add_argument("--question")
-    prompt.add_argument("--questions", type=Path)
-    backend = cli.add_mutually_exclusive_group(required=True)
-    backend.add_argument("--weights", type=Path, help="Start and verify the Qwen vLLM + MTP server")
-    backend.add_argument("--served-model", help="Use an existing loopback vLLM server instead")
-    args = cli.parse_args()
-    if args.weights and sys.platform != "linux":
-        cli.error("Managed vLLM requires Linux. Use --served-model for an existing server.")
-    try:
-        return run(args)
-    except (OSError, ValueError, RuntimeError) as error:
-        cli.error(str(error))
-
-
-if __name__ == "__main__":
-    sys.exit(main())

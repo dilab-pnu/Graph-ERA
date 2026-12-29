@@ -5,14 +5,14 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from r32.evidence import Evidence
-from r32.graph import Graph, build, file_hash
-from r32.importers import records
-from r32.path import shortest
-from r32.values import quantity
-from r32 import nemotron_embedding as nem
-from r32.search import PIN
-from r32.runtime import command
+from graph_era.evidence import Evidence
+from graph_era.graph import Graph, build, file_hash
+from graph_era.importers import records
+from graph_era.path import shortest
+from graph_era.values import quantity
+from graph_era import nemotron_embedding as nem
+from graph_era.search import PIN
+from graph_era.runtime import command
 
 
 def node(i, tag="site", label=None, **props):

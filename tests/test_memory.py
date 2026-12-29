@@ -1,9 +1,9 @@
 import test_agent
 from test_agent import plan, finish, direct
 from test_graph import Fixture, node
-from r32.synthesis import EvidencePacket
-from r32.notebook import Notebook
-from r32.agent import observe
+from graph_era.synthesis import EvidencePacket
+from graph_era.notebook import Notebook
+from graph_era.agent import observe
 
 
 def bind(ref, role="direct", state="partial"):
@@ -51,7 +51,7 @@ class Memory(Fixture):
         self.assertFalse(w.packet()["evidence"])
 
     def test_refresh_and_pin_across_eviction(self):
-        from r32.evidence import Evidence
+        from graph_era.evidence import Evidence
         g=self.make("many",[node(str(i), value=i) for i in range(50)])
         ev=Evidence(g,None,page=1)
         book=Notebook(ev)

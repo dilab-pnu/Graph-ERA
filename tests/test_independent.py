@@ -1,8 +1,8 @@
 from test_graph import Fixture
 from test_memory import bind
-from r32.synthesis import EvidencePacket, independent
-from r32.terminal import terminal, calculate
-from r32.graph import dump
+from graph_era.synthesis import EvidencePacket, independent
+from graph_era.terminal import terminal, calculate
+from graph_era.graph import dump
 from jsonschema import Draft202012Validator
 
 
@@ -12,7 +12,7 @@ class Independent(Fixture):
         import json
         from unittest.mock import patch
         from test_stream import events
-        from r32.model import LocalModel
+        from graph_era.model import LocalModel
         client = LocalModel("http://127.0.0.1:8000/v1", "test")
         answer = dict(resolution="complete", items=[dict(text="700 ml", refs=["n:x"])])
         calc = dict(calculate=[dict(left="1", right="700", op="*", refs=["n:x"])])

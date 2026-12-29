@@ -1,7 +1,6 @@
 * text=auto eol=lf
 extraction/** -text
-r32/*.py -text
-mtp.py -text
+graph_era/*.py -text
+graph_era/profiles/*.py -text
 graph/** -text
 predictions/extraction_50/**/*.csv -text
-questions/** -text

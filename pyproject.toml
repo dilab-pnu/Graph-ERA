@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "graph-era"
-version = "0.32.0"
+dynamic = ["version"]
 description = "Graph exploration and record-level assessment"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -16,11 +16,13 @@ test = ["opendataloader-pdf==2.4.3"]
 study = ["openpyxl>=3.1"]
 
 [project.urls]
-Repository = "https://github.com/dilab-pnu/multi-agent-graphrag"
+Repository = "https://github.com/dilab-pnu/Graph-ERA"
 
 [project.scripts]
-graph-era = "ask:main"
+graph-era = "graph_era.cli:main"
 
 [tool.setuptools]
-packages = ["r32", "profiles"]
-py-modules = ["ask", "mtp"]
+packages = ["graph_era", "graph_era.profiles"]
+
+[tool.setuptools.dynamic]
+version = {attr = "graph_era.__version__"}

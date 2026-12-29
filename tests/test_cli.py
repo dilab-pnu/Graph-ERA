@@ -1,13 +1,38 @@
+from contextlib import closing, redirect_stdout
+import io
 import json
+from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-import ask
+from graph_era import Graph, ask, cli
 from test_agent import Hits, Script, finish, plan
 from test_graph import Fixture
 
 
 class Launcher(Fixture):
+    def test_build_example(self):
+        source = Path(__file__).resolve().parents[1] / "examples" / "coatings.json"
+        db = self.root / "coatings.sqlite"
+        with redirect_stdout(io.StringIO()) as stdout:
+            self.assertEqual(cli.main(["build", str(source), str(db)]), 0)
+        with closing(Graph(db)) as graph:
+            self.assertEqual(stdout.getvalue().strip(), graph.version)
+            edges = graph.steps("n:film", "APPLIED_TO", "in")
+            self.assertEqual({(graph[r]["label"], graph[r]["props"]["temperature_C"])
+                              for r, _ in edges}, {("Deposition", 90), ("Annealing", 210)})
+
+    def test_ask_dispatch(self):
+        with patch.object(cli, "run", return_value=0) as run:
+            code = cli.main(["ask", "--db", "study.sqlite", "--index", "index",
+                             "--checkpoint", "encoder", "--question", "Test?",
+                             "--served-model", "local", "--output", "results"])
+        self.assertEqual(code, 0)
+        args, = run.call_args.args
+        self.assertEqual(ask.inputs(args), ["Test?"])
+        self.assertEqual(args.served_model, "local")
+        self.assertEqual(args.workers, 6)
+
     def test_prompts_only(self):
         p = self.root / "input.json"
         args = SimpleNamespace(question=None, questions=p)

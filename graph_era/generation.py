@@ -202,7 +202,7 @@ def read_stream(response, record, *, prose=False):
     guard = Guard()
     pieces = []
     start = time.monotonic()
-    progress = os.getenv("DESIGNRAG_PROGRESS") == "1"
+    progress = os.getenv("GRAPH_ERA_PROGRESS") == "1"
     next_report = 32768
     record.update(finish="disconnected", usage=None, reasoning_chars=0, content_chars=0)
     for line in response:

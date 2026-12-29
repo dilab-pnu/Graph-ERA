@@ -1,8 +1,8 @@
 from test_graph import Fixture
-from r32.agent import observe
-from r32.notebook import Notebook
-from r32.synthesis import EvidencePacket, independent
-from r32.graph import dump
+from graph_era.agent import observe
+from graph_era.notebook import Notebook
+from graph_era.synthesis import EvidencePacket, independent
+from graph_era.graph import dump
 
 
 class StateTests(Fixture):

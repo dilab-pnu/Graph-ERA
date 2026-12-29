@@ -66,7 +66,7 @@ def observe(ev, action):
         return dict(status="invalid", error=str(exc), action=action)
 
 
-class Agent:
+class GraphERA:
     def __init__(self, question, g, search, model, log=None, page=8, *, output_instruction=None):
         require(question.strip(), "Missing question")
         self.q = question

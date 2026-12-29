@@ -1,10 +1,10 @@
 from jsonschema import Draft202012Validator
 from test_graph import Fixture
 from test_agent import Hits, Script, plan, direct, finish
-from r32.agent import Agent, observe, replay
-from r32.notebook import Notebook
-from r32.dialogue import decision
-from r32.synthesis import independent, EvidencePacket
+from graph_era.agent import GraphERA, observe, replay
+from graph_era.notebook import Notebook
+from graph_era.dialogue import decision
+from graph_era.synthesis import independent, EvidencePacket
 
 class Scope(Fixture):
     def test_recovery_after_blocked_request_with_replay(self):
@@ -17,7 +17,7 @@ class Scope(Fixture):
             plan("next_page",set="S1"), plan("next_page",set="S1"),
             finish(["n:y"]), direct("n:y","props.flow")
         ])
-        result = Agent("flow",self.g,hits,model,log,page=1,
+        result = GraphERA("flow",self.g,hits,model,log,page=1,
                        output_instruction="Requested values only.").run()
         self.assertEqual(replay(log,self.g,hits),result)
         self.assertEqual(result["answer"],"1.25")
