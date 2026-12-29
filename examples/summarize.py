@@ -7,6 +7,13 @@ import numpy as np
 from openpyxl import load_workbook
 
 
+M3D_TYPES = {
+    f"{level}-{i:02d}": level
+    for level in ("L1", "L2", "L3", "L4", "H")
+    for i in range(1, 41)
+}
+
+
 def group(sheet):
     methods = defaultdict(dict)
     for qid, level, method, text, *scores in sheet.iter_rows(min_row=2, values_only=True):
@@ -32,10 +39,10 @@ def report(book):
         print(f"{name}: {matches}/{len(rows)}, {100*matches/len(rows):.2f}, {100*rouge:.2f}")
 
     print("M3D: correct answers by type, total correct, accuracy %")
+    types = Counter(M3D_TYPES.values())
     for name, rows in group(book["M3D responses"]).items():
-        types = Counter(v[0] for v in rows.values())
-        if types != dict.fromkeys(["L1", "L2", "L3", "L4", "H"], 40):
-            raise ValueError(f"Unexpected M3D type counts: {name}")
+        if {qid: fields[0] for qid, fields in rows.items()} != M3D_TYPES:
+            raise ValueError(f"Missing or unexpected M3D IDs or types: {name}")
         correct = Counter(level for level, score in rows.values() if score)
         total = sum(correct.values())
         detail = ", ".join(f"{k}: {correct[k]}/{types[k]}" for k in types)

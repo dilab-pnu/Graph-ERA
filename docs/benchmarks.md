@@ -78,19 +78,18 @@ Exact match is case- and punctuation-sensitive. ROUGE-L is F1 without stemming. 
 
 ## M3D
 
-Use the separately supplied Supplementary Data 1 workbook only to export prompts or inspect archived scores. Run the following after building `m3d.sqlite`. Skip indexing if the matching M3D index already exists.
+Use the ID-to-question map from [Supplementary Data 1](study.md#paper-data). If you already prepared the workbooks, skip the first command. Run after building `m3d.sqlite`; skip indexing if the matching index already exists.
 
 ```bash
-export SD1="inputs/Supplementary_Data_1.xlsx"
-python examples/export_questions.py "$SD1" outputs/m3d.json --with-ids
+python -m examples.prepare_study --data1 inputs/Supplementary_Data_1.xlsx
 graph-era index m3d.sqlite m3d-index
-python -m benchmarks.run m3d era outputs/m3d.json outputs/m3d-era \
+python -m benchmarks.run m3d era outputs/study/m3d.json outputs/m3d-era \
   --graph m3d.sqlite --index m3d-index
 for method in cot counselor; do
-  python -m benchmarks.run m3d "$method" outputs/m3d.json "outputs/m3d-$method" \
+  python -m benchmarks.run m3d "$method" outputs/study/m3d.json "outputs/m3d-$method" \
     --graph m3d.sqlite --index m3d-index --checkout "external/$method"
 done
-python -m benchmarks.run m3d static outputs/m3d.json outputs/m3d-static --graph graph
+python -m benchmarks.run m3d static outputs/study/m3d.json outputs/m3d-static --graph graph
 ```
 
 Static 2-hop indexes node and paper views independently, combines normalized scores, expands the top 20 seeds from 30 candidates, and ranks incident paths with lexical edge scores. The vector control requires **authorized full texts**. Export a source inventory first, then place one matching PDF per ID (for example `M3D_0001.pdf`) under `inputs/pdfs/`.
@@ -98,12 +97,12 @@ Static 2-hop indexes node and paper views independently, combines normalized sco
 ```bash
 python -m benchmarks.pages m3d.sqlite outputs/papers.json
 python -m benchmarks.pages m3d.sqlite outputs/pages.jsonl --pdf-dir inputs/pdfs
-python -m benchmarks.run m3d vector outputs/m3d.json outputs/m3d-vector --graph outputs/pages.jsonl
+python -m benchmarks.run m3d vector outputs/study/m3d.json outputs/m3d-vector --graph outputs/pages.jsonl
 ```
 
 Vector RAG uses 384-token page windows, 64-token overlap and 256 candidates. Different PDF versions or text extraction can change rankings. Both single-call methods pack complete records within the study's 258,048-token content budget. They do not use the Graph-ERA controller.
 
-**Evaluation boundary.** New M3D answers require record-level assessment against the graph, including units, conditions and attribution. Do not apply GRBench string matching. `python examples/summarize.py "$SD1"` aggregates existing assessments only. The release uses trimmed paper IDs throughout. The archived M3D Graph-ERA evaluation was rerun after provenance cleanup; the two upstream controls predate that cleanup. Rerunning these commands is a new comparison, not a guarantee of identical historical traces.
+**Archived results.** `python examples/summarize.py inputs/Supplementary_Data_1.xlsx` aggregates existing assessments only. The release uses trimmed paper IDs throughout. The archived M3D Graph-ERA evaluation was rerun after provenance cleanup; the two upstream controls predate that cleanup. Rerunning these commands is a new comparison, not a guarantee of identical historical traces.
 
 ## Outputs
 
