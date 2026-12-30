@@ -1,24 +1,22 @@
 # Graph-ERA
 
-**Graph-ERA** (graph exploration and record-level assessment) is an agentic GraphRAG system for scientific question answering. It connects experimental observations to the devices, materials and conditions they describe, and uses those links to assess what the evidence supports.
+**Graph Exploration and Record-level Assessment** is an agentic GraphRAG method for scientific question answering. Graph-ERA tracks what each record supports, for which entity and under which conditions. Gaps in that evidence guide the next search.
 
-The agent identifies what the question requires, searches the graph and decides what to inspect next. It can follow a relationship, revise a search, compare values or stop. It tracks which records support or contradict each requirement. The same language model then answers in a fresh context using the evidence, without the investigator's draft or verdict.
+[Quick start](#quick-start) · [GPU inference](#run-graph-era) · [Custom graphs](#custom-graphs) · [Benchmarks](docs/benchmarks.md) · [Study guide](docs/study.md)
 
-Use the included knowledge graph of monolithic three-dimensional (M3D) integration or bring your own graph. The [multi-agent PDF extractor](docs/study.md#pdf-extraction) is a separate tool for preparing records from papers.
+[![Graph-ERA workflow: the controller revises evidence for each requirement, chooses the next graph operation and passes the records to a separate answer step.](docs/assets/graph-era.png)](docs/assets/graph-era.png)
 
-| Goal | Start here | Requirements |
-| --- | --- | --- |
-| Inspect the graph and its sources | [Quick start](#quick-start) | Python, no GPU |
-| Ask a question or run a batch | [Run Graph-ERA](#run-graph-era) | Linux, CUDA, Nemotron and Qwen |
-| Use another knowledge graph | [Custom graphs](#custom-graphs) | JSON, JSONL or graph CSV files |
-| Use the paper's Supplementary Data 1 and 2 | [Paper data](#paper-data) | CPU and the workbooks |
-| Extract records from PDFs | [Study guide](docs/study.md#pdf-extraction) | Local multimodal inference |
-| Build a KG from extracted tables | [KG construction](docs/construction.md) | CPU, builder dependencies |
-| Run GRBench or the five M3D methods | [Benchmark guide](docs/benchmarks.md) | CPU for preparation and checks, GPU for inference |
+*For inverter B, record e₄ confirms material Y only for the lower channel. Graph-ERA keeps that link, removes the unsupported upper-channel link and traces the upper channel to material X (e₅).*
+
+## How it works
+
+1. **Define the requirements.** The planner identifies what the answer must establish. The first search uses the original question, with no fixed path or traversal depth.
+2. **Reassess evidence and choose the next action.** A record can support one requirement directly and contradict another. In one model call, the controller revises these links and decides whether to follow a relation, change the query, inspect a property, calculate a value or stop.
+3. **Answer independently.** In a fresh context, the same model reviews the retained records, tentative links and missing fields without the controller's verdicts. It can give a full or partial answer or abstain.
 
 ## Quick start
 
-Use Python 3.10 or newer with SQLite FTS5. Run the commands from the repository root. No weights, PDFs or API keys are needed for this example.
+**Inspect the graph without a GPU.** The included [M3D knowledge graph](graph/) contains 14,956 nodes and 24,556 directed edges from 393 publications on monolithic three-dimensional integration. This example needs Python 3.10+ with SQLite FTS5, but no model weights, PDFs or API keys.
 
 ```bash
 git clone https://github.com/dilab-pnu/Graph-ERA.git
@@ -27,50 +25,53 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e .
 graph-era --help
+```
+
+On Windows PowerShell, replace the activation line with `.\.venv\Scripts\Activate.ps1`. Run the remaining commands from the repository root.
+
+```bash
 graph-era build graph m3d.sqlite --profile m3d
 python -X utf8 examples/inspect_node.py m3d.sqlite n:Stack:m3d-0001:55d7774d
 ```
 
-On Windows PowerShell, activate with `.\.venv\Scripts\Activate.ps1` instead of `source`.
+The second command lists the paper reporting the stack, four transistors and seven circuits. Each row includes the edge direction, relation, neighboring node and source IDs. Pass any printed `n:` reference to the same script to follow another connection. This is a database lookup, not model inference.
 
-The last command lists the paper reporting the stack, four transistors and seven circuits. Each line gives the direction, relation, neighboring node, edge ID and source IDs. Try the same command with any of the printed `n:` references. This reads real records, **not** an LLM-generated answer.
-
-The [M3D snapshot](graph/) covers 393 publications, with 14,956 nodes and 24,556 edges. Its version starts with `42d9551ed6c9`. See [graph provenance](docs/study.md#graph-provenance) for the source mapping and full snapshot ID.
+The snapshot ID starts with `42d9551ed6c9`. See [graph provenance](docs/study.md#graph-provenance) for the full ID and source mapping.
 
 ## Run Graph-ERA
 
-First [prepare the GPU environment and local checkpoints](docs/study.md#gpu-environment). The managed runner starts its own vLLM server on loopback with multi-token prediction (MTP). It needs an unused port and enough GPU memory for the encoder, generator and context cache. Do not install the PDF extraction stack for graph queries.
+**Ask a question on a GPU.** Follow the [GPU setup and checkpoint instructions](docs/study.md#gpu-environment) first. The study uses Nemotron-3-Embed-8B (BF16) for retrieval and Qwen4-35B-A3B (NVFP4) for reasoning. The managed runner starts vLLM locally on Linux with multi-token prediction (MTP). It needs a free port and enough GPU memory for both models and the context cache.
 
 ```bash
-# Set these to the actual local directories, not model IDs.
+# Point to local checkpoint directories.
 export GRAPH_ERA_ENCODER="$PWD/weights/nemotron"
 export GRAPH_ERA_GENERATOR="$PWD/weights/qwen"
 
-# Build once, using the database from Quick start.
+# Build the index once for the database from Quick start.
 graph-era index m3d.sqlite m3d-index
 
-# Use a new output directory for each run.
 graph-era ask --db m3d.sqlite --index m3d-index --weights "$GRAPH_ERA_GENERATOR" \
   --question "Which channel materials and polarities were reported for the transistors in DOI 10.1002/adfm.202305379?" \
   --output outputs/devices
 ```
 
-For a batch, replace `--question "..."` with `--questions path/to/questions.json`. Supply a nonempty JSON array of strings, [one prompt per entry](examples/questions.json). Use `--workers 1` to `--workers 6` for independent questions. Each investigation runs sequentially. Reuse the database and index for later runs; do not reuse an output directory.
+Reuse the database and index, but choose a **new output directory** for each run.
 
-For an existing compatible vLLM server, replace `--weights "$GRAPH_ERA_GENERATOR"` with `--served-model YOUR_ALIAS --port 8000`. This still needs the local CUDA encoder and skips managed startup checks. See [server requirements and troubleshooting](docs/study.md#serving-and-troubleshooting).
+- **Batch:** replace `--question "..."` with `--questions path/to/questions.json`. Use a [nonempty JSON array of strings](examples/questions.json). Set `--workers` from 1 to 6 to run independent questions concurrently. Each question's steps remain sequential.
+- **Existing vLLM server:** replace `--weights "$GRAPH_ERA_GENERATOR"` with `--served-model YOUR_ALIAS --port 8000`. This skips the managed startup checks and still requires a local CUDA encoder. See [server requirements](docs/study.md#serving-and-troubleshooting).
 
 ### Read the result
 
 | File in `outputs/devices/` | Contents |
 | --- | --- |
 | `0001.json` | Answer, status, coverage and source records for the first question |
-| `0001.jsonl` | Ordered investigation events, evidence choices and final decision |
+| `0001.jsonl` | Ordered observations, evidence decisions and final answer |
 | `manifest.json` | Snapshot, index, model, run settings and code digests |
 | `summary.json` | Statuses in input order after the batch finishes |
 
-`answered` can include a partial answer. Check `resolution`, `coverage` and `sources` before using a result. `unresolved` indicates that no answer was returned; for `interrupted`, inspect `reason`. Journals can contain sensitive questions and evidence.
+An `answered` result can be partial. Check `resolution`, `coverage` and `sources`. An `unresolved` result contains no answer. For `interrupted`, inspect `reason`. Journals can contain sensitive questions and evidence.
 
-To replay the evidence trail without generating another answer, use the same database, index and GPU encoder:
+Replay the investigation with the same database, index and GPU encoder, without generating another answer:
 
 ```bash
 graph-era replay m3d.sqlite m3d-index outputs/devices/0001.jsonl
@@ -80,16 +81,16 @@ Replay checks consistency, not scientific correctness. Verify claims and propose
 
 ## Custom graphs
 
-Start with [a small synthetic graph](examples/coatings.json). Inspection shows why deposition at 90 degrees Celsius and annealing at 210 degrees Celsius are different records for the same film.
+The [coatings example](examples/coatings.json) shows how to distinguish deposition at 90 °C from annealing at 210 °C for the same film. Build and inspect it without a GPU:
 
 ```bash
 graph-era build examples/coatings.json coatings.sqlite
 python examples/inspect_node.py coatings.sqlite n:film
 ```
 
-Give nodes stable string IDs, types, labels and structured properties. Edges reference node IDs through `from` and `to` and carry a `relation`. Include `sources` on both nodes and edges when available. Label units explicitly. For JSONL, put nodes before edges and set `kind` to `node` or `edge`. See [import formats](graph_era/importers.py) and the optional [M3D unit dictionary](graph_era/profiles/m3d.py). Omit `--profile m3d` for unrelated data.
+Give nodes stable string IDs, types, labels and structured properties. Edges connect node IDs through `from` and `to` and specify a `relation`. Include units and, where available, `sources` for nodes and edges. For JSONL, put nodes before edges and set `kind` to `node` or `edge`. See the [JSON, JSONL and CSV importers](graph_era/importers.py). Omit the [M3D profile](graph_era/profiles/m3d.py) for unrelated data.
 
-With the GPU setup above, build a separate index and ask both sample questions:
+With the [GPU setup](#run-graph-era), build a separate index and ask both sample questions:
 
 ```bash
 graph-era index coatings.sqlite coatings-index
@@ -99,19 +100,28 @@ graph-era ask --db coatings.sqlite --index coatings-index --weights "$GRAPH_ERA_
 
 ## Paper data
 
-For the paper's experiments, obtain the workbooks accompanying the article and put them in `inputs/` under the names below. The [quick start](#quick-start) and [custom graph](#custom-graphs) need neither file.
+The graph examples above do not require the supplementary workbooks. To inspect the paper's results, place the workbooks in `inputs/`:
 
-| File | Connection to this repository |
+| Workbook | Contents |
 | --- | --- |
-| `Supplementary_Data_1.xlsx` | Fig. 6: archived scores, 200 M3D questions and 20 research questions |
-| `Supplementary_Data_2.xlsx` | Fig. 3: reference records and paper IDs for the [two prediction sets](predictions/extraction_50/) |
+| `Supplementary_Data_1.xlsx` | Fig. 6: benchmark responses and scores, 200 M3D questions and 20 open-ended research questions |
+| `Supplementary_Data_2.xlsx` | Fig. 3: reference records and paper IDs for the [two extraction prediction sets](predictions/extraction_50/) |
 
 ```bash
 python -m pip install -e ".[study]"
 python -m examples.prepare_study --data2 inputs/Supplementary_Data_2.xlsx
 ```
 
-This prints the archived scores, checks the paper IDs and writes question-only files to `outputs/study/`. Omit `--data2` for Fig. 6 alone. See the [worksheet and command map](docs/study.md#paper-data) for the next steps.
+This prints the archived scores, checks the paper IDs and writes question-only files to `outputs/study/`. Omit `--data2` for Fig. 6 alone.
+
+| Task | Guide |
+| --- | --- |
+| Connect worksheets to experiments | [Paper data and commands](docs/study.md#paper-data) |
+| Run GRBench or compare the five methods on M3D | [Benchmarks](docs/benchmarks.md) |
+| Extract records from new papers | [Multi-agent PDF extraction](docs/study.md#pdf-extraction) |
+| Build a graph from extracted tables | [Graph construction](docs/construction.md) |
+
+PDF extraction is separate from question answering. The repository does not include model weights, publisher PDFs, supplementary workbooks or private investigation logs.
 
 ## Python package
 
@@ -139,8 +149,6 @@ Run the offline tests, including scripted agent decisions, journal replay, graph
 python -m pip install -e ".[test,study]"
 python -m unittest discover -s tests
 ```
-
-See the [study guide](docs/study.md) for the tested software versions, benchmark question export, score aggregation and the separate extraction workflow. Weights, publisher PDFs, supplementary workbooks and private investigation logs are not included.
 
 ## License
 
