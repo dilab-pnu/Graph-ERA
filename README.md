@@ -1,8 +1,8 @@
 # Graph-ERA
 
-**Graph Exploration and Record-level Assessment** is an agentic GraphRAG method for scientific question answering. Graph-ERA tracks what each record supports, for which entity and under which conditions. Gaps in that evidence guide the next search.
+**Graph Exploration and Record-level Assessment** is an agentic GraphRAG method for scientific question answering. Graph-ERA assesses each record against specific requirements for a given entity. It can revise one link without discarding the others and use the remaining gaps to decide where to look next.
 
-[Quick start](#quick-start) · [GPU inference](#run-graph-era) · [Custom graphs](#custom-graphs) · [Benchmarks](docs/benchmarks.md) · [Study guide](docs/study.md)
+[Example](#example-investigation) · [Quick start](#quick-start) · [GPU inference](#run-graph-era) · [Custom graphs](#custom-graphs) · [Benchmarks](docs/benchmarks.md) · [Study guide](docs/study.md)
 
 [![Graph-ERA workflow: the controller revises evidence for each requirement, chooses the next graph operation and passes the records to a separate answer step.](docs/assets/graph-era.png)](docs/assets/graph-era.png)
 
@@ -11,8 +11,25 @@
 ## How it works
 
 1. **Define the requirements.** The planner identifies what the answer must establish. The first search uses the original question, with no fixed path or traversal depth.
-2. **Reassess evidence and choose the next action.** A record can support one requirement directly and contradict another. In one model call, the controller revises these links and decides whether to follow a relation, change the query, inspect a property, calculate a value or stop.
+2. **Reassess evidence and choose the next action.** In one model call, the controller updates the role of each relevant record (direct evidence, indirect evidence, context or counterevidence) and decides whether to follow a relation, change the query, inspect a property, calculate a value or stop.
 3. **Answer independently.** In a fresh context, the same model reviews the retained records, tentative links and missing fields without the controller's verdicts. It can give a full or partial answer or abstain.
+
+## Example investigation
+
+**M3D question L3-29** (Extended Data Fig. 3)
+
+> For the two transistors in [10.1016/j.mssp.2024.108871](https://doi.org/10.1016/j.mssp.2024.108871), map each numbered tier to its channel material and polarity. Do the two tiers use the same semiconductor?
+
+Graph-ERA tracked five requirements: two polarities, two channel materials and whether the materials matched.
+
+| Steps | Evidence and next action | Supported |
+| --- | --- | ---: |
+| 1–4 | The initial search missed the paper. When `108871` matched no paper label, Graph-ERA filtered the `doi` field and found the paper. | 0/5 |
+| 5–7 | With no direct paper-to-transistor link, Graph-ERA followed `REPORTS` to the stack and `HAS_TRANSISTOR` to both devices. Their records provided **direct evidence for polarity but only context for channel material**. | 2/5 |
+| 8–9 | To verify the materials, Graph-ERA followed `HAS_LAYER` and selected the channel among four layers per device. | 2/5 |
+| 10–11 | Following `MADE_OF` from each channel identified Si first, then IGTO, resolving the comparison. | 3/5 → 5/5 |
+
+**Result:** The tiers used different semiconductors: a p-type Si transistor in tier 1 and an n-type IGTO transistor in tier 2.
 
 ## Quick start
 
@@ -40,7 +57,9 @@ The snapshot ID starts with `42d9551ed6c9`. See [graph provenance](docs/study.md
 
 ## Run Graph-ERA
 
-**Ask a question on a GPU.** Follow the [GPU setup and checkpoint instructions](docs/study.md#gpu-environment) first. The study uses Nemotron-3-Embed-8B (BF16) for retrieval and Qwen4-35B-A3B (NVFP4) for reasoning. The managed runner starts vLLM locally on Linux with multi-token prediction (MTP). It needs a free port and enough GPU memory for both models and the context cache.
+**Ask the example question.** Follow the [GPU setup and checkpoint instructions](docs/study.md#gpu-environment) first. The managed runner starts vLLM locally on Linux with multi-token prediction (MTP) and needs a free port.
+
+**Tested M3D setup:** Nemotron-3-Embed-8B (BF16) for retrieval and Qwen4-35B-A3B (NVFP4) for reasoning shared one GPU with a 262,144-token context limit for Qwen. CUDA reported 94.97 GiB of total GPU memory, not a measured minimum.
 
 ```bash
 # Point to local checkpoint directories.
@@ -51,7 +70,7 @@ export GRAPH_ERA_GENERATOR="$PWD/weights/qwen"
 graph-era index m3d.sqlite m3d-index
 
 graph-era ask --db m3d.sqlite --index m3d-index --weights "$GRAPH_ERA_GENERATOR" \
-  --question "Which channel materials and polarities were reported for the transistors in DOI 10.1002/adfm.202305379?" \
+  --question "For the two transistors in 10.1016/j.mssp.2024.108871, map each numbered tier to its channel material and polarity. Do the two tiers use the same semiconductor?" \
   --output outputs/devices
 ```
 
